@@ -24,9 +24,9 @@ If any of these points could be improved, feel free to comment here or write me 
 * [ ] tutorial to import bdp-core and deploy new data collectors.
 * [ ] add link to odh-docs's issue tracker for suggestions on the docs
 * [ ] add link to bdp-core's issue tracker for suggestions on the BDP
+* [ ] add javadocs to API (swagger) - I can't make STS work as @bertolla suggested :sob: :cry: :angry: 
 
 ***
-**What I am working on now?** Architecture
-
+**What I am working on now?** Architecture + javadoc for swagger/API
 
 Correct as of 5th July 2018
