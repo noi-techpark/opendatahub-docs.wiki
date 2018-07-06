@@ -7,6 +7,7 @@ This is a list of DONEs, DON'Ts and TODOs for the **Summer Lido Hackathon** (Sce
 * [X] How to contribute
 * [X] Guidelines for developers
 * [X] eChargingStations HowTo
+* [X] ODH/BDP Architecture
 
 If any of these points could be improved, feel free to comment here or write me an email.
 ***
@@ -20,7 +21,6 @@ If any of these points could be improved, feel free to comment here or write me 
 
 ## What should be done
 
-* [ ] Architecture - should be finished tomorrow morning.
 * [ ] tutorial to import bdp-core and deploy new data collectors.
 * [ ] add link to odh-docs's issue tracker for suggestions on the docs
 * [ ] add link to bdp-core's issue tracker for suggestions on the BDP
@@ -28,6 +28,6 @@ If any of these points could be improved, feel free to comment here or write me 
 * [ ] Glossary
 
 ***
-**What I am working on now?** Architecture + javadoc for swagger/API
+**What I am working on now?** Glossary
 
-Correct as of 5th July 2018
+Correct as of 6th July 2018
