@@ -25,7 +25,7 @@ If any of these points could be improved, feel free to comment here or write me 
 * [ ] add link to odh-docs's issue tracker for suggestions on the docs
 * [ ] add link to bdp-core's issue tracker for suggestions on the BDP
 * [ ] add javadocs to API (swagger) - I can't make STS work as @bertolla suggested :sob: :cry: :angry: 
-* [ ] Glossary
+* [ ] [[Glossary]]
 
 ***
 **What I am working on now?** Glossary
