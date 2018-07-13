@@ -1,3 +1,4 @@
+
 This is a list of DONEs, DON'Ts and TODOs for the **Summer Lido Hackathon** (Scenna/Schenna 3-4th August 2018)
 
 ## What has been done so far
@@ -8,6 +9,11 @@ This is a list of DONEs, DON'Ts and TODOs for the **Summer Lido Hackathon** (Sce
 * [X] Guidelines for developers
 * [X] eChargingStations HowTo
 * [X] ODH/BDP Architecture
+* [X] add link to odh-docs's issue tracker for suggestions on the docs (commit 62d740b)
+* [X] add link to bdp-core's issue tracker for suggestions on the BDP (commit 62d740b)
+* [X] development, testing, and production environments (commit 62d740b)
+* [X] [[Glossary]]
+* [X] Added more datasets (those in the geobank_datasets spreadsheet)
 
 If any of these points could be improved, feel free to comment here or write me an email.
 ***
@@ -22,12 +28,9 @@ If any of these points could be improved, feel free to comment here or write me 
 ## What should be done
 
 * [ ] tutorial to import bdp-core and deploy new data collectors.
-* [ ] add link to odh-docs's issue tracker for suggestions on the docs
-* [ ] add link to bdp-core's issue tracker for suggestions on the BDP
 * [ ] add javadocs to API (swagger) - I can't make STS work as @bertolla suggested :sob: :cry: :angry: 
-* [ ] [[Glossary]]
+* [ ] improve description of datasets (especially new ones)
 
 ***
-**What I am working on now?** Glossary
-
-Correct as of 6th July 2018
+**What I am working on now?** Polishing and adding new branches for new features.
+Correct as of 12th July 2018
