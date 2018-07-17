@@ -28,9 +28,9 @@ If any of these points could be improved, feel free to comment here or write me 
 ## What should be done
 
 * [ ] tutorial to import bdp-core and deploy new data collectors.
-* [ ] add javadocs to API (swagger) - I can't make STS work as @bertolla suggested :sob: :cry: :angry: 
+* [ ] add swagger annotations to API
 * [ ] improve description of datasets (especially new ones)
 
 ***
-**What I am working on now?** Polishing and adding new branches for new features.
-Correct as of 12th July 2018
+**What I am working on now?**  swagger annotations to API
+Correct as of 17th July 2018
