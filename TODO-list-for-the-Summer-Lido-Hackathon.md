@@ -27,6 +27,7 @@ If any of these points could be improved, feel free to comment here or write me 
 * Fix a few small open points in the swagger annotations.
 * Improve tutorial http://opendatahub.readthedocs.io/en/latest/howto/ecfe.html.
 * Describe the data model / data format of the answers.
+* Add pages for TOC and License to the docs, to be linked from swagger.
 
 ***
 ## What should *NOT* be done
