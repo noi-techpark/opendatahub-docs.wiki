@@ -1,2 +1,2 @@
 # Overview
-* How total count of lodging structures from LTS is composed
+* [How total count of lodging structures from LTS is composed]
