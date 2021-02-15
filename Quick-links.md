@@ -1,1 +1,0 @@
-[Official Open Data Hub Documentation](https://docs.opendatahub.bz.it/en/latest/)
