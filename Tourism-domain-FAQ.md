@@ -7,6 +7,5 @@
 
 * [[How do I get an authorization token for API?]]
 
-* [[License status: How much CC0 data is in ODH]]
-
-Overview on how many records contain CC0 data in the ODH
+* [[License status: How much CC0 data is in ODH]] <br>
+  Overview on how many records contain CC0 data in the ODH
