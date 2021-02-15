@@ -1,4 +1,4 @@
-# How total count of lodging structures from LTS is composed
+### How total count of lodging structures from LTS is composed
 
 There might be a numerical gap between total count of lodging structures in ASTAT and the Open Data Hub.
 
