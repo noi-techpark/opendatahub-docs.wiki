@@ -1,3 +1,5 @@
+# How total count of lodging structures from LTS is composed
+
 There might be a numerical gap between total count of lodging structures in ASTAT and the Open Data Hub.
 
 This is because Open Data Hub gets this data from the TIC-Web and there are a few flags which can reduce the total count.
