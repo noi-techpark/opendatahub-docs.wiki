@@ -7,3 +7,4 @@ This wiki is the place for additional information alongside the [Official Open D
 [Mobility domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Mobility-domain#mobility-domain)
 
 ## Tourism domain
+[Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
