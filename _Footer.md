@@ -1,1 +1,1 @@
-test
+This wiki contains additional information about the Open Data Hub alongside the [Official Open Data Hub Documentation](https://docs.opendatahub.bz.it/en/latest/).
