@@ -6,7 +6,7 @@
 
 How total count of lodging structures from LTS is composed
 
-* [[How do I get an authorization token for API]]
+* [[How do I get an authorization token for API?]]
 
 * [[License status: How much CC0 data is in ODH]]
 
