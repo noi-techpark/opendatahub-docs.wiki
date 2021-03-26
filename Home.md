@@ -10,3 +10,14 @@ This wiki is the place for additional information alongside the [Official Open D
 ## Tourism domain
 ### [[Additional information on tourism datasets]]
 ### [Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
+
+# Guidelines and Policies
+
+## Software License
+
+Default software license for published repos is [AGPL-3.0-or-later](https://spdx.org/licenses/AGPL-3.0-or-later.html)
+
+All repos should be [REUSE](https://reuse.software/) compliant.
+
+
+
