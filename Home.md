@@ -18,6 +18,11 @@ This wiki is the place for additional information alongside the [Official Open D
 1. All repositories _have to (mandatory)_ include a license under which the source code is released. By default we release source code in our repositories under the [AGPL-3.0-or-later](https://spdx.org/licenses/AGPL-3.0-or-later.html). 
 1. All repositories _should (optional)_ be [REUSE](https://reuse.software/) compliant.
 
+## Content Licenses
 
+1. All repositories _should (optional)_ include licenses for content (like pictures, icons, text other media) under which we or the authors release them. By default we release content in our repositories under the [CC0-1.0](https://spdx.org/licenses/CC0-1.0.html). 
 
+## Trademark Policy
+
+1. All repositories _should (optional)_ contain a trademark.md file, to explain how third parties have to handle contained trademarks. 
 
