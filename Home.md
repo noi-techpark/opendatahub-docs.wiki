@@ -26,3 +26,8 @@ This wiki is the place for additional information alongside the [Official Open D
 
 1. All repositories _should (optional)_ contain a trademark.md file, to explain how third parties have to handle contained trademarks. 
 
+## Naming of Web Components
+
+1. All web components html tag names _have to (mandatory)_ start with "odh-". 
+
+
