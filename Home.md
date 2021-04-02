@@ -28,6 +28,8 @@ This wiki is the place for additional information alongside the [Official Open D
 
 ## Naming of Web Components
 
-1. All web components html tag names _have to (mandatory)_ start with "odh-". 
+1. All web components html tag names _have to (mandatory)_ start with "odh-". (policy created on April 2nd, 2021)
+1. All web components html tag names _have NOT to (mandatory)_ include "webcomp", "widget" or any generic abbreviation. Use the git repo name, which is "webcomp-<functional name>", replacing "webcomp-" through "odh-". (policy created on April 2nd, 2021)
+1. All web components titles _have NOT to (mandatory)_ include "Web Component" now "Widget". (policy created on April 2nd, 2021)
 
 
