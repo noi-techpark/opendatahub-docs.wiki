@@ -11,7 +11,7 @@ This wiki is the place for additional information alongside the [Official Open D
 ### [[Additional information on tourism datasets]]
 ### [Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
 
-# Guidelines and Policies the team to follow
+# Guidelines and Policies for the team to follow
 
 ## Software Licenses
 
