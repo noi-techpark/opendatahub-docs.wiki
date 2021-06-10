@@ -18,9 +18,10 @@ Structure
    "OperationScheduleTime": "see next point",
 }
 ```
-- `Type`:  1 = Standard  
-           2 = only day + month recurring (year not to consider)  
-           3 = only month recurring (season: year and day not to consider)
+- `Type`:  
+1 = Standard  
+2 = only day + month recurring (year not to consider)  
+3 = only month recurring (season: year and day not to consider)
 
 ## OperationScheduleTime
 
