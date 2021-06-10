@@ -43,30 +43,36 @@ As search results: the Id, the Type, the Title field and a Link to the relative 
 example
 ```json
 {
-"totalResults":15,
-"detailedResults":{
-"accommodation":1,
-"odhactivitypoi":5,
-"event":5,
-"region":1,
-"skiarea":0,
-"tourismassociation":0,
-"webcam":3,
-"venue":0},
-"Items":[{
-  "Id": "AF3EA703C8563631497597C0ADAF75B6",
-  "AccoDetail.en.Name": "Appartement Drei Zinnen/Three Peaks",
-  "_Meta.Type": "accommodation",
-  "Self": "https://tourism.api.opendatahub.bz.it/v1/Accommodation/AF3EA703C8563631497597C0ADAF75B6"
-},{
-  "Id": "smgpoi4da19b2b1328127fc062fb79f6f435a5",
-  "Detail.en.Title": "11 Toblach/Dobbiaco: Round View of the Three Peaks/Landro",
-  "_Meta.Type": "odhactivitypoi",
-  "Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi4da19b2b1328127fc062fb79f6f435a5"
-},{
-  "Id": "smgpoi142dbfabb10ac7226c435ce85a38694e",
-  "Detail.en.Title": "2 peaks in one day – Windspitz and Mittager",
-  "_Meta.Type": "odhactivitypoi",
-  "Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi142dbfabb10ac7226c435ce85a38694e"
-}]}
+	"totalResults": 15,
+	"detailedResults": {
+		"accommodation": 1,
+		"odhactivitypoi": 5,
+		"event": 5,
+		"region": 1,
+		"skiarea": 0,
+		"tourismassociation": 0,
+		"webcam": 3,
+		"venue": 0
+	},
+	"Items": [
+		{
+			"Id": "AF3EA703C8563631497597C0ADAF75B6",
+			"AccoDetail.en.Name": "Appartement Drei Zinnen/Three Peaks",
+			"_Meta.Type": "accommodation",
+			"Self": "https://tourism.api.opendatahub.bz.it/v1/Accommodation/AF3EA703C8563631497597C0ADAF75B6"
+		},
+		{
+			"Id": "smgpoi4da19b2b1328127fc062fb79f6f435a5",
+			"Detail.en.Title": "11 Toblach/Dobbiaco: Round View of the Three Peaks/Landro",
+			"_Meta.Type": "odhactivitypoi",
+			"Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi4da19b2b1328127fc062fb79f6f435a5"
+		},
+		{
+			"Id": "smgpoi142dbfabb10ac7226c435ce85a38694e",
+			"Detail.en.Title": "2 peaks in one day – Windspitz and Mittager",
+			"_Meta.Type": "odhactivitypoi",
+			"Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi142dbfabb10ac7226c435ce85a38694e"
+		}
+	]
+}
 ```
