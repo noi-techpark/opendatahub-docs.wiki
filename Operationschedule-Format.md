@@ -32,7 +32,7 @@ Structure
      "End": "21:00:00",
      "Start": "09:30:00",
      "State": 2,
-     "Timecode": 1
+     "Timecode": 1,
      "Monday": true,
      "Tuesday": true,
      "Wednesday": true,
@@ -40,8 +40,12 @@ Structure
      "Friday": true,
      "Saturday": true,
      "Sunday": false,        
-}
+  }
 ],
 ```
-- `State`: 1 = closed, 2 = open
-- `Timecode` : 1 = standard opening time, 2 = warm meals
+- `State`: 
+1 = closed   
+2 = open  
+- `Timecode` : 
+1 = standard opening time  
+2 = warm meals
