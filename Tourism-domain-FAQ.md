@@ -21,6 +21,12 @@
   How to use the api to find data over all different odh datatypes
 
 ## Datasets
+
+### Common Structures
+
+* [[Operationschedule Format]] <br>
+  How are openingtimes stored on Opendatahub Tourism
+
 ### Accomodation
 * [[Total count of lodging structures]] <br>
   How total count of lodging structures from LTS is composed
