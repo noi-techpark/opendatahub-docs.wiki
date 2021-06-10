@@ -10,8 +10,8 @@ https://tourism.api.opendatahub.bz.it/v1/Find
 
 ## Optional parameters
 - `odhtype` --> (String) Pass the odhtypes where the search is done, the odhtypes are visible on https://tourism.api.opendatahub.bz.it/v1/ Simply comma separate the desired odhtype where the search should be done  
-- `searchbasetext' --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance  
-- `filteronfields' --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName"  
+- `searchbasetext` --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance  
+- `filteronfields` --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName"  
 - `limitto` --> (Number) By default search results are limited to 5 results per searched entity, can be increased here  
 
 Known Generic ODH parameters:
