@@ -6,6 +6,8 @@
 * [[License status: How much CC0 data is in ODH Tourism]] <br>
   Overview on how many records contain CC0 data in the ODH
 
+* [[Which license has the dataset?]] <br>  
+
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
 
