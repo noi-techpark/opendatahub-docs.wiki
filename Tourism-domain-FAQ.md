@@ -3,8 +3,14 @@
 ## General
 * [[How do I get an authorization token for API?]]
 
-* [[License status: How much CC0 data is in ODH]] <br>
+* [[License status: How much CC0 data is in ODH Tourism]] <br>
   Overview on how many records contain CC0 data in the ODH
+
+* [[Using rawfilter and rawsort on the Tourism Api]] <br>
+  How to use the custom filtering/sorting ODH Tourism api offers
+
+* [[Search over all Entities in ODH Tourism api]] <br>
+  How to use the api to find data over all different odh datatypes
 
 ## Datasets
 ### Accomodation
