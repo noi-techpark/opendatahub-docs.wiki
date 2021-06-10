@@ -6,8 +6,11 @@
 * [[License status: How much CC0 data is in ODH Tourism]] <br>
   Overview on how many records contain CC0 data in the ODH
 
-* [[Common parameters, fields, language, searchfilter, removenullvalues, geosort, updatefrom]] <br>
+* [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
+
+* [[Geosorting and Locationfilter usage]] <br>
+  How to use Geosorting and Location Filter on ODH Tourism api
 
 * [[Using rawfilter and rawsort on the Tourism Api]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
