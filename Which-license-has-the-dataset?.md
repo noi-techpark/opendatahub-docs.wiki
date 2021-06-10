@@ -6,10 +6,10 @@ Each record of a dataset has a license Information
 ```json
 "LicenseInfo": 
    {
-      "Author: "",
+      "Author": "",
       "License": "CC0",
       "ClosedData": false,
-      ""LicenseHolder": "https://example.com"
+      "LicenseHolder": "https://example.com"
 },
 ```
 
