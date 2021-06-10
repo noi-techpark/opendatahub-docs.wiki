@@ -19,10 +19,11 @@ https://tourism.api.opendatahub.bz.it/v1
   "Id": "it.bz.opendatahub.odhactivitypoi",
   "ApiIdentifier": "ODHActivityPoi",
   "OdhType": "odhactivitypoi",
-  "Description": "Activities Pois and Gastronomies of South Tyrol from various Data Sources (LTS, Suedtirol Wein, Siag, IDM...)",
+  "Description": "Activities Pois and Gastronomies of South Tyrol from various Data Sources 
+(LTS, Suedtirol Wein, Siag, IDM...)",
   "License": "CC0/Proprietary",
   "SwaggerUrl": "https://tourism.api.opendatahub.bz.it/swagger/index.html#/ODHActivityPoi",
   "Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi"
  }
 ]
-``
+```
