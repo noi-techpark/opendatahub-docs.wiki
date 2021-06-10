@@ -43,9 +43,9 @@ Structure
   }
 ],
 ```
-- `State`: 
+- `State`:  
 1 = closed   
 2 = open  
-- `Timecode` : 
+- `Timecode` :  
 1 = standard opening time  
 2 = warm meals
