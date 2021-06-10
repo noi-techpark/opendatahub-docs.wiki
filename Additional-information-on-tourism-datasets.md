@@ -7,18 +7,22 @@ https://tourism.api.opendatahub.bz.it/v1
 
 - `Id`: ODH Identifier
 - `ApiIdentifier` : The endpoint where data is available
-- `ApiIdentifier` : The endpoint where data is available
-- `ApiIdentifier` : The endpoint where data is available
+- `OdhType` : ODH Type of the data
+- `Description` : Short Description what the dataset contains
+- `License` : Data is available under what licenses
+- `SwaggerUrl` : Link to swagger whith additional documentation of the parameter use
+- `Self` : Link to the data
 
 ```json
 [
-{
-ApiIdentifier: "ODHActivityPoi",
-Id: "it.bz.opendatahub.odhactivitypoi",
-OdhType: "odhactivitypoi",
-Description: "Activities Pois and Gastronomies of South Tyrol from various Data Sources (LTS, Suedtirol Wein, Siag, IDM...)",
-License: "CC0/Proprietary",
-SwaggerUrl: "https://tourism.api.opendatahub.bz.it/swagger/index.html#/ODHActivityPoi",
-Self: "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi"
-}
+ {
+  "Id": "it.bz.opendatahub.odhactivitypoi",
+  "ApiIdentifier": "ODHActivityPoi",
+  "OdhType": "odhactivitypoi",
+  "Description": "Activities Pois and Gastronomies of South Tyrol from various Data Sources (LTS, Suedtirol Wein, Siag, IDM...)",
+  "License": "CC0/Proprietary",
+  "SwaggerUrl": "https://tourism.api.opendatahub.bz.it/swagger/index.html#/ODHActivityPoi",
+  "Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi"
+ }
+]
 ``
