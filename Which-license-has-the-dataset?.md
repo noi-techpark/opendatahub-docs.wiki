@@ -15,7 +15,7 @@ Each record of a dataset has a license Information
 
 This license Information refers to the record itself
 
-##License information of single resources
+## License information of single resources
 
 Where possible, Opendatahub shows the license Information of a specific resource at example of an image
 
