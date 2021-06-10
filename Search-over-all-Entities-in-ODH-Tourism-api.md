@@ -5,21 +5,21 @@ https://tourism.api.opendatahub.bz.it/v1/Find
 # Parameters
 
 ## Required parameter
-term  --> (String) Search Term  
-language --> (String) de,it,en ... by default en is searched  
+- `term` --> (String) Search Term  
+- `language` --> (String) de,it,en ... by default en is searched  
 
 ## Optional parameters
-odhtype --> (String) Pass the odhtypes where the search is done, the odhtypes are visible on https://tourism.api.opendatahub.bz.it/v1/ Simply comma separate the desired odhtype where the search should be done  
-searchbasetext --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance  
-filteronfields --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName"  
-limitto --> (Number) By default search results are limited to 5 results per searched entity, can be increased here  
+- `odhtype` --> (String) Pass the odhtypes where the search is done, the odhtypes are visible on https://tourism.api.opendatahub.bz.it/v1/ Simply comma separate the desired odhtype where the search should be done  
+- `searchbasetext' --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance  
+- `filteronfields' --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName"  
+- `limitto` --> (Number) By default search results are limited to 5 results per searched entity, can be increased here  
 
 Known Generic ODH parameters:
 
-fields --> (String) odh fieldsfilter Display other fields in the search result
-rawfilter --> (String) odh rawfilter
-rawsort --> (String) odh rawsort
-removenullvalues --> (Boolean) remove null values from output default: false
+- `fields` --> (String) odh fieldsfilter Display other fields in the search result
+- `rawfilter` --> (String) odh rawfilter
+- `rawsort` --> (String) odh rawsort
+- `removenullvalues` --> (Boolean) remove null values from output default: false
 
 ## Explanation
 
@@ -33,7 +33,9 @@ The search is done by default over the odh entities
 -webcam
 -venue
 
-By Default, the "Title" field of each Entity is searched. The Title fields can differ at example an Accommodation has Title field in "AccoDetail.en.Name", an ODHActivityPoi has the field "Detail.de.Title"
+By Default, the "Title" field of each Entity is searched. The Title fields can differ.  
+At example an Accommodation has Title field in `AccoDetail.en.Name`, an ODHActivityPoi has the field `Detail.de.Title`.  
+The Search api does this matching odhtype<->Title field automatically and shows the corresponding Title Field in the Response
 
 Response:
 The response shows an overview of totalresults, and results per searched entity
