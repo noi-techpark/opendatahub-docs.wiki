@@ -5,7 +5,7 @@ Each record of a dataset has a license Information
 
 ```json
 "LicenseInfo": 
-   {
+{
       "Author": "",
       "License": "CC0",
       "ClosedData": false,
@@ -22,11 +22,11 @@ Where possible, Opendatahub shows the license Information of a specific resource
 ```json
 "ImageGallery": 
 [
-	{
-		"License": "CC0",
-		"ImageUrl": "https://urltoanimage",
-		"CopyRight": "...",
-		"LicenseHolder": "..."
-	}
+  {
+    "License": "CC0",
+    "ImageUrl": "https://urltoanimage",
+    "CopyRight": "...",
+    "LicenseHolder": "..."
+  } 
 ]
 ```
