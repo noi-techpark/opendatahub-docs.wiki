@@ -18,7 +18,29 @@ Structure
    "OperationScheduleTime": "see next point",
 }
 ```
-- `Type`--> 
-* 1 = Standard
-* 2 = only day + month recurring (year not to consider)
-* 3 = only month recurring (season: year and day not to consider)
+- `Type`:  1 = Standard  
+           2 = only day + month recurring (year not to consider)  
+           3 = only month recurring (season: year and day not to consider)
+
+## OperationScheduleTime
+
+```json
+"OperationScheduleTime": 
+[
+  {
+     "End": "21:00:00",
+     "Start": "09:30:00",
+     "State": 2,
+     "Timecode": 1
+     "Monday": true,
+     "Tuesday": true,
+     "Wednesday": true,
+     "Thursday": true,
+     "Friday": true,
+     "Saturday": true,
+     "Sunday": false,        
+}
+],
+```
+- `State`: 1 = closed, 2 = open
+- `Timecode` : 1 = standard opening time, 2 = warm meals
