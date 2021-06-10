@@ -12,7 +12,7 @@ Also to display only first items of Arrays
 examples for (https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?fields=):
 - `Shortname` : Includes the field Shortname  
 - `Detail` : Includes the object Detail
-- `Detail,ImageGallery,Shortname´ : Includes Object Detail, Array ImageGallery and Property Shortname
+- `Detail,ImageGallery,Shortname` : Includes Object Detail, Array ImageGallery and Property Shortname
 - `Detail.en.Title` : Include Title in English of Detail Object
 - `ODHTags` : Include ODHTags Array
 - `ODHTags.0` : Include ODHTags Array first Element
@@ -21,20 +21,20 @@ examples for (https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?fields=):
 
 ## language
 
-Language Selector ...
+Language Selector.
+Only Content in the selected Language (where content is saved by language) is shown by the json Response.  
+The language filter also filters the data by its `HasLanguage` field. 
 
 ## searchfilter
 
-Search trough titles
+Search trough title fields of the Dataset.  
+If no language is passed, search is done trough all available languages.
 
 ## removenullvalues
 
-Remove Nullvalues from json output
+Remove all `Null` values from json output. Useful for reducing json size.  
+By default set to false, the whole object is shown.
 
 ## updatefrom
 
-Get Data which was updated after the given date
-
-## geosort
-
-How Geosorting works
+Get Data which was updated after the passed date. Format yyyy-MM-dd
