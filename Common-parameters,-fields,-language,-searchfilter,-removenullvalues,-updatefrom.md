@@ -4,11 +4,19 @@ Common parameters are available on the most endpoints of ODH Tourism
 
 ## fields
 
-Select the fields to be included in the output.
+Select the fields to be included in the output. More fields can be selected, simply comma separate it.
 the Id field is always included.
-It is possible to navigate trough Objects and display only first items of Arrays
+It is possible to navigate trough Objects  
+Also to display only first items of Arrays
 
-examples:
+examples for (https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?fields=):
+- `Shortname` : Includes the field Shortname  
+- `Detail` : Includes the object Detail
+- `Detail,ImageGallery,Shortname´ : Includes Object Detail, Array ImageGallery and Property Shortname
+- `Detail.en.Title` : Include Title in English of Detail Object
+- `ODHTags` : Include ODHTags Array
+- `ODHTags.0` : Include ODHTags Array first Element
+- `ODHTags.0.Id` : Include ODHTags Array first Elements Id
 
 
 ## language
