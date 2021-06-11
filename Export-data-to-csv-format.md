@@ -9,4 +9,4 @@ A flat hierarchy is needed
 example: https://tourism.opendatahub.bz.it/api/Accommodation?fields=Id,AccoDetail.de.Name,AccoType.Id&format=csv
 
 ## By setting Request Headers
-Accept "text/csv"
+`Accept "text/csv"`
