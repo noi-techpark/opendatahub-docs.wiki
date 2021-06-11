@@ -20,6 +20,9 @@
 * [[Search over all Entities in ODH Tourism api]] <br>
   How to use the api to find data over all different odh datatypes
 
+* [[Export data to csv format]] <br>
+  How to export json data into csv
+
 ## Datasets
 
 ### Common Structures
