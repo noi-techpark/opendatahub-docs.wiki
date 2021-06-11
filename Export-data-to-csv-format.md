@@ -6,7 +6,7 @@ A flat hierarchy is needed
 ## By adding parameter
 
 `format=csv`  
-example: https://tourism.opendatahub.bz.it/api/Accommodation?fields=Id,AccoDetail.de.Name,AccoType.Id&format=csv
+example: https://tourism.api.opendatahub.bz.it/v1/Accommodation?fields=Id,AccoDetail.de.Name,AccoType.Id&format=csv
 
 ## By setting Request Headers
 `Accept "text/csv"`
