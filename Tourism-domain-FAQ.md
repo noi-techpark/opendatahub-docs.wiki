@@ -23,6 +23,9 @@
 * [[Export data to csv format]] <br>
   How to export json data into csv
 
+* [[Authentication with Postman]] <br>
+  How to use Postman with Oauth 2 Opendatahub Authentication Server
+
 ## Datasets
 
 ### Common Structures
@@ -30,7 +33,7 @@
 * [[Operationschedule Format]] <br>
   How are openingtimes stored on Opendatahub Tourism
 
-### Accomodation
+### Accommodation
 * [[Total count of lodging structures]] <br>
   How total count of lodging structures from LTS is composed
 * [[Accommodation result seems not to be consistent]] <br>
