@@ -8,6 +8,8 @@
 
 * [[Which license has the dataset?]] <br>  
 
+* [[How to get a Image from a http url as https content]] <br>
+
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
 
