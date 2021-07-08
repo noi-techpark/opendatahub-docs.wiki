@@ -1,0 +1,8 @@
+# How to get a Image from a http url as https content
+
+Using the Opendatahub Image Proxy Functionality  
+
+URL: `https://tourism.images.opendatahub.bz.it/api/Image/GetImageByUrl`  
+Parameter: imageurl = original url of the image
+
+Example: `https://tourism.images.opendatahub.bz.it/api/Image/GetImageByUrl?imageurl=http://daten.buergernetz.bz.it/services/weather/graphics/icons/imgsource/wetter/icon_2.png`
