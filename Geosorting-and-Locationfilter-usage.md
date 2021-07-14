@@ -2,12 +2,14 @@
 
 ## Geosorting Functionality
 
-`latitude`: GeoFilter Latitude Format ex. '46.624975'
-`latitude`: GeoFilter Longitude Format ex. '11.369909'
+`latitude`: GeoFilter Latitude Format ex. '46.624975'  
+`latitude`: GeoFilter Longitude Format ex. '11.369909'  
 `radius`: Radius to Search in Meters. Only Object withhin the given point and radius are returned and sorted by distance. 
 
 example call  #
 https://tourism.opendatahub.bz.it/v1/ODHActivityPoi?latitude=46.624975&longitude=11.369909&radius=2000
+
+Note: An active geofilter overwrites a rawsort Parameter
 
 ## Location Filter locfilter
 
