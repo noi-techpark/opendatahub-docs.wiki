@@ -10,6 +10,8 @@
 
 * [[How to get a Image from a http url as https content]] <br>
 
+* [[How a bitmask filter works]] <br>
+
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
 
