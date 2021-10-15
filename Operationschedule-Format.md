@@ -48,4 +48,6 @@ Structure
 2 = open  
 - `Timecode` :  
 1 = standard opening time  
-2 = warm meals
+2 = warm meals  
+3 = time range for pizza  
+4 = time range for snack’s
