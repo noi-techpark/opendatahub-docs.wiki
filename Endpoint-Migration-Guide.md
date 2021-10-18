@@ -42,6 +42,19 @@ ODHActivityPoi --> GpsPoints
 
 ### ODHActivityPoi - Activity
 
+On ODHActivityPoi all filters from Activity are available.  
+activitytype --> Filters by the LTS categorization  
+
 ### ODHActivityPoi - Poi
 
+On ODHActivityPoi all filters from Poi are available.  
+poitype --> Filters by the LTS categorization  
+
 ### ODHActivityPoi - Gastronomy
+
+On ODHActivityPoi all filters from Gastronomy are available.  
+categorycodefilter --> Filters by the LTS Categories
+dishcodefilter--> Filters by the LTS Dish Codes
+ceremonycodefilter--> Filters by the LTS Ceremony Codes
+facilitycodefilter--> Filters by the LTS Facility Codes
+cuisinecodefilter--> Filters by the LTS Cuisine Codes
