@@ -14,6 +14,31 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 
 ### ODHActivityPoi - Gastronomy
 
+* GpsInfo
+
+Gastronomy
+
+```json
+"Gpstype": "GPSCenter",
+"Altitude": 948,
+"Latitude": 46.8979,
+"Longitude": 11.4314,
+`
+ODHActivityPoi --> GpsPoints
+
+```json
+"GpsInfo": [
+{
+"Gpstype": "position",
+"Altitude": 948,
+"Latitude": 46.8979,
+"Longitude": 11.4314,
+"AltitudeUnitofMeasure": "m"
+}
+],
+`
+
+
 ## Filtering compatibility
 
 ### ODHActivityPoi - Activity
