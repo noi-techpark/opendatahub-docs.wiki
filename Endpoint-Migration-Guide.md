@@ -14,7 +14,7 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 
 ### ODHActivityPoi - Gastronomy
 
-**GpsInfo  **
+GpsInfo:
   
 Gastronomy
 
