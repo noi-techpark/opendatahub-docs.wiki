@@ -64,7 +64,7 @@ ODHActivityPoi
 
 ```json
 GpsPoints: {
-position: {
+"position": {
 "Gpstype": "position",
 "Altitude": 948,
 "Latitude": 46.8979,
