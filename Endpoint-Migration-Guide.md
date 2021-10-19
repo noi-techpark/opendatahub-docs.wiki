@@ -10,22 +10,43 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 
 ### ODHActivityPoi - Activity
 
-`Type, SubType, PoiType` fields are different, however they are obsolete and should not be used. We have seen a 1:1 Type assignment is not possible so ODH switched to the multiple Categorization by it's Tags. 
-
+`Type, SubType, PoiType` fields are different, however they are obsolete and should not be used. We have seen a 1:1 Type assignment is not possible so ODH switched to the multiple Categorization by it's Tags.  
+  
+`LTSTags` original Tagging provided by the datasource  
+  
+`ODHTags` ODH Tagging, contains ODH categorization   
+The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
+  
+`Gpstype` English naming used  
+  
+`ActivityTypes` removed, duplicate information, see ODHTags & LTS Tags  
+  
+`DistrictInfo` available  
+  
+`AdditionalPoiInfos.language.Categories` useful to display categorization (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
+  
+`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.MainType and AdditionalPoiInfos.language.SubType` obsolete as described above  
+  
 
 ### ODHActivityPoi - Poi
 
 `Type, SubType, PoiType` fields are different, however they are obsolete and should not be used. We have seen a 1:1 Type assignment is not possible so ODH switched to the multiple Categorization by it's Tags.  
   
 `LTSTags` original Tagging provided by the datasource  
-`ODHTags` ODH Tagging, contains ODH categorization  
+  
+`ODHTags` ODH Tagging, contains ODH categorization   
 The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
+  
 `Gpstype` English naming used  
-`PoiTypes` removed, duplicate information  
+  
+`PoiTypes` removed, duplicate information, see ODHTags & LTS Tags  
+  
 `DistrictInfo` available  
+  
 `AdditionalPoiInfos.language.Categories` useful to display categorization (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
+  
 `AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.MainType and AdditionalPoiInfos.language.SubType` obsolete as described above  
-
+  
 
 ### ODHActivityPoi - Gastronomy
 
