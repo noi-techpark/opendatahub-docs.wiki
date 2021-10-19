@@ -65,11 +65,11 @@ ODHActivityPoi
 ```json
 GpsPoints: {
 position: {
-Gpstype: "position",
-Altitude: 948,
-Latitude: 46.8979,
-Longitude: 11.4314,
-AltitudeUnitofMeasure: "m"
+"Gpstype": "position",
+"Altitude": 948,
+"Latitude": 46.8979,
+"Longitude": 11.4314,
+"AltitudeUnitofMeasure": "m"
 }
 }
 ```
