@@ -17,7 +17,7 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 `ODHTags` ODH Tagging, contains ODH categorization   
 The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
   
-`Gpstype` English naming used  
+`GpsPoints` English naming for Gpstype used  
   
 `ActivityTypes` removed, duplicate information, see ODHTags & LTS Tags  
   
@@ -37,7 +37,7 @@ The Tagging can differ, it is up to the data consumer which Tagging he would use
 `ODHTags` ODH Tagging, contains ODH categorization   
 The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
   
-`GpsPoints` English naming used  
+`GpsPoints` English naming for Gpstype used  
   
 `PoiTypes` removed, duplicate information, see ODHTags & LTS Tags  
   
