@@ -12,6 +12,12 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 
 ### ODHActivityPoi - Poi
 
+`Type, SubType, PoiType` fields are different, however they are obsolete and should not be used. We have seen a 1:1 Type assignment is not possible so ODH switched to the multiple Categorization by it's Tags.  
+  
+`LTSTags` original Tagging provided by the datasource  
+`ODHTags` ODH Tagging, contains ODH categorization  
+The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags
+
 ### ODHActivityPoi - Gastronomy
 
 GpsInfo:
@@ -42,13 +48,22 @@ ODHActivityPoi --> GpsPoints
 
 ### ODHActivityPoi - Activity
 
-On ODHActivityPoi all filters from Activity are available.  
-activitytype --> Filters by the LTS categorization  
+On ODHActivityPoi all filters from Activity are available.   
+activitytype --> Filters by the LTS categorization. Find all available categorizations on this list https://tourism.api.opendatahub.bz.it/v1/ActivityTypes  
 
 ### ODHActivityPoi - Poi
 
-On ODHActivityPoi all filters from Poi are available.  
-poitype --> Filters by the LTS categorization  
+On ODHActivityPoi all filters from the Poi Endpoint are available.  
+poitype --> Filters by the LTS categorization. Find all available categorizations on this list https://tourism.api.opendatahub.bz.it/v1/PoiTypes  
+Simply Pass the Bitmask  
+If poitype is passed, the subtype Filter can be used also for the subtypes defined in the list.  
+  
+Example, we filter on Shops (Bitmask 2) and Subtype Antiques (Bitmask 2) + Flowers (Bitmask 4)
+poitype=2  
+subtype=6  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?poitype=2&subtype=6  
+same as 
+https://tourism.api.opendatahub.bz.it/v1/Poi?poitype=2&subtype=6  
 
 ### ODHActivityPoi - Gastronomy
 
@@ -58,3 +73,5 @@ dishcodefilter--> Filters by the LTS Dish Codes
 ceremonycodefilter--> Filters by the LTS Ceremony Codes
 facilitycodefilter--> Filters by the LTS Facility Codes
 cuisinecodefilter--> Filters by the LTS Cuisine Codes
+
+Find all available categorizations for Gastronomies on this list https://tourism.api.opendatahub.bz.it/v1/GastronomyTypes
