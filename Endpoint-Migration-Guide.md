@@ -17,6 +17,7 @@ The new Endpoint is compatible with the old Endpoints, all filtering possibiliti
 `LTSTags` original Tagging provided by the datasource  
 `ODHTags` ODH Tagging, contains ODH categorization  
 The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags
+`Gpstype` English naming used  
 
 ### ODHActivityPoi - Gastronomy
 
