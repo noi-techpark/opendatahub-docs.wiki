@@ -37,7 +37,7 @@ The Tagging can differ, it is up to the data consumer which Tagging he would use
 `ODHTags` ODH Tagging, contains ODH categorization   
 The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
   
-`Gpstype` English naming used  
+`GpsPoints` English naming used  
   
 `PoiTypes` removed, duplicate information, see ODHTags & LTS Tags  
   
@@ -50,7 +50,7 @@ The Tagging can differ, it is up to the data consumer which Tagging he would use
 
 ### ODHActivityPoi - Gastronomy
 
-GpsInfo:
+All Gps Information has moved to Property "GpsPoints"  
   
 Gastronomy
 
@@ -60,19 +60,26 @@ Gastronomy
 "Latitude": 46.8979,
 "Longitude": 11.4314,
 ```
-ODHActivityPoi --> GpsPoints
+ODHActivityPoi 
 
 ```json
-"GpsInfo": [
-{
-"Gpstype": "position",
-"Altitude": 948,
-"Latitude": 46.8979,
-"Longitude": 11.4314,
-"AltitudeUnitofMeasure": "m"
+GpsPoints: {
+position: {
+Gpstype: "position",
+Altitude: 948,
+Latitude: 46.8979,
+Longitude: 11.4314,
+AltitudeUnitofMeasure: "m"
 }
-],
 ```
+  
+`ODHTags` ODH Categorization 
+  
+`CategoryCodes` LTS Categorization
+  
+`DishRates, Facilities, CapacityCeremony, ` also on ODHActivityPoi  
+
+`AccommodationId` (Gastronomy) moved to `RelatedContent`  
 
 ## Filtering compatibility
 
@@ -98,10 +105,10 @@ https://tourism.api.opendatahub.bz.it/v1/Poi?poitype=2&subtype=6
 ### ODHActivityPoi - Gastronomy
 
 On ODHActivityPoi all filters from Gastronomy are available.  
-categorycodefilter --> Filters by the LTS Categories
-dishcodefilter--> Filters by the LTS Dish Codes
-ceremonycodefilter--> Filters by the LTS Ceremony Codes
-facilitycodefilter--> Filters by the LTS Facility Codes
-cuisinecodefilter--> Filters by the LTS Cuisine Codes
+categorycodefilter --> Filters by the LTS Categories  
+dishcodefilter--> Filters by the LTS Dish Codes  
+ceremonycodefilter--> Filters by the LTS Ceremony Codes  
+facilitycodefilter--> Filters by the LTS Facility Codes  
+cuisinecodefilter--> Filters by the LTS Cuisine Codes  
 
 Find all available categorizations for Gastronomies on this list https://tourism.api.opendatahub.bz.it/v1/GastronomyTypes
