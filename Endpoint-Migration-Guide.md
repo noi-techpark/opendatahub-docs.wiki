@@ -71,6 +71,7 @@ Latitude: 46.8979,
 Longitude: 11.4314,
 AltitudeUnitofMeasure: "m"
 }
+}
 ```
   
 `ODHTags` ODH Categorization 
@@ -80,7 +81,9 @@ AltitudeUnitofMeasure: "m"
 `DishRates, Facilities, CapacityCeremony, ` also on ODHActivityPoi  
 
 `AccommodationId` (Gastronomy) moved to `RelatedContent`  
-
+  
+AdditionalPoiInfos.language.Categories useful to display categorization (some Tags are marked ad Categories to display and this Tags will be present here in all languages)
+  
 ## Filtering compatibility
 
 ### ODHActivityPoi - Activity
