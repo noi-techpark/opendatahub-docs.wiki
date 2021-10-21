@@ -13,11 +13,11 @@ Currently Opendatahub Tourism uses two different types of accounts:
 
 ### Service Account (Oauth2 client_credentials flow)
   
-Used for Machine2Machine communication. 
+Used for Machine2Machine communication.   
 `client_id`  
 `client_secret`  
 `scope` 
-has to be passed
+has to be passed  
 Of course you should got a valid client_id/client_secret from the Opendatahub Support.  
   
 ### Username / Password (Oauth2 password flow)
@@ -28,15 +28,18 @@ Of course you should got a valid client_id/client_secret from the Opendatahub Su
 `client_secret`  
 `scope`  
 has to be passed
-
+Of course you should got a valid username/password/client_id/client_secret from the Opendatahub Support.  
 
 ## Tools to use
 
-There are mainly three possibilities
-1. Swagger
+There are more possibilities to deal with Authorization
+
+### Programmatically
+
+### Swagger
 Go to swagger -> Click "Authorize" -> Fill in your credentials and Login -> Close Popup -> Click "Try it out" and do your requests
 
-2. Command line using curl with the bearer token
+### Command line using curl with the bearer token
 
-3. Postman
+###  Postman
 Checkout this howto to use postman: https://opendatahub.readthedocs.io/en/latest/howto/postman.html#getting-a-new-authorisation-token
