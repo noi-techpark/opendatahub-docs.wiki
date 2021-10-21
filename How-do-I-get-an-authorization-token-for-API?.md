@@ -29,7 +29,7 @@ Of course you should have a valid client_id/client_secret from the Opendatahub S
 ### Username / Password (Oauth2 password flow)
   
 Used for User Access.  
-`grant_type=password` 
+`grant_type=password`  
 `username`  
 `password`  
 `client_id`  
@@ -41,7 +41,7 @@ Of course you should got a valid username/password/client_id/client_secret from 
 ### Username / Password (Oauth2 refresh_token flow)
   
 Used to retrieve an access_token with the longer valid refresh_token.  
-`grant_type=refresh_token` 
+`grant_type=refresh_token`  
 `refresh_token`  
 `client_id`  
 `client_secret`  
