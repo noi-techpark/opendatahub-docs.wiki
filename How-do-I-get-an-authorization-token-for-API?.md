@@ -1,4 +1,4 @@
-# How to get a token general information
+## How to get a token general information
 
 To access Opendatahub Tourism as an authorized user you need
 
@@ -10,16 +10,16 @@ The endpoint to retrieve the token is https://auth.opendatahub.bz.it/auth/realms
 Currently Opendatahub Tourism uses two different types of accounts:
 
 
-## Service Account (Oauth2 client_credentials flow)
+### Service Account (Oauth2 client_credentials flow)
   
 Used for Machine2Machine communication. 
 Simply pass `client_id` and `client_secret` to retrieve the token.  
 Of course you should got a valid client_id/client_secret from the Opendatahub Support.  
   
-## Username / Password (Oauth2 password flow)
+### Username / Password (Oauth2 password flow)
   
 
-# Tools to use
+## Tools to use
 
 There are mainly three possibilities
 1. Swagger
