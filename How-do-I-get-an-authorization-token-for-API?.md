@@ -60,8 +60,7 @@ Many Frameworks allows to add the Oauth 2.0 support by adding some librarys or C
   
 ### Swagger
 Go to swagger -> Click "Authorize" -> Fill in all your credentials and Login -> Close Popup -> Click "Try it out" and do your requests.  
-The Bearer Token is automatically added. But be careful if the token expires a Re-Login is needed.  
-Otherwise no
+The Bearer Token is automatically added. But be careful if the token expires a Re-Login is needed. (Because no 401 is returned only the additional data is not returned anymore, as mentioned above)  
 
 ### Command line using curl with the bearer token
   
@@ -73,5 +72,5 @@ Use the token by retrieving ODH example:
 ###  Postman
 Use the "Authorization" Tab on Postman. Set "Type" to "Oauth 2.0". Choose the right grant_type and fill in all credentials.  
 Try "Get new Access Token" and if a valid Token is retrieved, "Use Token" will add the token to the header.  
-Also here like on swagger, if the token has become invalid, renew it with "Get new Access Token".
+Also here like on swagger, if the token has become invalid, renew it with "Get new Access Token". (Because no 401 is returned only the additional data is not returned anymore, as mentioned above)
 
