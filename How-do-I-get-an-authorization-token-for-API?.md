@@ -2,12 +2,12 @@
 
 Guide to access Opendatahub Tourism as an authorized user.  
   
-Opendatahub uses Oauth 2.0 Authentication, as Authentication Server the Open Source Identity and Access Management **Keycloak** is used. 
+Opendatahub uses Oauth 2.0 Authentication, as Authentication Server the Open Source Identity and Access Management Solution **Keycloak** is used. 
 The Authentication Server provides Tokens with a certain validity.  
   
 `access_token` has a validity of 300 seconds
 `refresh_token` has a validity of 7200 seconds
-
+  
 The access_token has to be added on each request as a Authorization Header (Authorization Bearer 'token').  
 The endpoint to retrieve the token is https://auth.opendatahub.bz.it/auth/realms/noi/protocol/openid-connect/token  
 The scope to pass is `openid`
