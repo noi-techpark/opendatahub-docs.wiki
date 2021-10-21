@@ -46,7 +46,7 @@ The Bearer Token is automatically added. But be careful if the token expires a R
 Get the Token example:  
 `curl -d "grant_type=password&username=USERNAME&password=PASSWORD&client_id=CLIENT_ID&client_secret=CLIENT_SECRET"  -X POST -H 'Accept: application/json' -H 'Content-Type: application/x-www-form-urlencoded' ENDPOINTURL`  
 Use the token by retrieving ODH example:  
-`curl -H 'Authorization: Bearer BEARERTOKEN' -H 'Referer: REFERER' ODHURL`  
+`curl -H 'Authorization: Bearer BEARERTOKEN' -X GET ODHURL`  
 
 ###  Postman
 Use the "Authorization" Tab on Postman. Set "Type" to "Oauth 2.0". Choose the right grant_type and fill in all credentials.  
