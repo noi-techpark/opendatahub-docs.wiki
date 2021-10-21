@@ -2,13 +2,17 @@
 
 Guide to access Opendatahub Tourism as an authorized user.  
   
-Opendatahub uses Oauth2 Authentication on our Authentication Server Keycloak. 
-The Authentication Server provides a Bearer Token with a certain validity.  
-This Bearer token has to be added on each request as a Authorization Header (Authorization Bearer tokeninformation).  
+Opendatahub uses Oauth 2.0 Authentication, as Authentication Server the Open Source Identity and Access Management **Keycloak** is used. 
+The Authentication Server provides Tokens with a certain validity.  
+  
+`access_token` has a validity of 300 seconds
+`refresh_token` has a validity of 7200 seconds
+
+The access_token has to be added on each request as a Authorization Header (Authorization Bearer 'token').  
 The endpoint to retrieve the token is https://auth.opendatahub.bz.it/auth/realms/noi/protocol/openid-connect/token  
 The scope to pass is `openid`
   
-Currently Opendatahub Tourism uses two different types of accounts:
+Currently Opendatahub Tourism uses different types of Oauth Grant Types:
 
 ### Service Account (Oauth2 client_credentials flow)
   
@@ -21,14 +25,28 @@ has to be passed
 Of course you should have a valid client_id/client_secret from the Opendatahub Support.  
   
 ### Username / Password (Oauth2 password flow)
+  
+Used for User Access.  
 `grant_type=password` 
-`username `  
+`username`  
 `password`  
 `client_id`  
 `client_secret`  
 `scope`  
 has to be passed  
 Of course you should got a valid username/password/client_id/client_secret from the Opendatahub Support.  
+
+### Username / Password (Oauth2 refresh_token flow)
+  
+Used to retrieve an access_token with the longer valid refresh_token.  
+`grant_type=refresh_token` 
+`refresh_token`  
+`client_id`  
+`client_secret`  
+`scope`  
+has to be passed  
+Of course you should got a valid client_id/client_secret from the Opendatahub Support and a valid refresh token from a Request you made before.  
+  
   
 ## Tools to use
 
