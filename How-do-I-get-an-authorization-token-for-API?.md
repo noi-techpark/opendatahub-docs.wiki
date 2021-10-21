@@ -1,4 +1,4 @@
-## How to get a token general information
+## General information
 
 To access Opendatahub Tourism as an authorized user you need
 
