@@ -6,6 +6,7 @@ Opendatahub uses Oauth2 Authentication on our Authentication Server Keycloak.
 The Authentication Server provides a Bearer Token with a certain validity.
 This Bearer token has to be added on each request as a Authorization Header (Authorization Bearer tokeninformation).  
 The endpoint to retrieve the token is https://auth.opendatahub.bz.it/auth/realms/noi/protocol/openid-connect/token
+The scope to pass is "openid"
 
 Currently Opendatahub Tourism uses two different types of accounts:
 
@@ -13,11 +14,21 @@ Currently Opendatahub Tourism uses two different types of accounts:
 ### Service Account (Oauth2 client_credentials flow)
   
 Used for Machine2Machine communication. 
-Simply pass `client_id` and `client_secret` to retrieve the token.  
+`client_id`  
+`client_secret`  
+`scope` 
+has to be passed
 Of course you should got a valid client_id/client_secret from the Opendatahub Support.  
   
 ### Username / Password (Oauth2 password flow)
-  
+ 
+`username `  
+`password`  
+`client_id`  
+`client_secret`  
+`scope`  
+has to be passed
+
 
 ## Tools to use
 
