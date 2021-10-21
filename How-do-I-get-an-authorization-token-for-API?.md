@@ -41,7 +41,10 @@ Go to swagger -> Click "Authorize" -> Fill in your credentials and Login -> Clos
 
 ### Command line using curl with the bearer token
 
-curl -d "grant_type=password&username=USERNAME&password=PASSWORD&client_id=CLIENT_ID&client_secret=CLIENT_SECRE"  -X POST -H 'Accept: application/json' -H 'Content-Type: application/x-www-form-urlencoded' ENDPOINTURL 
+Get the Token example:  
+`curl -d "grant_type=password&username=USERNAME&password=PASSWORD&client_id=CLIENT_ID&client_secret=CLIENT_SECRE"  -X POST -H 'Accept: application/json' -H 'Content-Type: application/x-www-form-urlencoded' ENDPOINTURL` 
+Use the token by retrieving ODH example:
+`curl -H 'Authorization: Bearer BEARERTOKEN' -H 'Referer: REFERER' ODHURL`  
 
 ###  Postman
 Checkout this howto to use postman: https://opendatahub.readthedocs.io/en/latest/howto/postman.html#getting-a-new-authorisation-token
