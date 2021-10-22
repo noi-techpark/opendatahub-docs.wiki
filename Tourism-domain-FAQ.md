@@ -2,6 +2,7 @@
 
 ## General
 * [[How do I get an authorization token for API?]]
+  All Infos about getting more data from Open data Hub if i have valid credentials
 
 * [[License status: How much CC0 data is in ODH Tourism]] <br>
   Overview on how many records contain CC0 data in the ODH
@@ -26,9 +27,6 @@
 
 * [[Export data to csv format]] <br>
   How to export json data into csv
-
-* [[Authentication with Postman]] <br>
-  How to use Postman with Oauth 2 Opendatahub Authentication Server
 
 ## Datasets
 
