@@ -1,7 +1,7 @@
 # Overview
 
 ## General
-* [[How do I get an authorization token for API?]]
+* [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
 * [[License status: How much CC0 data is in ODH Tourism]] <br>
