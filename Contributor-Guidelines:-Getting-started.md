@@ -86,3 +86,70 @@ Examples: https://github.com/noi-techpark/authentication-server-examples
 Or you can also take a look at these projects:
 - Spring Boot: https://github.com/noi-techpark/davinci-innovation-scoreboard-api
 - Nuxt.js: https://github.com/noi-techpark/davinci-innovation-scoreboard-web
+
+
+
+
+## Workflow Guidelines
+
+### Source Code
+
+In this section we will guide you through our desired collaboration workflow. This should help you to understand how to organize the work and how to assign the tasks to us.
+
+First, we organize our repositories with two main branches: the main (master for old projects) and the development branch.
+
+The main branch represents the currently running version of the application in production. All the code that gets merged into master will be automatically deployed to production. However, you don’t have to take this branch into consideration at all, because all pull requests must have the development branch as destination and not the master branch.
+
+The development branch on the other hand represents the currently running version of the application on the test environment. Also the code of this branch gets automatically deployed to the test environment. And this branch should also be the destination branch of all our pull requests.
+
+Second, all the pull requests should follow if possible these rules:
+
+- **Start your work with a Pull request**
+  Mark it as draft or put the prefix “wip” for work in progress into the title
+
+
+- **Only include one feature per pull request**
+  Don’t include too many features into one pull request. Ideally, just one feature/task should be part of one pull request.
+
+
+- **Only touch relevant files**
+  If some files don’t have to do with the pull request, then please don’t change them.
+
+
+- **Make sure your code is clean**
+  Clean up the code before committing. This includes for example adjusting the formatting and removing all debug logs.
+
+
+- **Check the project CI**
+  Make sure your commits are passing the CI and inspect all issues the CI is reporting.
+
+
+- **Resolve merge conflicts**
+  Provide a pull request without merge conflicts, monitor the pull request by yourself.
+
+
+- **Submit a running solution**
+  The tests in the pull request must pass and the application should not break. Monitor and fix eventual CI alerts and errors by yourself.
+
+
+A more in depth explanation including screenshots can be found here: https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html#create-a-pull-request)
+
+
+## Project Management
+
+Use your Kanban to signal project progress. Monitor all Kanban Issues and move them through the defined lanes (Backlog, To Estimate, To Do, In Progress, To Review, Done).
+(NOI only) means that Moving an issue to this lane can be done only by NOI.
+
+- **Backlog**: Issues that have not been started and assigned yet
+
+- **To Estimate (NOI only)**: Big Issues where we need a proper effort estimation 
+
+- **To Do (NOI only)**: Assigned Issues that should be solved
+
+- **In Progress**: signal us that you are working on this issue
+
+- **To Review**: Issue that has been done (ex. with associated PR) and needs to be reviewed by NOI
+
+- **Done (NOI only)**: Reviewed Issues by NOI where all work is done 
+
+If you find your own Issues or Questions open an issue and put it into the Backlog.
