@@ -15,7 +15,7 @@ This wiki is the place for additional information alongside the [Official Open D
 
 ## General Guidelines for new developers
 * [[Contributor Guidelines: Getting started]]
-* [Git Guidelines](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
+* [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 
 
 ## Software Licenses
