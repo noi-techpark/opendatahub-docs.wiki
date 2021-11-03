@@ -1,5 +1,3 @@
-# Contributor Guidelines: Getting started 
-
 This document describes guidelines and rules that have to be considered and should be followed for all our projects. These points help us to maintain all our projects and to ensure every application runs as expected on our servers.
 
 In addition, it describes how we work together and how we would like you to structure and organize your work. Like this we can make sure to keep an overview of all running projects and track progress.
