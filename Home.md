@@ -14,7 +14,9 @@ This wiki is the place for additional information alongside the [Official Open D
 # Guidelines and Policies for the team to follow
 
 ## General Guidelines for new developers
-[[Getting started]]
+* [[Contributor Guidelines: Getting started]]
+* [Git Guidelines](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
+
 
 ## Software Licenses
 
