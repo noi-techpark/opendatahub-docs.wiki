@@ -13,6 +13,9 @@ This wiki is the place for additional information alongside the [Official Open D
 
 # Guidelines and Policies for the team to follow
 
+## General Guidelines for new developers
+[[Getting started]]
+
 ## Software Licenses
 
 1. All repositories _have to (mandatory)_ include a license under which the source code is released. By default we release source code in our repositories under the [AGPL-3.0-or-later](https://spdx.org/licenses/AGPL-3.0-or-later.html). 
