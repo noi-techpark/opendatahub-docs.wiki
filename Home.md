@@ -16,6 +16,7 @@ This wiki is the place for additional information alongside the [Official Open D
 ## General Guidelines for new developers
 * [[Contributor Guidelines: Getting started]]
 * [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
+* [[Temporary Docker Servers]] to outsource pipeline development and integration
 
 
 ## Software Licenses
