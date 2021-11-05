@@ -9,7 +9,7 @@ For example, with the server name `temp-mqtt-broker`...
 
 - Go to [AWS Instances on EC2](https://eu-west-1.console.aws.amazon.com/ec2/v2/home?region=eu-west-1#Instances:instanceState=running)
 - Launch a new instance from the template `temp-server`
-- Set 4 parameters: 
+- Set parameters: 
   - `Project`: The project it belongs to, mostly `OpenDataHub` (for cost accounting)
   - `Name`: The name of this server, must always start with `temp-` as prefix, plus the name of the service we are integrating with this server
   - `Backup`: Always `false`, we do not need backups for temporary servers
