@@ -23,8 +23,13 @@ examples for (https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?fields=):
 ## language
 
 Language Selector.
-Only Content in the selected Language (where content is saved by language) is shown by the json Response.  
-The language filter also filters the data by its `HasLanguage` field. 
+The language selector crops the json to show only the selected language in the json Response.  
+
+## langfilter
+
+Language Filter.
+Only Content available in the filtered Language is returned.  
+The langfilter filters the data by its `HasLanguage` field.
 
 ## searchfilter
 
