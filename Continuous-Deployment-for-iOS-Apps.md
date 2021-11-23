@@ -53,7 +53,39 @@ go to "Certificates" and click on + as seen in the [Apple Developer Docs](https:
 
    ```
 
-# On your repository create a GitHub Action file
+# On your repository 
+
+## Create a `exportOptions.plist` file
+
+Take the following snippet and change to your `teamID` and bundle ID:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>method</key>
+    <string>app-store</string>
+    <key>teamID</key>
+    <string>5V2Q9SWB7H</string>
+    <key>destination</key>
+    <string>export</string>
+    <key>uploadSymbols</key>
+    <true/>
+    <key>uploadBitcode</key>
+    <true/>
+	<key>provisioningProfiles</key>
+    <dict>
+        <key>it.bz.noi.community</key>
+        <string>it.bz.noi.community</string>
+    </dict>
+    <key>signingCertificate</key>
+    <string>Apple Distribution</string>
+</dict>
+</plist>
+```
+
+## Create a GitHub Action file
 
 - Create a folder `.github`
 - add a file `main.yml`
