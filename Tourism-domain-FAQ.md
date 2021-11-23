@@ -40,19 +40,19 @@
 
 * [[Prefix of IDs (Examples: GASTRO, smgpoi)]]
 
-*[[When are venues active?]]
+* [[When are venues active?]]
 
-*[[What is the total count of lodging structures?]]
+* [[What is the total count of lodging structures?]]
 
-*[[Can company details be shared with third parties?]]
+* [[Can company details be shared with third parties?]]
 
-*[[How is WineAward related content created?]]
+* [[How is WineAward related content created?]]
 
-*[[Where and how are new smgtag/odhtags created?]]
+* [[Where and how are new smgtag/odhtags created?]]
 
-*[[Who can modify Badges?]]
+* [[Who can modify Badges?]]
 
-*[[How do Activities and Pois sync between TIC Web and ODH?]]
+* [[How do Activities and Pois sync between TIC Web and ODH?]]
 
 
 
