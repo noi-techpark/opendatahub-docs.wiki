@@ -42,7 +42,7 @@ go to "Certificates" and click on + as seen in the [Apple Developer Docs](https:
 
 3) Go to profiles, create your App Store provisioning profile with the certificate above and download it
 
-4) Encrypt both with and move them to .github/secrets
+4) Encrypt both with your secret `IOS_KEY_PASSPHRASE` and move them to .github/secrets
 
    ```sh
    gpg --symmetric --cipher-algo AES256 ios_distribution.cer
