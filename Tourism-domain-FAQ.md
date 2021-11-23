@@ -52,7 +52,7 @@
 
 *[[Who can modify Badges?]]
 
-*[[How do Activities & Pois sync between TIC Web and ODH?]]
+*[[How do Activities and Pois sync between TIC Web and ODH?]]
 
 
 
