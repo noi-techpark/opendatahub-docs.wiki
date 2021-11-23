@@ -1,7 +1,7 @@
 # Preparation on the Google Play Store
 
-> We use the NOI Community App as an example throughout this tutorial, which has an 
-> App Name called `NOI-Community App` and a App ID `it.bz.noi.community`...
+*We use the NOI Community App as an example throughout this tutorial, which has an 
+App Name called `NOI-Community App` and a App ID `it.bz.noi.community`...*
 
 - Go to https://play.google.com/console
 - Login with the developer account `NOI Techpark` with [credentials from Passbolt](https://passwords.testingmachine.eu/app/passwords/view/9b73b123-f224-4f8c-bb70-b34b1025918f)
@@ -13,13 +13,17 @@
 
 # Prepare secrets on GitHub
 
-Create secrets under [GitHub>Settings>Secrets](https://github.com/noi-techpark/it.bz.noi.community.android/settings/secrets/actions):
-- GOOGLE_SERVICES_JSON
-- KEYSTORE_ALIAS
-- KEYSTORE_PASSWORD
-- KEYSTORE_PASSWORD_FOR_KEY
-- KEYSTORE_SIGNING_KEY
-- SERVICE_ACCOUNT_JSON
+Create secrets under [GitHub>Settings>Secrets](https://github.com/noi-techpark/it.bz.noi.community.android/settings/secrets/actions) (choose your repository):
+- `GOOGLE_SERVICES_JSON`
+- `KEYSTORE_ALIAS`
+- `KEYSTORE_PASSWORD`
+- `KEYSTORE_PASSWORD_FOR_KEY`
+- `KEYSTORE_SIGNING_KEY`
+- `SERVICE_ACCOUNT_JSON`
+
+To get these credentials, please follow these instructions: https://www.raywenderlich.com/19407406-continuous-delivery-for-android-using-github-actions#toc-anchor-020
+
+The exceptions to the documentation above is, that we create an `.aab` bundle and not an `.apk` anymore, since that is deprecated now. The `mapping.txt` file is also already included in the `.aab` bundle, therefore we omit this step.
 
 # On your repository create a GitHub Action file
 
