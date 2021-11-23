@@ -107,3 +107,20 @@ jobs:
           status: completed
 
 ```
+
+
+The **incremental build number** step works only with the following 
+addition to your `build.gradle` file under `android { ... }`:
+
+```gradle
+	// Version Code - Start
+	def Properties versionProps = new Properties()
+	def versionPropsFile = file('version.properties')
+
+	if (versionPropsFile.exists()) {
+		versionProps.load(new FileInputStream(versionPropsFile))
+	}
+
+	def code = (versionProps['VERSION_CODE'] ?: "0").toInteger()
+	// Version Code - End
+```
