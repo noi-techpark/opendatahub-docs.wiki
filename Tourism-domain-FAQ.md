@@ -28,6 +28,8 @@
 * [[Export data to csv format]] <br>
   How to export json data into csv
 
+* [[The result set seems incorrect when a structure does not have an active offer]]
+
 ## Datasets
 
 ### Common Structures
