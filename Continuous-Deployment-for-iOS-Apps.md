@@ -27,7 +27,10 @@ When inside https://developer.apple.com/account/resources/certificates/list
 go to "Certificates" and click on + as seen in the [Apple Developer Docs](https://developer.apple.com/account/resources/certificates/add).
 
 1) Create a Signing Request (CSR) (this tutorial assumes you do not have a Mac):
-   See [some openSSL examples](https://www.openssl.org/docs/man1.1.1/man1/openssl-req.html#EXAMPLES) and this [StackOverflow post](https://stackoverflow.com/questions/9471380/create-csr-using-existing-private-key) to get an idea how to do it
+   - Certificate Type: `iOS Distribution`
+   - Certificate Name: `NOI SPA`
+
+   Optionally, for more details on this topic, see [some openSSL examples](https://www.openssl.org/docs/man1.1.1/man1/openssl-req.html#EXAMPLES) and this [StackOverflow post](https://stackoverflow.com/questions/9471380/create-csr-using-existing-private-key) to get an idea how to do it
 
 2) Create a private key and then generate a certificate request from it:
    ```sh
@@ -38,11 +41,12 @@ go to "Certificates" and click on + as seen in the [Apple Developer Docs](https:
    ```
 
    WARNING: Upload the `.req.pem` file not your private key `.key.pem`!
-   Finally Download your `.cer` certificate
 
-3) Go to profiles, create your App Store provisioning profile with the certificate above and download it
+3) Download your `.cer` certificate by clicking on the generated certificate
 
-4) Encrypt both with your secret `IOS_KEY_PASSPHRASE` and move them to .github/secrets
+4) Go to profiles, create your App Store provisioning profile with the certificate above and download it
+
+5) Encrypt both with your secret `IOS_KEY_PASSPHRASE` and move them to .github/secrets
 
    ```sh
    gpg --symmetric --cipher-algo AES256 ios_distribution.cer
