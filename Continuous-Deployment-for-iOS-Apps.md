@@ -236,3 +236,9 @@ jobs:
             -p "$APPLEID_PASSWORD" \
             --verbose
 ```
+
+Hint: To get the UUID of your provisioning profile you can do:
+
+  ```bash
+  grep UUID -A1 -a it.bz.noi.community.mobileprovision | grep -io "[-A-F0-9]\{36\}"
+  ```
