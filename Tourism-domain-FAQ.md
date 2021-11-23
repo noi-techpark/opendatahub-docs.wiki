@@ -30,6 +30,16 @@
 
 * [[The result set seems incorrect when a structure does not have an active offer]]
 
+* [[Availability and License of images]]
+
+* [[What caused no data availability with source “trevi”]]
+
+* [[WeatherCode. Enumeration of weather scenarios]]
+
+* [[Can a data record in the Open Data Hub be sorted?]]
+
+* [[Prefix of IDs (Examples: GASTRO, smgpoi)]]
+
 ## Datasets
 
 ### Common Structures
