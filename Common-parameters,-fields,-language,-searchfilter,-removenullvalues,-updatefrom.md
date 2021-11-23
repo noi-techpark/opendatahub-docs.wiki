@@ -24,6 +24,7 @@ examples for (https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?fields=):
 
 Language Selector.
 The language selector crops the json to show only the selected language in the json Response.  
+Passing only one language is supported.  
 
 ## langfilter
 
