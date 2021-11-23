@@ -1,4 +1,4 @@
-**The problem was a missing interface between the “Tourism domain” and the “Mobility domain”. **
+**The problem was a missing interface between the “Tourism domain” and the “Mobility domain”.**
 
 Because objects with the source `Trevi` have a different architecture than most sources.
 The source of the data is the following spreadsheet where the `Trevi` inputs the data about their events:
