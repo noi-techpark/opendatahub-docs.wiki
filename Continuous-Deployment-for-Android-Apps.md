@@ -109,8 +109,8 @@ jobs:
 ```
 
 
-The **incremental build number** step works only with the following 
-addition to your `build.gradle` file under `android { ... }`:
+The **Increment build number** step works only with the following 
+addition to your `build.gradle` file under `android {...}`:
 
 ```gradle
 	// Version Code - Start
