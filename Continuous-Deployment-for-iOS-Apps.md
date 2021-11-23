@@ -4,7 +4,7 @@
 
 - Go to https://appstoreconnect.apple.com
 - Login with your Apple account (should be connected to an Admin role)
-- Go to "My Apps" and click the + sign
+- Go to "My Apps" and click the `+` sign
   - The Bundle ID should be a reverse package name, for example: `it.bz.noi.community`
 - Activate the internal testing track by adding some testers
 - Fill in additional needed information for that inside "Test Information"
@@ -37,8 +37,8 @@ go to "Certificates" and click on + as seen in the [Apple Developer Docs](https:
    it.bz.noi.community.ios.req.pem
    ```
 
-   WARNING: Upload the .req.pem file not your private key .key.pem!
-   Finally Download your .cer certificate
+   WARNING: Upload the `.req.pem` file not your private key `.key.pem`!
+   Finally Download your `.cer` certificate
 
 3) Go to profiles, create your App Store provisioning profile with the certificate above and download it
 
