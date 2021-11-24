@@ -31,6 +31,34 @@
 * [[License status: How much CC0 data is in ODH Tourism]]  
   Overview on how many records contain CC0 data in the ODH
 
+## Datasets
+
+### Common Structures
+
+* [[Operationschedule Format]] <br>
+  How are openingtimes stored on Opendatahub Tourism
+
+### Accommodation
+* [[Total count of lodging structures]] <br>
+  How total count of lodging structures from LTS is composed
+* [[Accommodation result seems not to be consistent]] <br>
+  Depending on the request, accommodations can be shown even without any active offer
+
+## How To's
+
+### Using ODHActivityPoi Endpoint instead of Activity, Poi, Gastronomy
+
+* [[Endpoint Migration Guide]] <br>
+  Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
+
+## Data Import
+
+### CSV Import
+
+* [[CSV Import]] <br>
+  How CSV Import can be done
+
+## FAQ
 * [[How to get a Image from a http url as https content]]  
 
 * [[The result set seems incorrect when a structure does not have an active offer]]  
@@ -58,30 +86,3 @@
 * [[Who can modify Badges?]]  
 
 * [[How do Activities and Pois sync between TIC Web and ODH?]]  
-
-## Datasets
-
-### Common Structures
-
-* [[Operationschedule Format]] <br>
-  How are openingtimes stored on Opendatahub Tourism
-
-### Accommodation
-* [[Total count of lodging structures]] <br>
-  How total count of lodging structures from LTS is composed
-* [[Accommodation result seems not to be consistent]] <br>
-  Depending on the request, accommodations can be shown even without any active offer
-
-## How To's
-
-### Using ODHActivityPoi Endpoint instead of Activity, Poi, Gastronomy
-
-* [[Endpoint Migration Guide]] <br>
-  Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
-
-## Data Import
-
-### CSV Import
-
-* [[CSV Import]] <br>
-  How CSV Import can be done
