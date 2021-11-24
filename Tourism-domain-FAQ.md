@@ -7,59 +7,57 @@
 * [[Which license has the dataset?]]  
   Where is the License Information in the data structure
 
-* [[How a bitmask filter works]] 
+* [[How a bitmask filter works]]  
   How to deal with a bitmask filter
 
-* [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] 
+* [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
   How to use the custom filtering/sorting ODH Tourism api offers
 
-* [[Geosorting and Locationfilter usage]] 
+* [[Geosorting and Locationfilter usage]]  
   How to use Geosorting and Location Filter on ODH Tourism api
 
-* [[Location Endpoint]] 
+* [[Location Endpoint]]  
   How to use the Location Endpoint to populate Location Filter
 
-* [[Using rawfilter and rawsort on the Tourism Api]] 
+* [[Using rawfilter and rawsort on the Tourism Api]]  
   How to use the custom filtering/sorting ODH Tourism api offers
 
-* [[Search over all Entities in ODH Tourism api]] 
+* [[Search over all Entities in ODH Tourism api]]  
   How to use the api to find data over all different odh datatypes
 
-* [[Export data to csv format]] 
+* [[Export data to csv format]]  
   How to export json data into csv
 
-* [[License status: How much CC0 data is in ODH Tourism]] 
+* [[License status: How much CC0 data is in ODH Tourism]]  
   Overview on how many records contain CC0 data in the ODH
 
-* [[How to get a Image from a http url as https content]] 
+* [[How to get a Image from a http url as https content]]  
 
-* [[The result set seems incorrect when a structure does not have an active offer]]
+* [[The result set seems incorrect when a structure does not have an active offer]]  
 
-* [[Availability and License of images]]
+* [[Availability and License of images]]  
 
-* [[What caused no data availability with source “trevi”]]
+* [[What caused no data availability with source “trevi”]]  
 
-* [[WeatherCode. Enumeration of weather scenarios]]
+* [[WeatherCode. Enumeration of weather scenarios]]  
 
-* [[Can a data record in the Open Data Hub be sorted?]]
+* [[Can a data record in the Open Data Hub be sorted?]]  
 
-* [[Prefix of IDs (Examples: GASTRO, smgpoi)]]
+* [[Prefix of IDs (Examples: GASTRO, smgpoi)]]  
 
-* [[When are venues active?]]
+* [[When are venues active?]]  
 
-* [[What is the total count of lodging structures?]]
+* [[What is the total count of lodging structures?]]  
 
-* [[Can company details be shared with third parties?]]
+* [[Can company details be shared with third parties?]]  
 
-* [[How is WineAward related content created?]]
+* [[How is WineAward related content created?]]  
 
-* [[Where and how are new smgtag/odhtags created?]]
+* [[Where and how are new smgtag/odhtags created?]]  
 
-* [[Who can modify Badges?]]
+* [[Who can modify Badges?]]  
 
-* [[How do Activities and Pois sync between TIC Web and ODH?]]
-
-
+* [[How do Activities and Pois sync between TIC Web and ODH?]]  
 
 ## Datasets
 
