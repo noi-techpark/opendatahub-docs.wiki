@@ -4,12 +4,7 @@
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
-* [[License status: How much CC0 data is in ODH Tourism]] <br>
-  Overview on how many records contain CC0 data in the ODH
-
 * [[Which license has the dataset?]] <br>  
-
-* [[How to get a Image from a http url as https content]] <br>
 
 * [[How a bitmask filter works]] <br>
 
@@ -19,6 +14,9 @@
 * [[Geosorting and Locationfilter usage]] <br>
   How to use Geosorting and Location Filter on ODH Tourism api
 
+* [[Location Endpoint]] <br>
+  How to use the Location Endpoint to populate Location Filter
+
 * [[Using rawfilter and rawsort on the Tourism Api]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
 
@@ -27,6 +25,11 @@
 
 * [[Export data to csv format]] <br>
   How to export json data into csv
+
+* [[License status: How much CC0 data is in ODH Tourism]] <br>
+  Overview on how many records contain CC0 data in the ODH
+
+* [[How to get a Image from a http url as https content]] <br>
 
 * [[The result set seems incorrect when a structure does not have an active offer]]
 
