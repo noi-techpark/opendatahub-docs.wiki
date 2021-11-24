@@ -5,8 +5,10 @@
   All Infos about getting more data from Open data Hub if i have valid credentials
 
 * [[Which license has the dataset?]] <br>  
+  Where is the License Information in the data structure
 
 * [[How a bitmask filter works]] <br>
+  How to deal with a bitmask filter
 
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]] <br>
   How to use the custom filtering/sorting ODH Tourism api offers
