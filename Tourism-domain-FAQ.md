@@ -63,26 +63,26 @@
 
 * [[FAQ The result set seems incorrect when a structure does not have an active offer]]  
 
-* [[Availability and License of images]]  
+* [[FAQ Availability and License of images]]  
 
-* [[What caused no data availability with source “trevi”]]  
+* [[FAQ What caused no data availability with source “trevi”]]  
 
-* [[WeatherCode. Enumeration of weather scenarios]]  
+* [[FAQ WeatherCode. Enumeration of weather scenarios]]  
 
-* [[Can a data record in the Open Data Hub be sorted?]]  
+* [[FAQ Can a data record in the Open Data Hub be sorted?]]  
 
-* [[Prefix of IDs (Examples: GASTRO, smgpoi)]]  
+* [[FAQ Prefix of IDs (Examples: GASTRO, smgpoi)]]  
 
-* [[When are venues active?]]  
+* [[FAQ When are venues active?]]  
 
-* [[What is the total count of lodging structures?]]  
+* [[FAQ What is the total count of lodging structures?]]  
 
-* [[Can company details be shared with third parties?]]  
+* [[FAQ Can company details be shared with third parties?]]  
 
-* [[How is WineAward related content created?]]  
+* [[FAQ How is WineAward related content created?]]  
 
-* [[Where and how are new smgtag/odhtags created?]]  
+* [[FAQ Where and how are new smgtag/odhtags created?]]  
 
-* [[Who can modify Badges?]]  
+* [[FAQ Who can modify Badges?]]  
 
-* [[How do Activities and Pois sync between TIC Web and ODH?]]  
+* [[FAQ How do Activities and Pois sync between TIC Web and ODH?]]  
