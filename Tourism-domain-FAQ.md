@@ -59,9 +59,9 @@
   How CSV Import can be done
 
 ## FAQ
-* [[How to get a Image from a http url as https content]]  
+* [[FAQ How to get a Image from a http url as https content]]  
 
-* [[The result set seems incorrect when a structure does not have an active offer]]  
+* [[FAQ The result set seems incorrect when a structure does not have an active offer]]  
 
 * [[Availability and License of images]]  
 
