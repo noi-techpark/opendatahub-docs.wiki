@@ -29,7 +29,7 @@ Add it to you github account at https://github.com/settings/keys
 You can then use this key also to connect directly 
 
 ## AWS
-1) Get access to console.aws.amazon.com from an existing developer account
+1) Get access to https://console.aws.amazon.com from an existing developer account
 2) Setup Multi-factor authentication in https://console.aws.amazon.com/iam/home?#/security_credentials
 3) Get the SSH keys for the EC2 instances to be bale to connect to them.
 
