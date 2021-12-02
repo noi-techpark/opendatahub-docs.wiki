@@ -48,3 +48,7 @@ This wiki is the place for additional information alongside the [Official Open D
 ## Overview used Software and Services - Quick start Guide
 
 ### [[internal Quick start Guide]]
+
+## Backup Guideline - AWS and GC Backups
+
+### [[Backup Strategy]]
