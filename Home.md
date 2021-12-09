@@ -20,7 +20,8 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Contributor Guidelines: Getting started]]
 * [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
-
+* [[Contributor Guidelines: Kanbans and Issues]]
+* [[Internal Quick Start Guide]]: What services/servers we have to get started as core-team member?
 
 ## Software Licenses
 
@@ -44,10 +45,6 @@ This wiki is the place for additional information alongside the [Official Open D
 ## Analytics of web apps
 
 1. All web apps _have to (mandatory)_ include analytics to be able to analyze the use of the tool and plan future investments. (policy created on April 2nd, 2021)
-
-## Overview used Software and Services - Quick start Guide
-
-### [[internal Quick start Guide]]
 
 ## Backup Guideline - AWS and GC Backups
 
