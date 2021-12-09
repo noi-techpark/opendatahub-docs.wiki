@@ -21,7 +21,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
 * [[Contributor Guidelines: Kanbans and Issues]]
-* [[Internal Quick Start Guide]]: What services/servers we have to get started as core-team member?
+* [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 
 ## Software Licenses
 
