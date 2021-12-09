@@ -1,6 +1,6 @@
 **[DRAFT; TO BE DISCUSSED]**
 
-This guidelines talk about how we want to use the Kanban, issues, labels and milestones. At the moment we use GitHub for it, but this might change in the future if needed.
+This guidelines talks about how we want to use the Kanban, issues, labels and milestones. At the moment we use GitHub for it, but this might change in the future if needed.
 
 # Kanban
 ## Internal
