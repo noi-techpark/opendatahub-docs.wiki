@@ -18,7 +18,9 @@ For external companies or projects create a new Kanban out of existing ones:
 # Issues
 Issues should have a title of the following form:
 ```
-As [a persona of this project], I want to [something that persona needs], because [the business value, why should we do that] 
+As [a persona of this project], 
+I want to [something that that persona needs], 
+because [the business value, why should we do that] 
 ```
 
 Initially (inside the `Backlog` column), the description is scarce, just describing the most important high-level problem and the reasons.
@@ -26,6 +28,21 @@ If we move it into the `Estimate` or `To Do` column, we should add some detail t
 
 Add labels and a milestone (a.k.a. deadline) to the issue if you decide to select it for a sprint.
 
+# Milestone
+
+A milestone should have a name and deadline, the description is optional.
+The title of this milestone should show the name and deadline. Otherwise, the date is not shown in the Kanban, nor the issue detail view. For example,
+```
+MVP1 (31 Dec 2021)
+```
+
+or 
+
+```
+Version 2 (March 2022)
+```
+
+# Labels
 
 
 
