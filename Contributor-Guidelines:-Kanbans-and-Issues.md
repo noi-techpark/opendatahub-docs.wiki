@@ -6,6 +6,8 @@ This guidelines talks about how we want to use the Kanban, issues, labels and mi
 ## Internal
 The main internal Kanban board is at https://github.com/orgs/noi-techpark/projects/1
 
+[TODO; DESCRIBE COLUMNS]
+
 ## External
 For external companies or projects create a new Kanban out of existing ones:
 
