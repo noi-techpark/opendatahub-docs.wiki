@@ -18,12 +18,12 @@ This wiki is the place for additional information alongside the [Official Open D
 
 ## General Guidelines for new developers
 * [[Contributor Guidelines: Getting started]]
-* [[Contributor Guidelines: Kanbans and Issues]]
 * [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 
 ## General Guidelines for the core team
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
+* [[Contributor Guidelines: Kanbans and Issues]]
 
 ## Software Licenses
 
