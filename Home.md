@@ -24,6 +24,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 * [[Contributor Guidelines: Kanbans and Issues]]
+* [[Backup Strategy]]: Guidelines for AWS Backups and GCP Backups
 
 ## Software Licenses
 
@@ -47,7 +48,3 @@ This wiki is the place for additional information alongside the [Official Open D
 ## Analytics of web apps
 
 1. All web apps _have to (mandatory)_ include analytics to be able to analyze the use of the tool and plan future investments. (policy created on April 2nd, 2021)
-
-## Backup Guideline - AWS and GC Backups
-
-### [[Backup Strategy]]
