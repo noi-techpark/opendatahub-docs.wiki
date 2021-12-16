@@ -2,8 +2,9 @@
 
 ### using Ubuntu
 
-* [[HUGO]]: Exmaple with hugo
-* [[VUE]]: Exmaple with Vue
+Example with:
+* [[HUGO]]
+* [[VUE]]
 
 ### using Mac
 
