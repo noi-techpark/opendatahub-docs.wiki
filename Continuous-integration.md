@@ -2,6 +2,8 @@
 
 ### using Ubuntu
 
+* [[HUGO]]: Exmaple with hugo
+
 #### Example for a VUE app with node
 This workflow gets triggered on push and pull requests on the master branch and runs `npm install` and `npm run build`
 ```
