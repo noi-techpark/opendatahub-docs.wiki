@@ -2,8 +2,6 @@
 
 ### using Ubuntu
 
-### using Windows
-
 ### using Mac
 
 ### using Docker
@@ -12,3 +10,4 @@
 
 ### IOS
 
+### using Windows
