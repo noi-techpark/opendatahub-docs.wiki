@@ -26,7 +26,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Contributor Guidelines: Kanbans and Issues]]
 * [[Backup Strategy]]: Guidelines for AWS Backups and GCP Backups
 * [[Domains]]: Guidelines on how to handle domains
-* [[CI]]: CI with Github Actions
+* [[Continuous integration]]: CI with Github Actions
 
 ## Software Licenses
 
