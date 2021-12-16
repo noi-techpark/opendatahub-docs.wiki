@@ -25,6 +25,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 * [[Contributor Guidelines: Kanbans and Issues]]
 * [[Backup Strategy]]: Guidelines for AWS Backups and GCP Backups
+* [[Domains]]: Guidelines on how to handle domains
 
 ## Software Licenses
 
