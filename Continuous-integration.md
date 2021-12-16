@@ -3,45 +3,7 @@
 ### using Ubuntu
 
 * [[HUGO]]: Exmaple with hugo
-
-#### Example for a VUE app with node
-This workflow gets triggered on push and pull requests on the master branch and runs `npm install` and `npm run build`
-```
-# This is a basic workflow to help you get started with Actions
-
-name: CI
-
-# Controls when the workflow will run
-on:
-  # Triggers the workflow on push or pull request events but only for the master branch
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
-
-  # Allows you to run this workflow manually from the Actions tab
-  workflow_dispatch:
-
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
-jobs:
-  # This workflow contains a single job called "build"
-  build:
-    # The type of runner that the job will run on
-    runs-on: ubuntu-latest
-
-    # Steps represent a sequence of tasks that will be executed as part of the job
-    steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v2
-        with:
-          node-version: '12'
-          
-      - name: install
-        run: npm install
-      - name: build
-        run: npm run build
-```
+* [[VUE]]: Exmaple with Vue
 
 ### using Mac
 
