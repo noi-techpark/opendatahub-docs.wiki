@@ -27,7 +27,6 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Backup Strategy]]: Guidelines for AWS Backups and GCP Backups
 * [[Domains]]: Guidelines on how to handle domains
 * [[Continuous integration]]: CI with Github Actions
-* [[Test]]: test
 
 ## Software Licenses
 
