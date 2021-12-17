@@ -5,11 +5,11 @@
 Example with:
 * [[HUGO]]
 * [[VUE]]
-* [[Docker]]
 
 ### using Mac
 
 ### using Docker
+* [[Docker]]
 
 ### Android
 Example with:
