@@ -31,8 +31,8 @@
 * [[License status: How much CC0 data is in ODH Tourism]]  
   Overview on how many records contain CC0 data in the ODH
 
-* [[pass the Http Referer]]  
-  How, and why a HTTP Referer should be passed in each ODH Call
+* [[Http Referer]]  
+  How, and why a HTTP Referer Header should be passed in each ODH Call
 
 ## Datasets
 
