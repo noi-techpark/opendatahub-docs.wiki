@@ -5,6 +5,7 @@
 Example with:
 * [[HUGO]]
 * [[VUE]]
+* [[Docker]]
 
 ### using Mac
 
