@@ -13,10 +13,10 @@ Example with:
 
 ### Android
 Example with:
-* [[NOI community app]]
+* [[NOI community Android app]]
 
 ### IOS
 Example with:
-* [[NOI community app]]
+* [[NOI community iOS app]]
 
 ### using Windows
