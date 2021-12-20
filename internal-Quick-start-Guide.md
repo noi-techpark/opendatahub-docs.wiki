@@ -48,8 +48,8 @@ Here you can find all dashboards showing realtime diagrams about projects like t
 https://grafana.testingmachine.eu/login
 
 ## Github Projects Kanban
-Here you can find all Kanban diagrams to the current running projects.
-https://github.com/orgs/noi-techpark/projects/1
+Here you can find all Kanban diagrams to the current running projects.  
+https://github.com/orgs/noi-techpark/projects/1  
 A bi weekly sprint meeting defines the issues you will be working on.
 
 ## Keycloak
