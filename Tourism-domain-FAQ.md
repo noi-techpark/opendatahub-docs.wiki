@@ -4,6 +4,9 @@
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
+* [[How is the Token handled by the ODH Api?]]  
+  How ODH responds to expired/invalid tokens
+
 * [[Which license has the dataset?]]  
   Where is the License Information in the data structure
 
