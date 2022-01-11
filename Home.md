@@ -24,7 +24,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 * [[Contributor Guidelines: Kanbans and Issues]]
-* Guidelines for AWS Backups and GCP Backups [Detailed Backup Strategy](https://github.com/noi-techpark/gcp-backups/blob/main/docs/noi-backup-asbuilt.adoc#tldr-how-to-make-sure-aws-resources-are-backed-up)
+* Guidelines for AWS Backups and GCP Backups [Detailed Backup Strategy](https://github.com/noi-techpark/gcp-backups/blob/main/docs/noi-backup-asbuilt.adoc)
 * [[Domains]]: Guidelines on how to handle domains
 * [[Continuous integration]]: CI with Github Actions
 
