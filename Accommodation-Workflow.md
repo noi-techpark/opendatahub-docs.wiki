@@ -9,7 +9,7 @@ is only returned when a **valid Token with the right permission** is passed to O
 ## Accommodation Base data (static information)
 The Accommodation Base data is retrieved from LTS TIC Web.  
 TIC Web helds also the information which ID the Accommodation has on the HGV System.  
-Not every Accommodation is available on the HGV System. At the moment whe have approximately 10.000 Accommodations on the LTS System and 2500 available on the HGV System.  
+Not every Accommodation is available on the HGV System. At the moment whe have approximately 10.000 Accommodations on the LTS System and 2500 available also on the HGV System.  
 `"A0RID": "b99e6e565478234782adfsdsfa150b0b"` is the LTS ID  
 `"HGVId": "12488",` is the HGV ID  
 The Accommodation Base data does **NOT** include any pricing information.  
