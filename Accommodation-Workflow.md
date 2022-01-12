@@ -14,13 +14,14 @@ Not every Accommodation is available on the HGV System. At the moment whe have a
 The Accommodation Base data does **NOT** include any pricing information.  
 On Accommodation Base data all rooms that are available are listed in the section AccoRoomInfo with the information where this data comes from  
 example:   
-```json
+```javascript
 AccoRoomInfo: [
 {
 Id: "30BA97D92CEDF6E641ASDF3E626",
 Self: "https://tourism.opendatahub.bz.it/v1/AccommodationRoom/30BA97D92CEDF6E641ASDF3E626",
 Source: "lts"
-}]```json
+}]
+```
 
 ## Accommodation Room data (static information)
 The Accommodation room data is retrieved from LTS TIC Web.  
