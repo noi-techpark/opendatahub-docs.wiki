@@ -12,7 +12,10 @@ Not every Accommodation is available on the HGV System. At the moment whe have a
 `"A0RID": "b99e6e565478234782adfsdsfa150b0b"` is the LTS ID  
 `"HGVId": "12488",` is the HGV ID  
 The Accommodation Base data does **NOT** include any pricing information.  
-On Accommodation Base data all rooms that are available are listed in the section AccoRoomInfo with the information where this data comes from  example:   ```jsonAccoRoomInfo: [
+On Accommodation Base data all rooms that are available are listed in the section AccoRoomInfo with the information where this data comes from  
+example:   
+```json
+AccoRoomInfo: [
 {
 Id: "30BA97D92CEDF6E641ASDF3E626",
 Self: "https://tourism.opendatahub.bz.it/v1/AccommodationRoom/30BA97D92CEDF6E641ASDF3E626",
@@ -22,23 +25,36 @@ Source: "lts"
 ## Accommodation Room data (static information)
 The Accommodation room data is retrieved from LTS TIC Web.  
 For each Accommodation that is available on HGV also the room data of Source HGV is added to ODH.  
-The room data of an Accommodation between this two sources can differ.  
-Rooms from source "hgv" have a static Price information `"PriceFrom": 75` which is helpful to give an indication what the price range is.
-Rooms from source "lts" does not have this information.  
-To avoid confusion we recommend the strategy: Use rooms from source HGV for each Accommodation available on the HGV System, otherwise use rooms of source LTS.
+ODH lets is up to the data consumer to decide which room data should be used.   
+The room data of an Accommodation between this two sources can differ.    
+Rooms from source "hgv" have a static Price information for example `"PriceFrom": 75` which is helpful to give an indication what the price range is.  
+Rooms from source "lts" does **NOT** have this information.  
+To avoid confusion we recommend this strategy: Use rooms from source HGV for each Accommodation available on the HGV System, otherwise use rooms of source LTS.
+
+## Availability Search
+
+The Availablility Check Result is passed within the Object `MssResponseShort`.  
+A empty object means no availablity.  
+In General an Availability Search can be done with detail=0 (for displaying an availablity search result on a list) or detail=1 (which returns detailed room informations like descriptions and images).  
+
+There are more possibilities to get the availability of the Accommodations:  
+* using the `/v1/Accommodation` Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS
+* using the `/v1/Accommodation/{id}` Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation
+* /v1/AccommodationAvailable (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability
+* /v1/AvailabilityCheck (POST) Pass the Ids of the Accommodations to check and get the Availability only
+
 
 ## Availability Search HGV
 
-An Availability Search on the HGV System produces a Response where all online bookable (Booking Southtyrol) Accommodations are listed. 
+An Availability Search on the HGV System produces a Response where all online bookable (on Booking Southtyrol) Accommodations are listed. 
 All available Accommodations in the requested period on the HGV System are returned and can be booked online.
-An availablity search can be done 
+An availability search can be done 
 The Response includes (with detail:1)
 * room prices
 * room quantity
-* room combinations (if more rooms are requested)
 * descriptions
 * room images
-* valid room combinations
+* valid room combinations (if more rooms are requested, with consideration the available room quantity)
 
 ## Availability Search LTS
 
@@ -47,14 +63,13 @@ This means the Accommodation is available on request (Inquiry, or by contacting 
 The Response includes (with detail:1)
 * room prices
 * room quantity
-* room combinations (if more rooms are requested)
 * descriptions
-* valid room combinations
+* valid room combinations (if more rooms are requested, with consideration the available room quantity)
   
-**Note**: In difference to HGV Availabilitycheck the LTS Service is NOT returning Room Images  
+**Note**: In difference to HGV Availability Check the LTS Service is NOT returning Room Images  
 
 ## How LTS and HGV is syncing information
-TIC Web and the HGV System is usually in sync
+The TIC Web and the HGV System is usually in sync. However it can occur some data mismatch.
 
 # FAQ:
 
