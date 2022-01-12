@@ -67,22 +67,22 @@ https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId)
 https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")  
 https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)
 
-**Does an Accommodation have static prices**
+### Does an Accommodation have static prices
 The accommodation base information itself has NO prices. 
 
-**The Accommodation has an image on Booking South Tyrol but not on ODH**
+### The Accommodation has an image on Booking South Tyrol but not on ODH
 Syncing issue between ODH and LTS
 Syncing issue between LTS and HGV
 
-**I want a list of Accommodations that are not bookable on HGV**
+### I want a list of Accommodations that are not bookable on HGV
 This query should do the trick
 https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=nin(AccoBookingChannel.[*].Portalname,%22HGV%20Booking%22)
 
-**Suedtirol.info shows some room pricing information even when no availablity search is done**  
+### Suedtirol.info shows some room pricing information even when no availablity search is done
 The static price information of the HGV Room is shown `"PriceFrom"`
   
-**Strategy when to show rooms of which source?**
+### Strategy when to show rooms of which source?
 If an accommodation is available on the HGV System we recommend to show the room information from source HGV.
 
-**Problems with different sources room information**
+### Problems with different sources room information
 At example when an accommodation is not available for the requested period on the HGV System but it is available on request by the LTS Availability check, LTS returns all room information from the LTS System
