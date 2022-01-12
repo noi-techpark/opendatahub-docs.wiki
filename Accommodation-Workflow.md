@@ -35,14 +35,15 @@ To avoid confusion we recommend this strategy: Use rooms from source HGV for eac
 
 ## Availability Search
 
-The Availablility Search Result is passed within the Object `MssResponseShort`.  
+The Availablility Search Result can be requested with or without accommodation base data.
+When the Availability Search is requested with the accommodation base data the result is wrapped in the Object `MssResponseShort`.  
 A empty object means there is no availability for this Accommodation.  
 In General an Availability Search can be done with a low detail grade `detail=0` (for displaying an availablity search result on a list) or high detail grade `detail=1` (which returns detailed room informations like descriptions and images).  
 
 There are more possibilities to get the availability of the Accommodations:  
-* using the `/v1/Accommodation` Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS
-* using the `/v1/Accommodation/{id}` Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation
-* `/v1/AccommodationAvailable` (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability from HGV/LTS
+* using the `/v1/Accommodation` Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS (with base data)
+* using the `/v1/Accommodation/{id}` Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation (with base data)
+* `/v1/AccommodationAvailable` (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability from HGV/LTS ( (with/without base data))
 * `/v1/AvailabilityCheck` (POST) Pass the Ids of the Accommodations to check and get the Availability Inforamtion from HGV/LTS only (No accommodation base data)
 
 ## Availability Search HGV
