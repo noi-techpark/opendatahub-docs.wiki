@@ -1,4 +1,4 @@
-The complete Accommodation data (rooms from sources LTS and HGV, Full Imagegallery with all Images) is only returned when a valid Token is passed to ODH.
+The complete Accommodation data (rooms from sources LTS and HGV, Full Imagegallery with all Images, Availablity Search) is only returned when a valid Token with the right permssion is passed to ODH.
   
 ## Accommodation Base data (static information)
 The Accommodation Base data is retrieved from LTS TIC Web.  
