@@ -2,7 +2,7 @@ The complete Accommodation data
 * all properties for Accommodation base data
 * rooms from sources LTS and HGV, 
 * full Imagegallery with all Images
-* Availablity Search funtionality
+* Availablity Search funtionality  
 is only returned when a valid Token with the right permission is passed to ODH.
   
 ## Accommodation Base data (static information)
