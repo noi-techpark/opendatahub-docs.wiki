@@ -18,8 +18,8 @@ The Accommodation room data is retrieved from LTS TIC Web.
 For each Accommodation that is available on HGV also the room data of Source HGV is added to ODH.  
 The room data of an Accommodation between this two sources can differ.  
 Rooms from source "hgv" have a static Price information `"PriceFrom": 75` which is helpful to give an indication what the price range is.
-Rooms from source "lts" does not have this information.
-To avoid 
+Rooms from source "lts" does not have this information.  
+To avoid confusion we recommend the strategy: Use rooms from source HGV for each Accommodation available on the HGV System, otherwise use rooms of source LTS.
 
 ## Availability Search HGV
 
@@ -36,16 +36,17 @@ The Response includes (with detail:1)
 ## Availability Search LTS
 
 An Availability Search on the LTS System produces a Response where all available Accommodations on the LTS Systems in the requested period are included.
-This means the Accommodation is available on request.
+This means the Accommodation is available on request (Inquiry, or by contacting the Accommodation).
 The Response includes (with detail:1)
 * room prices
 * room quantity
 * room combinations (if more rooms are requested)
 * descriptions
-(Unfortunately the LTS Service is not returning Room Images)  
-An online bookable  
+  
+**Note**: In difference to HGV Availabilitycheck the LTS Service is NOT returning Room Images  
 
-How LTS and HGV Accommodations works together
+## How LTS and HGV is syncing information
+TIC Web and the HGV System is usually in sync
 
 FAQ:
 
@@ -61,18 +62,27 @@ Portalname: "HGV Booking"
 }
 ],
 * IsBookable: true
+ODH Requests which does this queries at example
+https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId)  
+https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")  
+https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)
 
 **Does an Accommodation have static prices**
-The accommodation 
+The accommodation base information itself has NO prices. 
 
 **The Accommodation has an image on Booking South Tyrol but not on ODH**
+Syncing issue between ODH and LTS
+Syncing issue between LTS and HGV
 
 **I want a list of Accommodations that are not bookable on HGV**
+This query should do the trick
+https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=nin(AccoBookingChannel.[*].Portalname,%22HGV%20Booking%22)
 
 **Suedtirol.info shows some room pricing information even when no availablity search is done**  
-The static price information of the HGV Room is shown "PriceFrom"
-
+The static price information of the HGV Room is shown `"PriceFrom"`
+  
 **Strategy when to show rooms of which source?**
+If an accommodation is available on the HGV System we recommend to show the room information from source HGV.
 
-**Problems with different room information**
-Accommodation is not available online but on request
+**Problems with different sources room information**
+At example when an accommodation is not available for the requested period on the HGV System but it is available on request by the LTS Availability check, LTS returns all room information from the LTS System
