@@ -32,6 +32,7 @@ The Response includes (with detail:1)
 * room combinations (if more rooms are requested)
 * descriptions
 * room images
+* valid room combinations
 
 ## Availability Search LTS
 
@@ -42,6 +43,7 @@ The Response includes (with detail:1)
 * room quantity
 * room combinations (if more rooms are requested)
 * descriptions
+* valid room combinations
   
 **Note**: In difference to HGV Availabilitycheck the LTS Service is NOT returning Room Images  
 
@@ -86,3 +88,5 @@ If an accommodation is available on the HGV System we recommend to show the room
 
 ### Problems with different sources room information
 At example when an accommodation is not available for the requested period on the HGV System but it is available on request by the LTS Availability check, LTS returns all room information from the LTS System
+
+### How is a the valid room combination calculated
