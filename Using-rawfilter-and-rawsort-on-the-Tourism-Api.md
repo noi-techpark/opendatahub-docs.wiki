@@ -30,7 +30,8 @@ eq(ODHTags, [])                                                // all entries wh
 isnotnull(Detail.ru.Title)                                     // all entries with a russian title set
 and(ge(GpsInfo.0.Altitude, 200), le(GpsInfo.0.Altitude, 400))  // all entries with an altitude between 200 and 400 meters
 in(Features.[*].Id, "a3067617-771a-4b84-b85e-206e5cf4402b")    // all entries in an Array with a specific feature ID
-in(Features.[].Id, "a3067617-771a-4b84-b85e-206e5cf4402b")     // all entries in an Array with a specific feature ID - alternative notation
+nin(Features.[].Id, "a3067617-771a-4b84-b85e-206e5cf4402b")    // all entries in an Array with a specific feature ID - alternative notation
+in(Features.[*].Id, "a3067617-771a-4b84-b85e-206e5cf4402b")    // all entries which not have a specific feature ID in an Array 
 ne(Features,[])                                                // all entries where the Array Features is NOT empty
 isnotnull(Features.0)                                          // all entries which have at least one Feature set
 ```
