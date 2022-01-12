@@ -4,7 +4,7 @@ The complete Accommodation data
 * full Imagegallery with all Images
 * Availablity Search funtionality  
   
-is only returned when a valid Token with the right permission is passed to ODH.
+is only returned when a **valid Token with the right permission** is passed to ODH.
   
 ## Accommodation Base data (static information)
 The Accommodation Base data is retrieved from LTS TIC Web.  
