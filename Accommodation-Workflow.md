@@ -34,16 +34,15 @@ To avoid confusion we recommend this strategy: Use rooms from source HGV for eac
 
 ## Availability Search
 
-The Availablility Check Result is passed within the Object `MssResponseShort`.  
-A empty object means no availablity.  
-In General an Availability Search can be done with detail=0 (for displaying an availablity search result on a list) or detail=1 (which returns detailed room informations like descriptions and images).  
+The Availablility Search Result is passed within the Object `MssResponseShort`.  
+A empty object means there is no availability for this Accommodation.  
+In General an Availability Search can be done with a low detail grade `detail=0` (for displaying an availablity search result on a list) or high detail grade `detail=1` (which returns detailed room informations like descriptions and images).  
 
 There are more possibilities to get the availability of the Accommodations:  
 * using the `/v1/Accommodation` Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS
 * using the `/v1/Accommodation/{id}` Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation
-* /v1/AccommodationAvailable (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability
-* /v1/AvailabilityCheck (POST) Pass the Ids of the Accommodations to check and get the Availability only
-
+* `/v1/AccommodationAvailable` (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability from HGV/LTS
+* `/v1/AvailabilityCheck` (POST) Pass the Ids of the Accommodations to check and get the Availability Inforamtion from HGV/LTS only (No accommodation base data)
 
 ## Availability Search HGV
 
@@ -59,7 +58,7 @@ The Response includes (with detail:1)
 
 ## Availability Search LTS
 
-An Availability Search on the LTS System produces a Response where all available Accommodations on the LTS Systems in the requested period are included.
+An Availability Search on the LTS System produces a Response where all available Accommodations on the LTS System in the requested period are included.
 This means the Accommodation is available on request (Inquiry, or by contacting the Accommodation).
 The Response includes (with detail:1)
 * room prices
@@ -67,7 +66,7 @@ The Response includes (with detail:1)
 * descriptions
 * valid room combinations (if more rooms are requested, with consideration the available room quantity)
   
-**Note**: In difference to HGV Availability Check the LTS Service is NOT returning Room Images  
+**Note**: In difference to HGV Availability Check the LTS Service is NOT returning Room Images. The Room Images of the base room data has to be used.  
 
 ## How LTS and HGV is syncing information
 The TIC Web and the HGV System is usually in sync. However it can occur some data mismatch.
@@ -87,20 +86,20 @@ Portalname: "HGV Booking"
 ],
 * IsBookable: true
 ODH Requests which does this queries at example
-https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId)  
-https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")  
-https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId) ` 
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")`  
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)`
 
 ### Does an Accommodation have static prices
-The accommodation base information itself has NO prices. 
+The accommodation base information itself has **NO **prices. 
 
 ### The Accommodation has an image on Booking South Tyrol but not on ODH
-Syncing issue between ODH and LTS
+Syncing issue between ODH and LTS **OR**  
 Syncing issue between LTS and HGV
 
 ### I want a list of Accommodations that are not bookable on HGV
-This query should do the trick
-https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=nin(AccoBookingChannel.[*].Portalname,%22HGV%20Booking%22)
+This query should do it:  
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=nin(AccoBookingChannel.[*].Portalname,%22HGV%20Booking%22)`
 
 ### Suedtirol.info shows some room pricing information even when no availablity search is done
 The static price information of the HGV Room is shown `"PriceFrom"`
@@ -112,3 +111,24 @@ If an accommodation is available on the HGV System we recommend to show the room
 At example when an accommodation is not available for the requested period on the HGV System but it is available on request by the LTS Availability check, LTS returns all room information from the LTS System
 
 ### How is a the valid room combination calculated
+If more rooms are requested ODH calculates the cheapest room combinations available. If more rooms are requested the HGV and the LTS System returns offers for both rooms shown in the property `RoomSeq`. It could occur that Room A is offered in offer 1 and offer 2 but is available only 1 time. So Room A can only be used one time in the combination calculation.  
+ODH represents all valid combinations in the object `CheapestOfferDetail`
+```javascript
+"CheapestRoomCombinationDetail": [
+                {
+                  "RoomId": "49551",
+                  "RoomSeq": 1,
+                  "Price": 313,
+                  "RoomFree": 1
+                },
+                {
+                  "RoomId": "49552",
+                  "RoomSeq": 2,
+                  "Price": 313,
+                  "RoomFree": 1
+                }
+              ],
+              "Service": "ws",
+              "Price": 626
+            }
+```
