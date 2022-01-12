@@ -1,11 +1,17 @@
-The complete Accommodation data (rooms from sources LTS and HGV, Full Imagegallery with all Images, Availablity Search) is only returned when a valid Token with the right permssion is passed to ODH.
+The complete Accommodation data 
+* all properties for Accommodation base data
+* rooms from sources LTS and HGV, 
+* full Imagegallery with all Images
+* Availablity Search funtionality
+is only returned when a valid Token with the right permission is passed to ODH.
   
 ## Accommodation Base data (static information)
 The Accommodation Base data is retrieved from LTS TIC Web.  
-TIC Web is also passing the information which ID the Accommodation has on the HGV System. Not every Accommodation is available on the HGV System at the moment whe have approximately 10.000 Accommodations on LTS System and 2500 available on the HGV System.  
+TIC Web helds also the information which ID the Accommodation has on the HGV System.  
+Not every Accommodation is available on the HGV System. At the moment whe have approximately 10.000 Accommodations on the LTS System and 2500 available on the HGV System.  
 `"A0RID": "b99e6e565478234782adfsdsfa150b0b"` is the LTS ID  
 `"HGVId": "12488",` is the HGV ID  
-The Accommodation Base data does NOT include any pricing information.  
+The Accommodation Base data does **NOT** include any pricing information.  
 On Accommodation Base data all rooms that are available are listed in the section AccoRoomInfo with the information where this data comes from  example:   ```jsonAccoRoomInfo: [
 {
 Id: "30BA97D92CEDF6E641ASDF3E626",
