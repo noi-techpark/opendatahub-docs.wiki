@@ -45,6 +45,8 @@
   How are openingtimes stored on Opendatahub Tourism
 
 ### Accommodation
+* [[Accommodation Workflow]] <br>
+  Informations about the Accommodation base data, room data, availablity search etc..
 * [[Total count of lodging structures]] <br>
   How total count of lodging structures from LTS is composed
 * [[Accommodation result seems not to be consistent]] <br>
