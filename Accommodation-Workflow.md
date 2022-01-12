@@ -48,9 +48,9 @@ The Response includes (with detail:1)
 ## How LTS and HGV is syncing information
 TIC Web and the HGV System is usually in sync
 
-FAQ:
+# FAQ:
 
-**When is an Accommodation available on Booking Suedtirol**  
+### When is an Accommodation available on Booking Suedtirol  
 An Accommodation is available on Booking Suedtirol when it has a
 * HgvId
 * `AccoBookingChannel: [
