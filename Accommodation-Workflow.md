@@ -20,7 +20,7 @@ AccoRoomInfo: [
 Id: "30BA97D92CEDF6E641ASDF3E626",
 Self: "https://tourism.opendatahub.bz.it/v1/AccommodationRoom/30BA97D92CEDF6E641ASDF3E626",
 Source: "lts"
-}]```
+}]```json
 
 ## Accommodation Room data (static information)
 The Accommodation room data is retrieved from LTS TIC Web.  
