@@ -29,7 +29,7 @@ For each Accommodation that is available on HGV also the room data of Source HGV
 ODH lets is up to the data consumer to decide which room data should be used.   
 The room data of an Accommodation between this two sources can differ.    
 Rooms from source "hgv" have a static Price information for example `"PriceFrom": 75` which is helpful to give an indication what the price range is.  
-Rooms from source "lts" does **NOT** have this information.  
+Rooms from source "lts" does **NOT** have this price information.  
 To avoid confusion we recommend this strategy: Use rooms from source HGV for each Accommodation available on the HGV System, otherwise use rooms of source LTS.
 
 ## Availability Search
