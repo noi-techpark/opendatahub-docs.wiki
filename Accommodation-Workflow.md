@@ -69,6 +69,8 @@ The Response includes (with detail:1)
 * valid room combinations (if more rooms are requested, with consideration the available room quantity)
   
 **Note**: In difference to HGV Availability Check the LTS Service is NOT returning Room Images. The Room Images of the base room data has to be used.  
+  
+An Accommodation can be available on the HGV and LTS System with different prices, the overall strategy is online bookability over availability on request.
 
 ## How LTS and HGV is syncing information
 The TIC Web and the HGV System is usually in sync. However it can occur some data mismatch.
