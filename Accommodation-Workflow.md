@@ -76,7 +76,9 @@ The TIC Web and the HGV System is usually in sync. However it can occur some dat
 ### When is an Accommodation available on Booking Suedtirol  
 An Accommodation is available on Booking Suedtirol when it has a
 * HgvId
-* `AccoBookingChannel: [
+* 
+```javascript
+AccoBookingChannel: [
 {
 Id: "hgv",
 Pos1ID: "2",
@@ -84,11 +86,12 @@ BookingId: "12700",
 Portalname: "HGV Booking"
 }
 ],
+```
 * IsBookable: true
 ODH Requests which does this queries at example
-`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId) ` 
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId)`  
 `https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")`  
-`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)`
+`https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)`  
 
 ### Does an Accommodation have static prices
 The accommodation base information itself has **NO **prices. 
