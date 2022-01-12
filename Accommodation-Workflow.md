@@ -77,7 +77,7 @@ The TIC Web and the HGV System is usually in sync. However it can occur some dat
 
 # FAQ:
 
-### When is an Accommodation available on Booking Suedtirol  
+### When is an Accommodation available on HGV/Booking Suedtirol  
 An Accommodation is available on Booking Suedtirol when it has a
 * HgvId
 * Property AccoBookingChannel
