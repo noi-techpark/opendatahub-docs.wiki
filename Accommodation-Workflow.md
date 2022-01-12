@@ -76,7 +76,7 @@ The TIC Web and the HGV System is usually in sync. However it can occur some dat
 ### When is an Accommodation available on Booking Suedtirol  
 An Accommodation is available on Booking Suedtirol when it has a
 * HgvId
-* 
+* Property AccoBookingChannel
 ```javascript
 AccoBookingChannel: [
 {
@@ -88,7 +88,7 @@ Portalname: "HGV Booking"
 ],
 ```
 * IsBookable: true
-ODH Requests which does this queries at example
+ODH Requests which does this queries at example  
 `https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=isnotnull(HgvId)`  
 `https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=in(AccoBookingChannel.[*].Portalname,"HGV Booking")`  
 `https://tourism.opendatahub.bz.it/v1/Accommodation?rawfilter=eq(IsBookable,true)`  
