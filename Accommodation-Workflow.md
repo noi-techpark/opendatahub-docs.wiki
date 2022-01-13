@@ -76,7 +76,7 @@ An Accommodation can be available on the HGV and LTS System with different price
 The TIC Web and the HGV System is usually in sync. However it can occur some data mismatch.
 
 ## Performance of the Availability Search
-The Performance of the availability search depends from the response times of the provider HGV & LTS.
+The Performance of the availability search depends from the response times of the provider HGV & LTS.  
 General Recommendations:  
 Avoid performing Availability Searches over all Accommodations, especially the LTS System (has 10k Accommodations to check) takes a lot of time. The HGV System in this case produces better results because it makes use of a Cache (by passing parameter without mssids=true) but consider that it has a significantly lower amount of Accommodations to check.  
 Use Caching where it is possible.  
