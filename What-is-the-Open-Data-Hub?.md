@@ -1,8 +1,5 @@
 Open Data Hub is your access point to South Tyrol’s relevant data. You and your service providers can use Open Data Hub for all channels of digital communication. The data is updated on a regular basis and easily accessible.
 
-Open Data Hub is your access point to South Tyrol’s relevant data.
-You and your service providers can use Open Data Hub for all channels of digital communication. The data is updated on a regular basis and easily accessible.
-
 - Open Data
 - Open Standards
 - Free Open-Source Software
