@@ -27,6 +27,7 @@ This wiki is the place for additional information alongside the [Official Open D
 * Guidelines for AWS Backups and GCP Backups [Detailed Backup Strategy](https://github.com/noi-techpark/gcp-backups/blob/main/docs/noi-backup-asbuilt.adoc)
 * [[Domains]]: Guidelines on how to handle domains
 * [[Continuous integration]]: CI with Github Actions
+* [Flight Rules](https://github.com/noi-techpark/documentation)
 
 ## Software Licenses
 
