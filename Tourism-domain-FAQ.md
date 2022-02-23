@@ -25,6 +25,9 @@
 * [[Using rawfilter and rawsort on the Tourism Api]]  
   How to use the custom filtering/sorting ODH Tourism api offers
 
+* [[The seed parameter]]  
+  How to use the seed parameter for random sorting
+
 * [[Search over all Entities in ODH Tourism api]]  
   How to use the api to find data over all different odh datatypes
 
