@@ -31,6 +31,9 @@
 * [[Search over all Entities in ODH Tourism api]]  
   How to use the api to find data over all different odh datatypes
 
+* [[Using datefilters on the Tourism Api]]  
+  How to use the date filters ODH Tourism api offers
+
 * [[Export data to csv format]]  
   How to export json data into csv
 
