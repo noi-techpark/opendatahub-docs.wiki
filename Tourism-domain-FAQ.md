@@ -1,6 +1,7 @@
 # Overview
 
 ## New
+This section contains new articles.
 
 ## General
 * [[How do I get an authorization token for API?]]  
