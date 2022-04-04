@@ -29,3 +29,4 @@ Example with:
 
 ## Docker Servers
 - [[Update Docker Deployment Path]]
+- [[Extract credentials from a Docker Container running a Java WAR file]]
