@@ -6,13 +6,10 @@ This wiki is the place for additional information alongside the [Official Open D
 
 # Domain specific information
 
-## Mobility domain
+## [Mobility domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Mobility-domain#mobility-domain)
 
-### [Mobility domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Mobility-domain#mobility-domain)
-
-## Tourism domain
-### [[Additional information on tourism datasets]]
-### [Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
+## [[Additional information on tourism datasets]]
+## [Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
 
 # Guidelines and Policies for the team to follow
 
