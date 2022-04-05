@@ -51,7 +51,8 @@ This section contains new articles.
 
 ## Datasets
 
-* [[Get all datasets]]
+* [[Get all datasets]] <br>
+  Get all available Tourism Datasets at the Opendatahub Tourism API startingpoint  
 
 ### Common Structures
 
