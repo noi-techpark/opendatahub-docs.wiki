@@ -27,7 +27,7 @@ The exceptions to the documentation above is, that we create an `.aab` bundle an
 
 # On your repository create a GitHub Action file
 
-- Create a folder `.github`
+- Create folders `mkdir -p .github/workflows`
 - add a file `main.yml`
 - fill it with the following content:
 
