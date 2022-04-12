@@ -1,1 +1,1 @@
-This wiki contains additional information about the Open Data Hub alongside the [Open Data Hub - Official Documentation](https://docs.opendatahub.bz.it/en/latest/).
+This wiki contains additional information about the Open Data Hub alongside the [Open Data Hub - Official Documentation :link: ](https://docs.opendatahub.bz.it/en/latest/).
