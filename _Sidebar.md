@@ -1,4 +1,4 @@
-# [[Home]]
+# Home
 
 * [[Guidelines for developers and licenses]]
 
