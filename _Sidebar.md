@@ -1,9 +1,9 @@
-[[Home]]
-[[Guidelines for developers]]
-[[New Articles]]
+* [[Home]]
+* [[Guidelines for developers]]
+* [[New Articles]]
 * [Tourism FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
   * [General](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general)
   * [Dataset specific info](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#datasets)
   * [FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#faq)
 
-[Official Open Data Hub Documentation (ext.link)](https://docs.opendatahub.bz.it/en/latest/)
+* [Official Open Data Hub Documentation (ext.link)](https://docs.opendatahub.bz.it/en/latest/)
