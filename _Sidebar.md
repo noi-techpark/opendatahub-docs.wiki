@@ -1,12 +1,12 @@
-[[Home]]
+# [[Home]]
 
 * [[Guidelines for developers and licenses]]
 
 * [[New Articles]]
 
-* [[Mobility Domain FAQ]]
+# [[Mobility Domain FAQ]]
 
-* [Tourism Domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
+# [Tourism Domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
   * [General](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general)
   * [Dataset specific info](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#datasets)
   * [FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#faq)
