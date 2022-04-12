@@ -1,4 +1,4 @@
-[[Guidelines]]
+[[Guidelines for developers]]
 
 [[New Articles]]
 
