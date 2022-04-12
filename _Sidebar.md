@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Guidelines for developers]]
+* [[Guidelines for developers and licenses]]
 * [[New Articles]]
 * [Tourism FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
   * [General](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general)
