@@ -1,13 +1,43 @@
 ## ODH Rate Limiting Api Requests
 
-### Anonymous User
-IP-Restrictions  
+You might have seen error code `429` with the following error response:
+```json
+{
+  "hint": "https://github.com/noi-techpark/odh-docs/wiki/Api-Quota",
+  "message": "You have exhausted your API Request Quota",
+  "policy": "[see below]"
+}
+```
+
+This is because you used all your calls in a second.
+
+The following policies explain, how many calls you can make.
+
+### Policies
+
+4 policies exist:
+
+#### Anonymous
+You are not logged and and you didn't send a `referer` header
+Restriction per IP and query path
+
 `5 Requests per second`
   
-### Known User
+#### Referer
 The HTTP Referer is passed  
+
 `10 Requests per second`
   
-### Logged User
+#### Authenticated
 A valid Bearer Token is passed  
+
 `20 Requests per second`
+
+#### No Restriction
+A valid Bearer Token as ADMIN
+
+`infinite Requests per second`
+
+### Need help?
+
+Write to [mailto:help@opendatahub.bz.it](help@opendatahub.bz.it)
