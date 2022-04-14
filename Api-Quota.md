@@ -1,5 +1,3 @@
-## ODH Rate Limiting Api Requests
-
 You might have seen error code `429` with the following error response:
 ```json
 {
@@ -9,7 +7,13 @@ You might have seen error code `429` with the following error response:
 }
 ```
 
-This is because you used all your calls in a second.
+This is because you used all your calls that you were allowed to use.
+
+At the moment we have the following limitations in place:
+- Api Requests / Second
+- ... others might follow if needed
+
+## Api Requests / Second
 
 The following policies explain, how many calls you can make.
 
