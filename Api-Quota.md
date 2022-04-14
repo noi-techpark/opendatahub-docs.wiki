@@ -22,7 +22,7 @@ The following policies explain, how many calls you can make.
 4 policies exist:
 
 #### Anonymous
-You are not logged and and you didn't send a `referer` header
+You are not logged in and you didn't send a `referer` header
 Restriction per IP and query path
 
 `5 Requests per second`
