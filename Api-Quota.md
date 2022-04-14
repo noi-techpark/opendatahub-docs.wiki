@@ -23,9 +23,8 @@ The following policies explain, how many calls you can make.
 
 #### Anonymous
 You are not logged in and you didn't send a `referer` header
-Restriction per IP and query path
 
-`5 Requests per second`
+You get therefore restriction per IP and query path: `5 Requests per second`
   
 #### Referer
 The HTTP Referer is passed  
