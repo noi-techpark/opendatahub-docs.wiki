@@ -44,4 +44,4 @@ A valid Bearer Token as ADMIN
 
 ### Need help?
 
-Write to [mailto:help@opendatahub.bz.it](help@opendatahub.bz.it)
+Write to [help@opendatahub.bz.it](mailto:help@opendatahub.bz.it)
