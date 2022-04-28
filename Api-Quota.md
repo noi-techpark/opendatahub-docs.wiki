@@ -30,19 +30,19 @@ The `HTTP referer` is passed
 `10 requests per second`
   
 #### 3) Authenticated: BASIC
-A valid Bearer Token containing an `BASIC` role, or no role at all. 
+A valid Bearer Token containing a `BASIC` role, or no role at all. 
 This is the default, for authenticated users that are not assigned to any role.
 
 `20 requests per second`
 
 #### 4) Authenticated: ADVANCED
-A valid Bearer Token containing an `ADVANCED` role. 
+A valid Bearer Token containing a `ADVANCED` role. 
 This corresponds to the advanced pricing policy of the Open Data Hub.  
 
 `50 requests per second`
 
 #### 5) Authenticated: PREMIUM
-A valid Bearer Token containing an `PREMIUM` role. This corresponds to the premium pricing policy of the Open Data Hub.
+A valid Bearer Token containing a `PREMIUM` role. This corresponds to the premium pricing policy of the Open Data Hub.
 
 `100 requests per second`
 
