@@ -19,8 +19,6 @@ The following policies explain, how many calls you can make.
 
 ### Policies
 
-4 policies exist:
-
 #### 1) Anonymous
 You are not logged in and you didn't send a `referer` header
 
