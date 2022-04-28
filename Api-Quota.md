@@ -20,34 +20,38 @@ The following policies explain, how many calls you can make.
 ### Policies
 
 #### 1) Anonymous
-You are not logged in and you didn't send a `referer` header
+You are not logged in and you didn't send a `referer` header, therefore you are restricted per IP and query path.
 
-You get therefore restriction per IP and query path: `5 Requests per second`
+`5 Requests per second`
   
-#### 2) Referer
-The HTTP Referer is passed  
+#### 2) Referrer
+The `HTTP referer` is passed  
 
-`10 Requests per second`
+`10 requests per second`
   
 #### 3) Authenticated: BASIC
-A valid Bearer Token is passed  
+A valid Bearer Token containing an `BASIC` role, or no role at all. 
+This is the default, for authenticated users that are not assigned to any role.
 
-`20 Requests per second`
+`20 requests per second`
 
 #### 4) Authenticated: ADVANCED
-A valid Bearer Token is passed  
+A valid Bearer Token containing an `ADVANCED` role. 
+This corresponds to the advanced pricing policy of the Open Data Hub.  
 
-`50 Requests per second`
+`50 requests per second`
 
 #### 5) Authenticated: PREMIUM
-A valid Bearer Token is passed  
+A valid Bearer Token containing an `PREMIUM` role.  
+This corresponds to the premium pricing policy of the Open Data Hub.
 
-`100 Requests per second`
+`100 requests per second`
 
-#### 6) No Restriction
-A valid Bearer Token as ADMIN
+#### 6) Authenticated: ADMIN 
+A valid Bearer Token containing an `ADMIN` role.
+No restriction at all, only used internally for administration and testing.
 
-`infinite Requests per second`
+`unlimited requests per second`
 
 ### Need help?
 
