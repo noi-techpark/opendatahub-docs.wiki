@@ -42,8 +42,7 @@ This corresponds to the advanced pricing policy of the Open Data Hub.
 `50 requests per second`
 
 #### 5) Authenticated: PREMIUM
-A valid Bearer Token containing an `PREMIUM` role.  
-This corresponds to the premium pricing policy of the Open Data Hub.
+A valid Bearer Token containing an `PREMIUM` role. This corresponds to the premium pricing policy of the Open Data Hub.
 
 `100 requests per second`
 
