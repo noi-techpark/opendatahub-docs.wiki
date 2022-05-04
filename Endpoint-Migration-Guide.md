@@ -92,7 +92,9 @@ The Bitmask is only helpful do shorten the Parameter and allows filtering by cer
 ### ODHActivityPoi
 
 type --> Filters by ODHActivityPoi Maintypes. 
-Find all available categorizations on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,%27Type%27))  
+Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,%27Type%27)) and pass the key / bitmask 
+  
+subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key 
 
 ### ODHActivityPoi - Activity
 
