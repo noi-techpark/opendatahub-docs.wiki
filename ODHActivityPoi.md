@@ -38,45 +38,61 @@ odhtagfilterand
 
 **All type/subtype/level3type Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
 The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the odhtagfilter, and odhtagfilterand.
+  
+**The ODHActivityPoiTypes key and the ODHTag id are identical**
 
 ### ODHActivityPoi
 
 type --> Filters by ODHActivityPoi main types. 
-Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,"Type")) and pass the key / bitmask 
+Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,"Type")) and pass the bitmask 
   
 subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key  https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"TYPEKEY"))  
 
-[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Kultur%20Sehensw%C3%BCrdigkeiten")))  
+Example:  
+All SubTypes from Type: Wellness Entspannung
 [ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness Entspannung")))  
-[ODHActivityPoi - Essen Trinken](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Essen Trinken")))  
-[ODHActivityPoi - Sommer](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Sommer")))  
-[ODHActivityPoi - Winter](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Winter")))  
-[ODHActivityPoi - Anderes](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Anderes")))  
-[ODHActivityPoi - Mobilität](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Mobilität")))  
-[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Geschäfte und Dienstleister")))  
-
+  
 level3type  --> Additional Filtering by level 3 type. Only available if filtering by ONE type and ONE subtype is active. Find all available keys on this list by passing by passing the subtypekey. https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"SUBTYPEKEY"))
   
 Example:  
 All Level 3 Types from Subtype Wandern
 https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"Wandern"))
 
-Filtering Example:
+## Filtering Examples:
+
+### Using type / subtype / level3type filters
 
 _I want to filter on all ODHActivityPois of Type "Winter"_
-Using the ODHActivityPoi Main Types Key:  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=Winter
-Using the ODHActivityPoi Main Types Bitmask:  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=2
+Using the ODHActivityPoiTypes Main Types Bitmask:  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=2
+
+_I want to filter on all ODHActivityPois of Type "Winter" or "Sommer"_
+Using the ODHActivityPoiTypes Main Types Bitmask (adding values 2 + 4 = 6):  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=6
+
+_I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks"_
+Using the ODHActivityPoiTypes Main Types Bitmask 2 and Subtype Bitmask 128:  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=2&subtype=128
+
+_I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks" or "Eislaufen"_
+Using the ODHActivityPoiTypes Main Types Bitmask 2 and Subtype Bitmasks 4 + 128 = 132:  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=2&subtype=132
+
+_I want to filter on all ODHActivityPois of Type "Sommer" and Subtype "Wandern" and Level3type "Waalwege"_
+Using the ODHActivityPoiTypes Main Types Bitmask 4 and Subtype Bitmask 1 and level3type = 8:  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=6&subtype=1&level3type=8
+
+### Using odhtag / odhtagand filters
+
+_I want to filter on all ODHActivityPois of Type "Winter"_
+Using the ODHActivityPoi Tag Id / ODHActivityPoiTypes Key :  
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?odhtagfilter=Winter
 
 _I want to filter on all ODHActivityPois of Type "Winter" and "Sommer"_
 Using the ODHActivityPoi Main Types Keys separated by ",":  
 https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=Winter,Sommer
 Using the ODHActivityPoi Main Types Bitmask (adding values 2 + 4 = 6):  
 https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=6
-
-
-
 
 ### Filters for Compatibility
 
