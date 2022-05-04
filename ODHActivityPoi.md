@@ -10,21 +10,24 @@ _Meta: {
     ....
 }
 ```
-### ODHActivityPoi - 
+### ODHActivityPoi - important infos about fields
 
-`Type, SubType, PoiType` deprecated fields, should not be used.  
-`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.MainType and AdditionalPoiInfos.language.SubType` obsolete should not be used  
-   
-`ODHTags` Tagging, contains ODH categorization   
-The Tagging can differ, it is up to the data consumer which Tagging he would use, we recommend to use ODH Tags  
+`Type, SubType, PoiType` deprecated, should not be used.  
+`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.MainType and AdditionalPoiInfos.language.SubType` deprecated should not be used  
+
+
+Instead we strongly recommend to rely on the multiple categorization defined by Tagging:  
+
+`ODHTags` Categorization of the ODHActivityPoi
+`AdditionalPoiInfos.[language].Categories` Categorization to show (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
+
+GpsInfo
   
 `GpsPoints` should be used instead of deprecated `GpsInfo`
    
-`AdditionalPoiInfos.language.Categories` useful to display categorization (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
-
 ## Filtering 
 
-**All maintype/subtype Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
+**All type/subtype/level3type Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
 The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations.
 
 ### ODHActivityPoi
@@ -32,7 +35,15 @@ The Bitmask is only helpful do shorten the Parameter and allows filtering by cer
 type --> Filters by ODHActivityPoi Maintypes. 
 Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,%27Type%27)) and pass the key / bitmask 
   
-subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key 
+subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key  
+[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Kultur%20Sehensw%C3%BCrdigkeiten%27)))
+[ODHActivityPoi - Wellness Entspannung](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Wellness%20Entspannung%27))
+[ODHActivityPoi - Essen Trinken](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Essen%20Trinken%27))
+[ODHActivityPoi - Sommer](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Sommer%27))
+[ODHActivityPoi - Winter](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Winter%27))
+[ODHActivityPoi - Anderes](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Anderes%27))
+[ODHActivityPoi - Mobilität](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Mobilität%27))
+[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Geschäfte und Dienstleister%27))
 
 ### ODHActivityPoi - Activity
 
