@@ -18,7 +18,7 @@ _Meta: {
 
 Instead we strongly recommend to rely on the multiple categorization defined by Tagging:  
 
-`ODHTags` Categorization of the ODHActivityPoi
+`ODHTags` Categorization of the ODHActivityPoi  
 `AdditionalPoiInfos.[language].Categories` Categorization to show (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
 
 GpsInfo
@@ -36,24 +36,25 @@ type --> Filters by ODHActivityPoi Maintypes.
 Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,%27Type%27)) and pass the key / bitmask 
   
 subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key  
-[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Kultur%20Sehensw%C3%BCrdigkeiten%27)))
-[ODHActivityPoi - Wellness Entspannung](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Wellness%20Entspannung%27))
-[ODHActivityPoi - Essen Trinken](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Essen%20Trinken%27))
-[ODHActivityPoi - Sommer](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Sommer%27))
-[ODHActivityPoi - Winter](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Winter%27))
-[ODHActivityPoi - Anderes](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Anderes%27))
-[ODHActivityPoi - Mobilität](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Mobilität%27))
-[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Geschäfte und Dienstleister%27))
+[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Kultur%20Sehensw%C3%BCrdigkeiten%27)))  
+[ODHActivityPoi - Wellness Entspannung](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Wellness%20Entspannung%27))  
+[ODHActivityPoi - Essen Trinken](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Essen%20Trinken%27))  
+[ODHActivityPoi - Sommer](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Sommer%27))  
+[ODHActivityPoi - Winter](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Winter%27))  
+[ODHActivityPoi - Anderes](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Anderes%27))  
+[ODHActivityPoi - Mobilität](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Mobilität%27))  
+[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Geschäfte und Dienstleister%27))  
 
-### ODHActivityPoi - Activity
+level3type  --> Additional Filtering by level 3 type. Only available if filtering by ONE type and ONE subtype is active. Find all available keys on this list by passing by passing the subtypekey
+  
+Example:
+  
 
-On ODHActivityPoi all filters from Activity are available.   
-activitytype --> Filters by the LTS categorization.  
+### Filters for Compatibility
+
+activitytype --> Filters by the LTS Activity categorization.   
 Find all available categorizations on this list [LTS Activity Main Types](https://tourism.api.opendatahub.bz.it/v1/ActivityTypes?rawfilter=eq(Type,%27Type%27))  
 
-### ODHActivityPoi - Poi
-
-On ODHActivityPoi all filters from the Poi Endpoint are available.  
 poitype --> Filters by the LTS categorization.  
 Find all available categorizations on this list [LTS Poi Main Types](https://tourism.api.opendatahub.bz.it/v1/PoiTypes?rawfilter=eq(Type,%27Type%27))  
 Simply Pass the Bitmask  
