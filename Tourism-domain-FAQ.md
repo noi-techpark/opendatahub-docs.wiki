@@ -67,12 +67,13 @@ This section contains new articles.
 * [[Accommodation result seems not to be consistent]] <br>
   Depending on the request, accommodations can be shown even without any active offer
 
-## How To's
-
-### Using ODHActivityPoi Endpoint instead of Activity, Poi, Gastronomy
-
+### ODHActivityPoi
+* [[ODHActivityPoi]] <br>
+  Informations about the ODHActivityPoi base data, how filters should be used etc..
 * [[Endpoint Migration Guide]] <br>
   Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
+
+## How To's
 
 ## Data Import
 
