@@ -45,14 +45,14 @@ Find all available types on this list [ODHActivityPoi Main Types](https://touris
   
 subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key  https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"TYPEKEY"))  
 
-[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Kultur%20Sehensw%C3%BCrdigkeiten%27)))  
-[ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Wellness%20Entspannung%27)))  
-[ODHActivityPoi - Essen Trinken](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Essen%20Trinken%27)))  
-[ODHActivityPoi - Sommer](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Sommer%27)))  
-[ODHActivityPoi - Winter](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Winter%27)))  
-[ODHActivityPoi - Anderes](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Anderes%27)))  
-[ODHActivityPoi - Mobilität](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Mobilität%27)))  
-[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,%27SubType%27),eq(Parent,%27Geschäfte und Dienstleister%27)))  
+[ODHActivityPoi - Kultur Sehenswürdigkeiten](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Kultur%20Sehensw%C3%BCrdigkeiten")))  
+[ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness Entspannung")))  
+[ODHActivityPoi - Essen Trinken](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Essen Trinken")))  
+[ODHActivityPoi - Sommer](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Sommer")))  
+[ODHActivityPoi - Winter](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Winter")))  
+[ODHActivityPoi - Anderes](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Anderes")))  
+[ODHActivityPoi - Mobilität](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Mobilität")))  
+[ODHActivityPoi - Geschäfte und Dienstleister](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Geschäfte und Dienstleister")))  
 
 level3type  --> Additional Filtering by level 3 type. Only available if filtering by ONE type and ONE subtype is active. Find all available keys on this list by passing by passing the subtypekey. https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"SUBTYPEKEY"))
   
