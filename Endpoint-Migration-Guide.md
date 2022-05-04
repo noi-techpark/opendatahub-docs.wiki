@@ -86,15 +86,25 @@ AdditionalPoiInfos.language.Categories useful to display categorization (some Ta
   
 ## Filtering compatibility
 
+**All maintype/subtype Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
+The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations.
+
+### ODHActivityPoi
+
+type --> Filters by ODHActivityPoi Maintypes. 
+Find all available categorizations on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,%27Type%27))  
+
 ### ODHActivityPoi - Activity
 
 On ODHActivityPoi all filters from Activity are available.   
-activitytype --> Filters by the LTS categorization. Find all available categorizations on this list https://tourism.api.opendatahub.bz.it/v1/ActivityTypes  
+activitytype --> Filters by the LTS categorization.  
+Find all available categorizations on this list [LTS Activity Main Types](https://tourism.api.opendatahub.bz.it/v1/ActivityTypes?rawfilter=eq(Type,%27Type%27))  
 
 ### ODHActivityPoi - Poi
 
 On ODHActivityPoi all filters from the Poi Endpoint are available.  
-poitype --> Filters by the LTS categorization. Find all available categorizations on this list https://tourism.api.opendatahub.bz.it/v1/PoiTypes  
+poitype --> Filters by the LTS categorization.  
+Find all available categorizations on this list [LTS Poi Main Types](https://tourism.api.opendatahub.bz.it/v1/PoiTypes?rawfilter=eq(Type,%27Type%27))  
 Simply Pass the Bitmask  
 If poitype is passed, the subtype Filter can be used also for the subtypes defined in the list.  
   
