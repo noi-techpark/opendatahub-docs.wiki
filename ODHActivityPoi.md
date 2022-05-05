@@ -32,10 +32,10 @@ _type_
 _subtype_  
 _level3type_  
 
-**All type/subtype/level3type/activitytype/poitype Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
+All type/subtype/level3type/activitytype/poitype Filter "under the hood" are filtering on the assigned Tags. Every ODHActivityPoi can have multiple Tags association.
 The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the odhtagfilter, and odhtagfilterand. We strongly recommend to use the tagfilters.
   
-**The ODHActivityPoiTypes/ActivityType/PoiType keys and the ODHTag id are identical**
+The ODHActivityPoiTypes/ActivityType/PoiType keys and the ODHTag id are identical
 
 
 **Tagging Filters**:  
@@ -45,7 +45,7 @@ _odhtagfilterand_   Multiple Tag ids allowed, separated by "," AND conjunction
 Can be used together. 
 
 
-### ODHActivityPoi Type Filters
+### ODHActivityPoi Bitmask Type Filters
 
 type --> Filters by ODHActivityPoi main types. 
 Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,"Type")) and pass the bitmask 
