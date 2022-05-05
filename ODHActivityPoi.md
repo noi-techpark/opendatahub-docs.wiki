@@ -59,7 +59,7 @@ subtype --> Additional Filtering by subtype. Only available if filtering by ONE 
   
 Example:  
 All SubTypes from Type: Wellness Entspannung
-[ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness Entspannung")))  
+[ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness%20Entspannung")))  
   
 level3type  --> Additional Filtering by level 3 type. Only available if filtering by ONE type and ONE subtype is active. Find all available keys on this list by passing by passing the subtypekey. https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"SUBTYPEKEY"))
   
