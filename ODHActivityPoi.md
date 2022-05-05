@@ -27,8 +27,6 @@ Instead of using the deprecated "Types" we strongly recommend to rely on the mul
 `AdditionalPoiInfos.[language].Categories` Categorization to show (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
 
 GpsInfo
-  
-
    
 ## Filtering 
 
@@ -59,13 +57,13 @@ subtype --> Additional Filtering by subtype. Only available if filtering by ONE 
   
 Example:  
 All SubTypes from Type: Wellness Entspannung
-[ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness%20Entspannung")))  
+[ODHActivityPoi Subtype - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness%20Entspannung")))  
   
 level3type  --> Additional Filtering by level 3 type. Only available if filtering by ONE type and ONE subtype is active. Find all available keys on this list by passing by passing the subtypekey. https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"SUBTYPEKEY"))
   
 Example:  
 All Level 3 Types from Subtype Wandern
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"Wandern"))
+[ODHActivityPoi Level 3 Type - Wandern](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"PoiType"),eq(Parent,"Wandern")))
 
 ## Filtering Examples:
 
