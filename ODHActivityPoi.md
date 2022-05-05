@@ -84,7 +84,7 @@ https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=2&subtype=132
 
 _I want to filter on all ODHActivityPois of Type "Sommer" and Subtype "Wandern" and Level3type "Waalwege"_  
 Using the ODHActivityPoiTypes Main Types Bitmask 4 and Subtype Bitmask 1 and level3type = 8:  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=6&subtype=1&level3type=8
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=4&subtype=1&level3type=8
 
 ### Using odhtag / odhtagand filters
 
