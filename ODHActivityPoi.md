@@ -12,18 +12,23 @@ _Meta: {
 ```
 ### ODHActivityPoi - important infos about fields
 
+Deprecated fields:  
 `Type, SubType, PoiType` deprecated, should not be used.  
 `AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.SubType and AdditionalPoiInfos.language.PoiType` deprecated should not be used  
+`GpsInfo` is deprecated use `GpsPoints`
+`Source` is deprecated use `_Meta.Source`
+`AreaId `is deprecated use `AreaIds`
+`SmgTags `is deprecated use `ODHTags`
+`SmgActive` is deprecated use `PublishedOn`
 
-
-Instead we strongly recommend to rely on the multiple categorization defined by Tagging:  
+Instead of using the deprecated "Types" we strongly recommend to rely on the multiple categorization defined by Tagging:  
 
 `ODHTags` Categorization of the ODHActivityPoi  
 `AdditionalPoiInfos.[language].Categories` Categorization to show (some Tags are marked ad Categories to display and this Tags will be present here in all languages)  
 
 GpsInfo
   
-`GpsPoints` should be used instead of deprecated `GpsInfo`
+
    
 ## Filtering 
 
