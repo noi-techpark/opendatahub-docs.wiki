@@ -15,11 +15,11 @@ _Meta: {
 Deprecated fields:  
 `Type, SubType, PoiType` deprecated, should not be used.  
 `AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.SubType and AdditionalPoiInfos.language.PoiType` deprecated should not be used  
-`GpsInfo` is deprecated use `GpsPoints`
-`Source` is deprecated use `_Meta.Source`
-`AreaId `is deprecated use `AreaIds`
-`SmgTags `is deprecated use `ODHTags`
-`SmgActive` is deprecated use `PublishedOn`
+`GpsInfo` is deprecated use `GpsPoints`  
+`Source` is deprecated use `_Meta.Source`  
+`AreaId `is deprecated use `AreaIds`  
+`SmgTags `is deprecated use `ODHTags`  
+`SmgActive` is deprecated use `PublishedOn`  
 
 Instead of using the deprecated "Types" we strongly recommend to rely on the multiple categorization defined by Tagging:  
 
