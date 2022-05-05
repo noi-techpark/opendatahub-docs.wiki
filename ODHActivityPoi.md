@@ -13,7 +13,7 @@ _Meta: {
 ### ODHActivityPoi - important infos about fields
 
 `Type, SubType, PoiType` deprecated, should not be used.  
-`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.MainType and AdditionalPoiInfos.language.SubType` deprecated should not be used  
+`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.SubType and AdditionalPoiInfos.language.PoiType` deprecated should not be used  
 
 
 Instead we strongly recommend to rely on the multiple categorization defined by Tagging:  
@@ -27,27 +27,31 @@ GpsInfo
    
 ## Filtering 
 
-type  
-activitytype  
-poitype  
-subtype  
-level3type  
+**Bitmask Type Filters**:  
+_type_  
+_subtype_  
+_level3type_  
 
-odhtagfilter
-odhtagfilterand
-
-**All type/subtype/level3type Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
-The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the odhtagfilter, and odhtagfilterand.
+**All type/subtype/level3type/activitytype/poitype Filter "under the hood" are filtering on the assigned Tags.** Every ODHActivityPoi can have multiple Tags association.
+The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the odhtagfilter, and odhtagfilterand. We strongly recommend to use the tagfilters.
   
-**The ODHActivityPoiTypes key and the ODHTag id are identical**
+**The ODHActivityPoiTypes/ActivityType/PoiType keys and the ODHTag id are identical**
 
-### ODHActivityPoi
+
+**Tagging Filters**:  
+_odhtagfilter_      Multiple Tag ids allowed, separated by "," OR conjunction
+_odhtagfilterand_   Multiple Tag ids allowed, separated by "," AND conjunction
+  
+Can be used together. 
+
+
+### ODHActivityPoi Type Filters
 
 type --> Filters by ODHActivityPoi main types. 
 Find all available types on this list [ODHActivityPoi Main Types](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=eq(Type,"Type")) and pass the bitmask 
   
 subtype --> Additional Filtering by subtype. Only available if filtering by ONE type is active. Find all available keys on this list by passing the maintype key  https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"TYPEKEY"))  
-
+  
 Example:  
 All SubTypes from Type: Wellness Entspannung
 [ODHActivityPoi - Wellness Entspannung](https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?rawfilter=and(eq(Type,"SubType"),eq(Parent,"Wellness Entspannung")))  
@@ -85,39 +89,37 @@ https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?type=6&subtype=1&level3t
 ### Using odhtag / odhtagand filters
 
 _I want to filter on all ODHActivityPois of Type "Winter"_
-Using the ODHActivityPoi Tag Id / ODHActivityPoiTypes Key :  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?odhtagfilter=Winter
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter=winter
 
-_I want to filter on all ODHActivityPois of Type "Winter" and "Sommer"_
-Using the ODHActivityPoi Main Types Keys separated by ",":  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=Winter,Sommer
-Using the ODHActivityPoi Main Types Bitmask (adding values 2 + 4 = 6):  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoiTypes?type=6
+_I want to filter on all ODHActivityPois of Type "Winter" or "Sommer"_
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter=winter,sommer
 
-### Filters for Compatibility
+_I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks"_
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=winter,snowparks
 
+_I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks" or "Eislaufen"_
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=winter&odhtagfilter=snowparks,eislaufen
+
+_I want to filter on all ODHActivityPois of Type "Sommer" and Subtype "Wandern" and Level3type "Waalwege"_
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=sommer,wandern,waalwege
+
+### ODHActivityPoi - Additional Filters (Legacy, here for Compatibility reasons see [Endpoint Migration Guide](https://github.com/noi-techpark/odh-docs/wiki/Endpoint-Migration-Guide))
+
+LTS Activities
 activitytype --> Filters by the LTS Activity categorization.   
-Find all available categorizations on this list [LTS Activity Main Types](https://tourism.api.opendatahub.bz.it/v1/ActivityTypes?rawfilter=eq(Type,%27Type%27))  
+Find all available categorizations on this list [LTS Activity Types](https://tourism.api.opendatahub.bz.it/v1/ActivityTypes)  
+(Filters works like the ODHActivityPoi Bitmask Type Filters explained above)
 
+LTS Pois
 poitype --> Filters by the LTS categorization.  
-Find all available categorizations on this list [LTS Poi Main Types](https://tourism.api.opendatahub.bz.it/v1/PoiTypes?rawfilter=eq(Type,%27Type%27))  
-Simply Pass the Bitmask  
-If poitype is passed, the subtype Filter can be used also for the subtypes defined in the list.  
-  
-Example, we filter on Shops (Bitmask 2) and Subtype Antiques (Bitmask 2) + Flowers (Bitmask 4)
-poitype=2  
-subtype=6  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?poitype=2&subtype=6  
-same as 
-https://tourism.api.opendatahub.bz.it/v1/Poi?poitype=2&subtype=6  
+Find all available categorizations on this list [LTS Poi Main Types](https://tourism.api.opendatahub.bz.it/v1/PoiTypes)   
+(Filters works like the ODHActivityPoi Bitmask Type Filters explained above)
 
-### ODHActivityPoi - Gastronomy
-
-On ODHActivityPoi all filters from Gastronomy are available.  
+LTS Gastronomies
 categorycodefilter --> Filters by the LTS Categories  
 dishcodefilter--> Filters by the LTS Dish Codes  
 ceremonycodefilter--> Filters by the LTS Ceremony Codes  
 facilitycodefilter--> Filters by the LTS Facility Codes  
 cuisinecodefilter--> Filters by the LTS Cuisine Codes  
 
-Find all available categorizations for Gastronomies on this list https://tourism.api.opendatahub.bz.it/v1/GastronomyTypes
+Find all available categorizations for LTS Gastronomies on this list [GastronomyTypes](https://tourism.api.opendatahub.bz.it/v1/GastronomyTypes)
