@@ -36,14 +36,14 @@ _subtype_
 _level3type_  
 
 All type/subtype/level3type/activitytype/poitype Filter "under the hood" are filtering on the assigned Tags. Every ODHActivityPoi can have multiple Tags association.
-The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the odhtagfilter, and odhtagfilterand. We strongly recommend to use the tagfilters.
+The Bitmask is only helpful do shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the two odhtag filters. We strongly recommend to use the odhtagfilters.
   
-The ODHActivityPoiTypes/ActivityType/PoiType keys and the ODHTag id are identical
+**The ODHActivityPoiTypes/ActivityType/PoiType keys and the ODHTag id are identical**
 
 
 **Tagging Filters**:  
 _odhtagfilter_      Multiple Tag ids allowed, separated by "," OR conjunction
-_odhtagfilterand_   Multiple Tag ids allowed, separated by "," AND conjunction
+_odhtagfilter_and_   Multiple Tag ids allowed, separated by "," AND conjunction
   
 Can be used together. 
 
@@ -100,13 +100,13 @@ _I want to filter on all ODHActivityPois of Type "Winter" or "Sommer"_
 https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter=winter,sommer
 
 _I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks"_  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=winter,snowparks
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter_and=winter,snowparks
 
 _I want to filter on all ODHActivityPois of Type "Winter" and Subtype "Snowparks" or "Eislaufen"_  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=winter&odhtagfilter=snowparks,eislaufen
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter_and=winter&odhtagfilter=snowparks,eislaufen
 
 _I want to filter on all ODHActivityPois of Type "Sommer" and Subtype "Wandern" and Level3type "Waalwege"_  
-https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilterand=sommer,wandern,waalwege
+https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter_and=sommer,wandern,waalwege
 
 ### ODHActivityPoi - Additional Filters (Legacy, here for Compatibility reasons see [Endpoint Migration Guide](https://github.com/noi-techpark/odh-docs/wiki/Endpoint-Migration-Guide))
 
