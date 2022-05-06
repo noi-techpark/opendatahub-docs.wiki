@@ -38,7 +38,7 @@ Every ODHActivityPoi can have multiple Tags association.
 The Bitmask is only helpful to shorten the Parameter and allows filtering by certain type combinations. The type/activitytype/poitype/subtype/level3type filter is here for compatibility reasons. All can be done also with the filters for odhtags. We strongly recommend to use the odhtagfilters.
 
 **Tagging Filters**:  
-_odhtagfilter_       Multiple Tag ids allowed, separated by "," OR conjunction
+_odhtagfilter_       Multiple Tag ids allowed, separated by "," OR conjunction  
 _odhtagfilter_and_   Multiple Tag ids allowed, separated by "," AND conjunction
   
 Can be used together. 
