@@ -1,8 +1,8 @@
 # Guidelines and Policies for the team to follow
 
-## General Guidelines for new developers
+## General contributor guidelines for new developers
 * [[Contributor Guidelines: Getting started]]
-* [Contributor Guidelines: Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
+* [How to use Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 
 ## General Guidelines for the core team
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
