@@ -14,7 +14,7 @@ _Meta: {
 
 Deprecated fields:  
 `Type, SubType, PoiType` deprecated, should not be used.  
-`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.SubType and AdditionalPoiInfos.language.PoiType` deprecated should not be used  
+`AdditionalPoiInfos.language.MainType, AdditionalPoiInfos.language.SubType AdditionalPoiInfos.language.PoiType` deprecated should not be used  
 `GpsInfo` is deprecated use `GpsPoints`  
 `Source` is deprecated use `_Meta.Source`  
 `AreaId `is deprecated use `AreaIds`  
