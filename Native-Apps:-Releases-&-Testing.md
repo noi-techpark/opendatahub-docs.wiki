@@ -66,6 +66,14 @@ At the moment we use only "Closed testing":
 5) Send the invitation link at the bottom of this page to your testers (by email for example).
    There are two links depending whether you want to let them join your test app using Google Play Store on your phone or using a browser
 
+### How to update your test application on your phone?
+
+At the moment some apps do not update automatically after a new test release. This is, probably only for applications that do not have an official release yet. Therefore, your testers need to do the following:
+
+1) Open the invitation link, that you have send them on their phone
+2) This will open the Google Play Store and hopefully show an Update button
+
+Please note, a test release needs some time to be visible, since Google does some reviews first. You can check the status by visiting the test track on https://play.google.com/console...
 
 ## General information
 
