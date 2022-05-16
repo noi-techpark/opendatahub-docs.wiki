@@ -13,7 +13,7 @@ only necessary for "External Testing":*
 5) Click the + near "Builds" 
 6) Choose the newest build and click "Add"
 
-### Invite new External Testers
+### Invite new External Testers (public Link)
 
 External testers are users of the application. Not developers or there like.
 
