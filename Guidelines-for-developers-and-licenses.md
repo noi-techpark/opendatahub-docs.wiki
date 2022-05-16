@@ -12,6 +12,7 @@
 * [[Domains]]: Guidelines on how to handle domains
 * [[Continuous integration]]: CI with Github Actions
 * [Flight Rules](https://github.com/noi-techpark/documentation)
+* [[Native Apps: Releases & Testing]]: Everything about iOS and Android applications
 
 ## Software Licenses
 
