@@ -15,6 +15,9 @@ only necessary for "External Testing":*
 
 ### Invite new External Testers
 
+External testers are people, that are not working directly on the 
+code of the application. They do not have an account on our Apple Store Connect...
+
 We use "Public Link" as Tester Management method, that is, you can 
 copy the link on the `TestFlight` page and send it to whoever you want
 to invite him for Beta testing. Therefore, we do not need to collect
