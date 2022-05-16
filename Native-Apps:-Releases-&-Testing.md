@@ -14,6 +14,7 @@ only necessary for "External Testing":*
 4) Open a group under "External Testing"
 5) Click the + near "Builds" 
 6) Choose the newest build and click "Add"
+7) Repeat for all groups
 
 ### Invite new External Testers (public Link)
 
