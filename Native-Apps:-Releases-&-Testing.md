@@ -13,7 +13,7 @@ only necessary for "External Testing":*
 5) Click the + near "Builds" 
 6) Choose the newest build and click "Add"
 
-### Invite new Testers
+### Invite new External Testers
 
 We use "Public Link" as Tester Management method, that is, you can 
 copy the link on the `TestFlight` page and send it to whoever you want
@@ -23,6 +23,17 @@ and update Email addresses for iOS application testing.
 1) Go to https://appstoreconnect.apple.com/apps
 2) Open your app and then `TestFlight`
 3) Copy/paste the link under "Tester Management > Public Link"
+
+### Invite new Internal Testers
+
+Internal testers are mostly developers or people that have an account
+on our Apple Store Connect.
+
+1) Go to https://appstoreconnect.apple.com/apps
+2) Open your app and then `TestFlight`
+3) Create or open a group under "Internal Testing"
+4) Add your tester's email addresses and wait for the acceptance of the invitation
+5) Builds get generated automatically during a pull request merge on `main`
 
 
 ## Google Play Store - Android
