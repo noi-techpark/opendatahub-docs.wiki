@@ -44,3 +44,11 @@ on our Apple Store Connect.
 3) Update the app
 
 ## Google Play Store - Android
+
+
+## General information
+
+### Do you need a login for the application?
+
+Please write to help@opendatahub.bz.it. Add your user account's email address and 
+tell us for which application you need permissions. Thank you!
