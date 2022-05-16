@@ -43,6 +43,20 @@ on our Apple Store Connect.
 2) Find the update section, which should have a list of applications you are testing
 3) Update the app
 
+### Version numbers
+
+Your version is composed of 4 parts:
+```
+x.y.z.build
+^ ^ ^ ^
+| | | `---- build number in a date format: YYYYMMDDhhmmss
+| | `---- incremented for bug fixes and minor patches
+| `---- incremented for new functionality in a backwards compatible manner
+`---- major changes
+```
+
+It follows the semver philosophy: https://semver.org
+
 ## Google Play Store - Android
 
 ### Release a Test version 
@@ -68,12 +82,27 @@ At the moment we use only "Closed testing":
 
 ### How to update your test application on your phone?
 
-At the moment some apps do not update automatically after a new test release. This is, probably only for applications that do not have an official release yet. Therefore, your testers need to do the following:
+At the moment some apps do not update automatically after a new test release. This is, probably only for applications that do not have an official release yet. Therefore, tell your testers the following:
 
-1) Open the invitation link, that you have send them on their phone
-2) This will open the Google Play Store and hopefully show an Update button
+1) Open the invitation link, that you have got initially, on your phone
+2) This will open the Google Play Store 
+3) See if there is an Update button, click it
 
 Please note, a test release needs some time to be visible, since Google does some reviews first. You can check the status by visiting the test track on https://play.google.com/console...
+
+### Version numbers
+
+Your version is composed of 4 parts:
+```
+x.y.z.build
+^ ^ ^ ^
+| | | `---- build number in a date format: unix timestamp or epoch (See https://www.epochconverter.com)
+| | `---- incremented for bug fixes and minor patches
+| `---- incremented for new functionality in a backwards compatible manner
+`---- major changes
+```
+
+It follows the semver philosophy: https://semver.org
 
 ## General information
 
