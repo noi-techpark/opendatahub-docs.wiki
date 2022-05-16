@@ -1,5 +1,7 @@
 ## Apple App Store Connect - iOS
 
+Important: These instructions are only for newly generated apps, like the NOI Community App. Older apps might work differently...
+
 ### Release a Test version
 
 1) Merge the new PR into `main` and wait for the pipeline to be completed
