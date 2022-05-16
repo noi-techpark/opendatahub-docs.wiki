@@ -49,7 +49,7 @@ on our Apple Store Connect.
 
 At the moment we use only "Closed testing":
 
-1) Merge the new PR into `main` and wait for the pipeline to be completed
+1) Merge the new PR into `main` and wait for the pipeline to be completed... done!
 2) Optional, check latest release version: 
   - Open https://play.google.com/console
   - Choose your app
