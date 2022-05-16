@@ -45,6 +45,26 @@ on our Apple Store Connect.
 
 ## Google Play Store - Android
 
+### Release a Test version 
+
+At the moment we use only "Closed testing":
+
+1) Merge the new PR into `main` and wait for the pipeline to be completed
+2) Optional, check latest release version: 
+  - Open https://play.google.com/console
+  - Choose your app
+  - Go to "Testing > Closed Testing"
+  - "Show summary" and see if the version code (unix timestamp) has the correct date/time
+    (https://www.epochconverter.com/)
+
+### Invite new Testers into the Closed track
+
+1) Open https://play.google.com/console
+2) Choose your app
+3) Go to "Testing > Closed Testing > Testers"
+4) Create or open an Email list, and add emails there
+5) Send the invitation link at the bottom of this page to your testers (by email for example): There are two links depending whether you want to let them join your test app via phone or Desktop/browser
+
 
 ## General information
 
