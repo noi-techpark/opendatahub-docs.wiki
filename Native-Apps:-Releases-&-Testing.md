@@ -35,5 +35,10 @@ on our Apple Store Connect.
 4) Add your tester's email addresses and wait for the acceptance of the invitation
 5) Builds get generated automatically during a pull request merge on `main`
 
+### How to update your test application on your phone?
+
+1) Open the app called `TestFlight` (Install it if it is missing from the Apple Store)
+2) Find the update section, which should have a list of applications you are testing
+3) Update the app
 
 ## Google Play Store - Android
