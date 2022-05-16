@@ -63,7 +63,8 @@ At the moment we use only "Closed testing":
 2) Choose your app
 3) Go to "Testing > Closed Testing > Testers"
 4) Create or open an Email list, and add emails there
-5) Send the invitation link at the bottom of this page to your testers (by email for example): There are two links depending whether you want to let them join your test app via phone or Desktop/browser
+5) Send the invitation link at the bottom of this page to your testers (by email for example).
+   There are two links depending whether you want to let them join your test app using Google Play Store on your phone or using a browser
 
 
 ## General information
