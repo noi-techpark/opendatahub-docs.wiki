@@ -17,6 +17,7 @@ We have different roles. Find their description as follows:
     1) Prefix = `BDP_`, is used to show closed data
     2) Prefix = `ODH_ROLE`, is used to assign a specific quota or payment plan to a person
 
+> To avoid outdated documentation, we do not list all roles here
 
 
 
