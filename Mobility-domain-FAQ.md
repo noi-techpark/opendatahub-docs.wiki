@@ -10,4 +10,15 @@
 4) Under `Client Roles` search for `odh-mobility-v2`
 5) Select or remove roles
 
+We have different roles. Find their description as follows:
+1) Go to [Keycloak / Clients](https://auth.opendatahub.bz.it/auth/admin/master/console/#/realms/noi/clients)
+2) Open `odh-mobility-v2` 
+3) Go to `Roles`. As you see, we have two categories of roles:
+    1) Prefix = `BDP_`, is used to show closed data
+    2) Prefix = `ODH_ROLE`, is used to assign a specific quota or payment plan to a person
+
+
+
+
+
 
