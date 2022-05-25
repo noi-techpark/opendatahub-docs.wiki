@@ -13,7 +13,7 @@ only necessary for "External Testing":*
 3) Open your app and then `TestFlight`
 4) Open a group under "External Testing"
 5) Click the + near "Builds" 
-6) Choose the newest build and click "Add"
+6) Choose the newest build (if not present, you need to wait for the review by Apple) and click "Add"
 7) Repeat for all groups
 
 ### Invite new External Testers (public Link)
