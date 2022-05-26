@@ -1,6 +1,9 @@
 ## Step 1: Install Docker and Docker Compose
 The recommended way to test and develop data collectors for the Open Data Hub writer API is to use Docker. 
-You only have to install [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/).
+
+You need to install two packages:
+- [Docker](https://www.docker.com/) 
+- [Docker Compose](https://docs.docker.com/compose/).
 
 ## Step 2: Install the Open Data Hub Writer API
 - Go to https://github.com/noi-techpark/bdp-core
