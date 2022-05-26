@@ -11,7 +11,10 @@ You only have to install [Docker](https://www.docker.com/) and [Docker Compose](
 - Go to https://github.com/noi-techpark/bdp-commons
 - `git clone` that repository to your local machine
 - `cd data-collectors/helloworld`
-- Try it out, if you like
+- Try it out, if you like: 
+  - `cp .env.example .env`
+  - `docker-compose up`
+- Eventually connect to the DB to see what came in, or have a look at the logs
 
 ## Step 4: Clone the Helloworld data collector to get started with your own development
 1) Read and follow our [Getting Started] guidelines
@@ -27,3 +30,7 @@ You only have to install [Docker](https://www.docker.com/) and [Docker Compose](
 
 [Getting Started]:
     https://github.com/noi-techpark/odh-docs/wiki/Contributor-Guidelines:-Getting-started
+
+## Support
+
+For support, please contact [help@opendatahub.bz.it](mailto:help@opendatahub.bz.it).
