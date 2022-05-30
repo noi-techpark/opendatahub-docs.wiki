@@ -1,3 +1,5 @@
+## As a user of the app...
+
 This documentation is current only valid for the NOI Community App!
 
 We are on beta-testing at the moment, this means the application lets you authenticate yourself via our Test Authentication Server.
@@ -32,7 +34,7 @@ It is possible that you see a warning, that a certain account is already present
 
 ***
 
-_For the support team only!_ 
+## As a member of the support team 
 
 To give access to certain people follow these instructions:
 
