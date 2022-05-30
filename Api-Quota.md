@@ -22,32 +22,32 @@ The following policies explain, how many calls you can make.
 #### 1) Anonymous
 You are not logged in and you didn't send a `referer` header, therefore you are restricted per IP and query path.
 
-`5 Requests per second`
+`10 Requests per second`
   
 #### 2) Referrer
 The `HTTP referer` is passed, therefore you are restricted per referer, IP and query path.
 
-`10 requests per second`
+`20 requests per second`
   
 #### 3) Authenticated: BASIC
 A valid Bearer Token containing a `BASIC` role, or no role at all. This corresponds to the basic pricing policy of the Open Data Hub.
 This is the default, for authenticated users that are not assigned to any role.
 You are restricted per user-id, referer, IP and query path.
 
-`20 requests per second`
+`50 requests per second`
 
 #### 4) Authenticated: ADVANCED
 A valid Bearer Token containing a `ADVANCED` role. 
 This corresponds to the advanced pricing policy of the Open Data Hub.  
 You are restricted per user-id, referer, IP and query path.
 
-`50 requests per second`
+`100 requests per second`
 
 #### 5) Authenticated: PREMIUM
 A valid Bearer Token containing a `PREMIUM` role. This corresponds to the premium pricing policy of the Open Data Hub.
 You are restricted per user-id, referer, IP and query path.
 
-`100 requests per second`
+`200 requests per second`
 
 #### 6) Authenticated: ADMIN 
 A valid Bearer Token containing an `ADMIN` role.
