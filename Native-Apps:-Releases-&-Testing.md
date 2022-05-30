@@ -111,5 +111,9 @@ It follows the semver philosophy: https://semver.org
 
 ### Do you need a login for the application?
 
-Please write to help@opendatahub.bz.it. Add your user account's email address and 
+See [[Native Apps: Authentication]]
+
+... or ...
+
+Write to help@opendatahub.bz.it. Add your user account's email address and 
 tell us for which application you need permissions. Thank you!
