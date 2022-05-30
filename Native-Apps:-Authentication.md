@@ -32,7 +32,7 @@ It is possible that you see a warning, that a certain account is already present
 
 ***
 
-_For the support team only! To give access to certain people follow these instructions: _
+_For the support team only! To give access to certain people follow these instructions:_
 
 1) Open https://auth.opendatahub.testingmachine.eu/auth/admin
 2) Go to "Users" and open the user you like
