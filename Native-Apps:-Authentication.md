@@ -2,7 +2,7 @@ This documentation is current only valid for the NOI Community App!
 
 We are on beta-testing at the moment, this means the application lets you authenticate yourself via our Test Authentication Server.
 
-You have now two possibilities to access to the **NOI Community App** while we are still in beta-testing phase:
+You have now two possibilities to access to the **NOI Community App** while we are still in beta-testing phase, and another possibility which will be activated ones we are ready for the first release:
 
 **I) BETA-TESTING: THE LONG WAY...**
 
