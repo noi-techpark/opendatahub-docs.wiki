@@ -4,7 +4,7 @@ We are on beta-testing at the moment, this means the application lets you authen
 
 You have now two possibilities to access to the **NOI Community App** while we are still in beta-testing phase, and another possibility which will be activated ones we are ready for the first release:
 
-**I) BETA-TESTING: THE LONG WAY...**
+**I) BETA-TESTING: THE LONG WAY (not recommended)...**
 
 1) Click on Sign Up
 2) Enter all fields and register yourself
@@ -12,7 +12,7 @@ You have now two possibilities to access to the **NOI Community App** while we a
 4) Insert the former chosen mail and password
 5) Write a mail to help@opendatahub.com and ask the support to grant you access to this application
 
-**II) BETA-TESTING: THE SHORT WAY (will be the only way in the future)...**
+**II) BETA-TESTING: THE SHORT WAY (recommended; will be the only way in the future)...**
 
 1) Click on Login
 2) Scroll down and click on "NOI AUTHENTICATION - PROD"
