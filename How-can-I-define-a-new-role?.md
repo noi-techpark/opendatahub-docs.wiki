@@ -8,10 +8,11 @@ different role definitions.
 
 For example, if you would like to create a new role called `LAIMBURG`, do the following:
 1) Go to [Keycloak / Clients](https://auth.opendatahub.bz.it/auth/admin/noi/console/#/realms/noi/clients)
-2) Then to "Roles > Add Role"
-3) Add a role prefixed with `BDP_` and a description for it: `BDP_LAIMBURG` 
-4) Create a new file in [Mobility API / ACL rules] with name `LAIMBURG.sql` (all uppercase)
-5) Inside that file create an SQL statement which gets added to a SQL WHERE clause afterwards. Make sure to surround that statement with `(` and `)`... see other files in that folder for some examples
+2) Open `odh-mobility-v2`
+3) Then to "Roles > Add Role"
+4) Add a role prefixed with `BDP_` and a description for it: `BDP_LAIMBURG` 
+5) Create a new file in [Mobility API / ACL rules] with name `LAIMBURG.sql` (all uppercase)
+6) Inside that file create an SQL statement which gets added to a SQL WHERE clause afterwards. Make sure to surround that statement with `(` and `)`... see other files in that folder for some examples
 
 Example for `LAIMBURG.sql`:
 ```sql
