@@ -8,7 +8,7 @@ Normally the Http Header "Referer" is the URL of the webpage where the call star
 Often Frameworks are adding it automatically, it also occurs that frameworks is adding a wrong Referer (a.e. localhost).  
 In this case the Http Header should be send manually.
 
-## Alternatives
+## Alternatives (Tourism API only)
 If for certain reasons a framework does not allow to set a Http Header (maybe some used frameworks in Android/Ios Applications have this restriction), a parameter `Referer` with an unique Resource identifier (a.e ApplicationTestIOS) should be passed.  
 However the standard is to send the Http Header, this should be an exception when it is not possible.
   
