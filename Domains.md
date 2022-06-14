@@ -14,3 +14,10 @@ Configure domain in proxy/caddy.
 ## Domain Transfer
 Get the Domain Transfer Authorization Code.  
 If needed disable Domain Transfer Lock.  
+
+## E-Mails
+E-Mails of our project domains (opendatahub.com, ...) are handled by an external service provider, who provides the mail infrastructure like SMTP server, etc.
+Some handy tools to analyze the e-mail headers of e-mails which get detected as spam by spam filters:
+* https://mxtoolbox.com/EmailHeaders.aspx 
+* https://mha.azurewebsites.net/
+* https://www.mail-tester.com/
