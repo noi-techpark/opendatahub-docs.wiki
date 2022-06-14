@@ -1,9 +1,12 @@
 # Overview
+This wiki section contains suggestions for query tweaking, API usage and some specific information on datasets. 
+
+It is considered as an additional information source to the main documentation on [[https://docs.opendatahub.com/en/latest/datasets.html#datasets-in-the-tourism-domain]].
 
 ## New
 This section contains new articles.
 
-## General
+## General query tweaking
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
