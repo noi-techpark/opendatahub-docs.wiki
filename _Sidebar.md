@@ -9,7 +9,7 @@
 
 ## Tourism Domain
 * [Tourism Domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
-  * [General](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general)
+  * [General query tweaking](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general-query-tweaking)
   * [Dataset specific info](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#datasets)
   * [FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#faq)
 
