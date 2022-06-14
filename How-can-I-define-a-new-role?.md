@@ -12,7 +12,8 @@ For example, if you would like to create a new role called `LAIMBURG`, do the fo
 3) Then to "Roles > Add Role"
 4) Add a role prefixed with `BDP_` and a description for it: `BDP_LAIMBURG` 
 5) Create a new file in [Mobility API / ACL rules] with name `LAIMBURG.sql` (all uppercase)
-6) Inside that file create an SQL statement which gets added to a SQL WHERE clause afterwards. Make sure to surround that statement with `(` and `)`... see other files in that folder for some examples
+6) Add the filename to the list of rules inside `rules.txt`
+7) Inside that file create an SQL statement which gets added to a SQL WHERE clause afterwards. Make sure to surround that statement with `(` and `)`... see other files in that folder for some examples
 
 Example for `LAIMBURG.sql`:
 ```sql
