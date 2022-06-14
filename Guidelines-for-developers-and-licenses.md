@@ -9,7 +9,7 @@
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 * [[Contributor Guidelines: Kanbans and Issues]]
 * Guidelines for AWS Backups and GCP Backups [Detailed Backup Strategy](https://github.com/noi-techpark/gcp-backups/blob/main/docs/noi-backup-asbuilt.adoc)
-* [[Domains]]: Guidelines on how to handle domains
+* [[Domains]]: Guidelines on how to handle domains and e-mails
 * [[Continuous integration]]: CI with Github Actions
 * [Flight Rules](https://github.com/noi-techpark/documentation)
 * [Native Apps: Releases & Testing](https://github.com/noi-techpark/odh-docs/wiki/Native-Apps:-Releases-&-Testing): Everything about iOS and Android applications
