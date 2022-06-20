@@ -55,3 +55,8 @@ A bi weekly sprint meeting defines the issues you will be working on.
 ## Keycloak
 Create a Keycloak account in the Master page with a registered keycloack account and then login at
 https://auth.opendatahub.bz.it/auth/
+
+## docker and docker-compose
+Install docker for your machine, if you work with Windows you may need to install a WSL 2 backend first.
+Documentation for this process is provided at:
+https://docs.docker.com/get-docker/
