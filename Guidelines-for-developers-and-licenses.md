@@ -13,7 +13,7 @@
 * [[Continuous integration]]: CI with Github Actions
 * [Flight Rules](https://github.com/noi-techpark/documentation)
 * [Native Apps: Releases & Testing](https://github.com/noi-techpark/odh-docs/wiki/Native-Apps:-Releases-&-Testing): Everything about iOS and Android applications
-* [S3 static website hosting]
+* [[S3 static website hosting]]
 
 ## Software Licenses
 
