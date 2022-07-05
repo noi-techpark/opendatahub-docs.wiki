@@ -4,6 +4,8 @@
 * [[Contributor Guidelines: Getting started]]
 * [How to use Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
 * [[How to create a web-component that meets all the requirements for publication]]
+* [[How to implement a web-component in your application]]
+
 
 ## Guidelines for the core team
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
