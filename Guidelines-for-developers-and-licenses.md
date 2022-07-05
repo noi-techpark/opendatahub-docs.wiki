@@ -3,9 +3,6 @@
 ## Guidelines for contributors and new developers
 * [[Contributor Guidelines: Getting started]]
 * [How to use Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
-* [[How to create a web-component that meets all the requirements for publication]]
-* [[How to implement a web-component in your application]]
-* [[How to publish your web-component on the Open Data Hub Store]]
 
 
 ## Guidelines for the core team
@@ -17,6 +14,17 @@
 * [[Continuous integration]]: CI with Github Actions
 * [Flight Rules](https://github.com/noi-techpark/documentation)
 * [Native Apps: Releases & Testing](https://github.com/noi-techpark/odh-docs/wiki/Native-Apps:-Releases-&-Testing): Everything about iOS and Android applications
+
+## Guidelines for Web Components
+
+* [[How to create a web-component that meets all the requirements for publication]]
+* [[How to implement a web-component in your application]]
+* [[How to publish your web-component on the Open Data Hub Store]]
+
+### Naming of Web Components
+1. All web components html tag names _have to (mandatory)_ start with "odh-". (policy created on April 2nd, 2021)
+1. All web components html tag names _have NOT to (mandatory)_ include "webcomp", "widget" or any generic abbreviation. Use the git repo name, which is "webcomp-<functional name>", replacing "webcomp-" through "odh-". (policy created on April 2nd, 2021)
+1. All web components titles _have NOT to (mandatory)_ include "Web Component" now "Widget". (policy created on April 2nd, 2021)
 
 ## Software Licenses
 
@@ -30,12 +38,6 @@
 ## Trademark Policy
 
 1. All repositories _should (optional)_ contain a trademark.md file, to explain how third parties have to handle contained trademarks. 
-
-## Naming of Web Components
-
-1. All web components html tag names _have to (mandatory)_ start with "odh-". (policy created on April 2nd, 2021)
-1. All web components html tag names _have NOT to (mandatory)_ include "webcomp", "widget" or any generic abbreviation. Use the git repo name, which is "webcomp-<functional name>", replacing "webcomp-" through "odh-". (policy created on April 2nd, 2021)
-1. All web components titles _have NOT to (mandatory)_ include "Web Component" now "Widget". (policy created on April 2nd, 2021)
 
 ## Analytics of web apps
 
