@@ -212,7 +212,7 @@ Install [Docker](https://docs.docker.com/install/) (with Docker Compose) locally
 - Make sure the tests are passing
 - Create a pull request against the development branch (A more detailed description on how to contribute on the the Noi- techparck GitHub can be found [here](https://github.com/noi-techpark/documentation/blob/main/contributors.md))
 
-- Finally, to publish check out this how to guide here
+- Finally, to publish check out this how to guide [here](https://github.com/noi-techpark/odh-docs/wiki/How-to-publish-your-web-component-on-the-Open-Data-Hub-Store)
 
 ### Support
 
