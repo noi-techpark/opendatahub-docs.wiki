@@ -10,7 +10,8 @@ There on the bottom of your screen you'll find a copy code button.
 
 ## Paste the code in your website
 After you clicked on the copy code button the only step left is to paste it where you want to show the component in your website.
+Please make sure that the code is a `<div>` tag.
 
 ### Support
 
-For support, please contact [help@opendatahub.bz.it](mailto:help@opendatahub.bz.it).
+For support, please contact [help@opendatahub.com](mailto:help@opendatahub.com).
