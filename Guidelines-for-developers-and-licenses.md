@@ -14,6 +14,7 @@
 * [[Continuous integration]]: CI with Github Actions
 * [Flight Rules](https://github.com/noi-techpark/documentation)
 * [Native Apps: Releases & Testing](https://github.com/noi-techpark/odh-docs/wiki/Native-Apps:-Releases-&-Testing): Everything about iOS and Android applications
+* [[Giving Elastic Search logs to externals]]: We can give access to our Kibana to externals to download or search for specific logs
 
 ## Guidelines for Web Components
 
