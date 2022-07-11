@@ -40,7 +40,7 @@ Also CSV exports can be done with "Save" + "Share > CSV Reports > Generate CSV".
 
 # Access to logs via Elasticsearch API
 
-To get you started easily here is an example shell-script:
+To get you started here is an example shell-script, that takes certain logs for a mobility data collector called `odh-mobility-dc-traffic-a22-elaborations` between a specified interval. After that it gets only some fields out of the JSON response with `jq` and creates a CSV output. 
 
 ```sh
 #!/bin/bash
@@ -62,54 +62,53 @@ END_EXCL=${4:-'2022-06-24'}
 CSV=${5:-1}
 
 RESULT=$(
-	curl -s --user "$ELASTIC_USR:$ELASTIC_PWD" "$HOST" -XPOST -H 'Content-Type: application/json' --data-binary @- <<EOF
-	{
-		"fields": [
-			"json.message",
-			"json.level",
-			"@timestamp"
-		],
-		"_source": false,
-		"from": $OFFSET,
-		"size": $LIMIT,
-		"query": {
-			"bool": {
-				"must": {
-					"term": {
-						"container.labels.com_docker_compose_project": "odh-mobility-dc-traffic-a22-elaborations"
-					}
-				},
-				"filter": {
-					"range" : {
-						"@timestamp": {
-							"gte" : "$START_INCL",
-							"lt" : "$END_EXCL"
-						}
-					}
-				}
-			}
-		},
-		"sort": [
-			{
-				"@timestamp" : { 
-					"order": "asc"
-				}
-			}
-		]
-	} 
+  curl -s --user "$ELASTIC_USR:$ELASTIC_PWD" "$HOST" -XPOST -H 'Content-Type: application/json' --data-binary @- <<EOF
+  {
+    "fields": [
+      "json.message",
+      "json.level",
+      "@timestamp"
+    ],
+    "_source": false,
+    "from": $OFFSET,
+    "size": $LIMIT,
+    "query": {
+      "bool": {
+        "must": {
+          "term": {
+            "container.labels.com_docker_compose_project": "odh-mobility-dc-traffic-a22-elaborations"
+          }
+        },
+        "filter": {
+          "range" : {
+            "@timestamp": {
+              "gte" : "$START_INCL",
+              "lt" : "$END_EXCL"
+            }
+          }
+        }
+      }
+    },
+    "sort": [
+      {
+        "@timestamp" : { 
+          "order": "asc"
+        }
+      }
+    ]
+  } 
 EOF
 )
 
 
 if [ "$CSV" = "1" ]; then
-	echo '"timestamp","log_level","message"'
-	echo "$RESULT" | jq -r '.hits.hits | .[] | .fields | ."@timestamp" + ."json.level" + ."json.message" | @csv'
+  echo '"timestamp","log_level","message"'
+  echo "$RESULT" | jq -r '.hits.hits | .[] | .fields | ."@timestamp" + ."json.level" + ."json.message" | @csv'
 else
-	echo "$RESULT"
+  echo "$RESULT"
 fi
  
 exit 0
-
 ```
 
 For more details on all Elasticsearch capabilities, please refer to their documentation.
