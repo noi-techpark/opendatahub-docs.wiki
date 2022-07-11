@@ -42,6 +42,13 @@ Also CSV exports can be done with "Save" + "Share > CSV Reports > Generate CSV".
 
 To get you started here is an example shell-script, that takes certain logs for a mobility data collector called `odh-mobility-dc-traffic-a22-elaborations` between a specified interval. After that it gets only some fields out of the JSON response with `jq` and creates a CSV output. 
 
+To use this script, copy/paste it into a file and make that file executable. Call that file with optional parameters:
+1) offset
+2) limit
+3) start_incl
+4) end_excl
+5) csv (0 or 1)
+
 ```sh
 #!/bin/bash
 
