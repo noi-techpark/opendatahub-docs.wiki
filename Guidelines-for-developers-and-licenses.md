@@ -6,6 +6,7 @@
 
 
 ## Guidelines for the core team
+* [Google Cloud Backup](https://github.com/noi-techpark/gcp-backups) (separate repo for documenation; delegated to Chris)
 * [[Temporary Docker Servers]] to outsource pipeline development and integration
 * [[Internal Quick Start Guide]]: What services/servers do we have to get started as core-team member?
 * [[Contributor Guidelines: Kanbans and Issues]]
