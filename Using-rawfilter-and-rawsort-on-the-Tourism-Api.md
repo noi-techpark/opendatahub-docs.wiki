@@ -35,6 +35,7 @@ in(Features.[*].Id, "a3067617-771a-4b84-b85e-206e5cf4402b")    // all entries wh
 ne(Features,[])                                                // all entries where the Array Features is NOT empty
 isnotnull(Features.0)                                          // all entries which have at least one Feature set
 ```
+Attention: On the field ImageGallery if data is retrieved as anonymous there is a Transformer applied after getting the Result from the DB which cuts out all not CC0 license Images. So there the rawfilter possible can produce false results.
 
 > `<field>` is described [here](#Supported-value-types:)   
 > `<value>` is described [here](#Field-syntax:)
