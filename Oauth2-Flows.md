@@ -8,7 +8,7 @@ AUTHSERVERURL + protocol/openid-connect/token
 `POST`  
 `grant_type: authorization_code`  
 `client_id: clientid`  
-`code: code`
+`code: code`  
 `redirect_uri: redirecturi `
 
 ## Client Credentials (Service Account)
