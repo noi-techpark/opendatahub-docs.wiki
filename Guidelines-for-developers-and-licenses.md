@@ -16,6 +16,8 @@
 * [Flight Rules](https://github.com/noi-techpark/documentation)
 * [Native Apps: Releases & Testing](https://github.com/noi-techpark/odh-docs/wiki/Native-Apps:-Releases-&-Testing): Everything about iOS and Android applications
 * [[Giving Elastic Search logs to externals]]: We can give access to our Kibana to externals to download or search for specific logs
+* [[Oauth2 Flows]]: Infos on how to test Oauth 2 Keycloak Authentication different flows
+
 
 ## Guidelines for Web Components
 
