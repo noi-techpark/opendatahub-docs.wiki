@@ -52,6 +52,9 @@ This section contains new articles.
 * [[Api Quota]]  
   How does ODH Api Rate Limiting Works
 
+* [[ODH Imageresizer]]  
+  How does ODH ImageResizer works
+
 ## Datasets
 
 * [[Get all datasets]] <br>
