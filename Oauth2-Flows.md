@@ -9,7 +9,7 @@ AUTHSERVERURL + protocol/openid-connect/token
 `grant_type: authorization_code`  
 `client_id: clientid`  
 `code: code`  
-`redirect_uri: redirecturi `
+`redirect_uri: redirecturi `  
 
 ## Client Credentials (Service Account)
 Service Account for Machine 2 Machine data exchange.  
@@ -17,7 +17,9 @@ AUTHSERVERURL + protocol/openid-connect/token
 `POST`  
 `grant_type: client_credentials`  
 `client_id: clientid`  
-`client_secret: clientsecret`
+`client_secret: clientsecret`  
+  
+The client_credentials grant_type does not include a refresh token
 
 ## Password Credentials ()
 pass all infos and get the token directly
