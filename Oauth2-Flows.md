@@ -30,3 +30,16 @@ AUTHSERVERURL + protocol/openid-connect/token
 `client_secret: clientsecret`  
 `username: username`  
 `password: password`
+
+## Keycloak Token Lifespan
+
+SSO Session Max > SSO Session Idle --> refresh token lifetime = SSO Session Idle  
+SSO Session Max <= SSO Session Idle --> refresh token lifetime = SSO Session Max  
+
+Client Session Idle and Client Session Max fields of the realm settings, which when NOT set are the same as SSO Session Idle and SSO Session Max, respectively.  
+If those values are set, in the context of the refresh token, they will override the values from SSO Session Idle and SSO Session Max, BUT only if they are lower than the values from SSO Session Idle and SSO Session Max.  
+  
+Finally, the fields Client Session Idle and Client Session Max from the realm settings can be overwritten by the Client Session Idle and Client Session Max in the clients themselves, which will affect the refresh token lifespan for that client in particular.
+
+
+
