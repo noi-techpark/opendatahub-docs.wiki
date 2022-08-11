@@ -34,7 +34,7 @@ The langfilter filters the data by its `HasLanguage` field.
 
 ## searchfilter
 
-Search trough title fields of the Dataset.  
+Search trough **title fields** of the Dataset.  
 If no language is passed, search is done trough all available languages.
 
 ## removenullvalues
