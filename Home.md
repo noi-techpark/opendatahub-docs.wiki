@@ -13,7 +13,7 @@ We strive to keep this wiki structured as much as possible, you can check the si
 
 #  Quick links 
 
-* [[What is the Open Data Hub?]] A quick introduction to the ODH project
+* [[What is the Open Data Hub?]] A quick introduction to the Open Data Hub project
 * [[Link set]] A collection of useful links
 * [[Guidelines for developers and licenses]] Get started as a Open Data Hub developer and learn about policies and licenses
 
