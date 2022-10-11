@@ -2,7 +2,7 @@
 
 ## Guidelines for contributors and new developers
 * [[Contributor Guidelines: Getting started]]
-* [How to use Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.bz.it/en/latest/guidelines/contributors.html)
+* [How to use Git, GitHub, Pull Requests and merge conflicts](https://docs.opendatahub.com/en/latest/howto/generic/contributors.html)
 
 
 ## Guidelines for the core team
