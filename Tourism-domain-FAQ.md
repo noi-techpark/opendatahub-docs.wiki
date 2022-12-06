@@ -43,6 +43,9 @@ This section contains new articles.
 * [[Export data to csv format]]  
   How to export json data into csv
 
+* [[Getting Data as JsonLD / schema.org]]  
+  How to get Data in in modelled in schema.org Format as JsonLD
+
 * [[License status: How much CC0 data is in ODH Tourism]]  
   Overview on how many records contain CC0 data in the ODH
 
