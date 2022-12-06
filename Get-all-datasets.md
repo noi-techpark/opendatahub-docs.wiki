@@ -9,14 +9,19 @@ https://tourism.api.opendatahub.bz.it/v1
 - `ApiIdentifier` : The endpoint where data is available
 - `OdhType` : ODH Type of the data
 - `ApiDescription` : Short Description what the dataset contains
-- `License` : Data is available under what licenses
 - `SwaggerUrl` : Link to swagger whith additional documentation of the parameter use
+- `ApiFilter` : optional Queryparameters to filter Endpoint for this dataset
 - `ApiUrl` : Endpoint URL with Filter precompiled
 - `Self` : Link to the data
-- `_Meta` : Link to the data
-- `Output` : Link to the data
-- `Sources` : Link to the data
-- `Self` : Link to the data
+- `_Meta` : Metainfos
+- `Output` : What formats does the endpoint provide
+- `Sources` : Sources of the data
+- `ApiAccess` : open/closed data info by source
+- `PathParam` : Endpoint
+- `PublishedOn` : Publishing information
+- `RecordCount` : open/closed data Record Count
+- `SingleDataset` : Single Dataset or Dataset composed by many sources
+- `Deprecated` : Deprecated Endpoint true/false
 
 ```json
 [
