@@ -18,6 +18,8 @@
 * [[Giving Elastic Search logs to externals]]: We can give access to our Kibana to externals to download or search for specific logs
 * [[Oauth2 Flows]]: Infos on how to test Oauth 2 Keycloak Authentication different flows
 * [[Kibana Elastic]]: How to copy Dashboards from default space in another
+* [[Kibana Elastic]]: How to reduce Index Sizes by Deleting unneded logs
+* [[Kibana Elastic]]: Backup Indexes to Amazon S3
 
 ## Guidelines for Web Components
 
