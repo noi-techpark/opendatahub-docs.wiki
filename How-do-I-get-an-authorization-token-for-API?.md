@@ -11,7 +11,7 @@ The Authentication Server provides Tokens with a certain validity.
 The Opendatahub Tourism api gives additional Data if a Request is authorized. That means certain data/operations are only available with a valid access token. The api is always responding with HTTP 200 also if a token is expired, simply the additional data is not returned anymore.  
    
 The access_token has to be added on each request as a Authorization Header (Authorization Bearer 'token').  
-The endpoint to retrieve the token is https://auth.opendatahub.bz.it/auth/realms/noi/protocol/openid-connect/token  
+The endpoint to retrieve the token is https://auth.opendatahub.com/auth/realms/noi/protocol/openid-connect/token  
 The scope to pass is `openid`
   
 Currently Opendatahub Tourism supports different types of Oauth Grant Types:
