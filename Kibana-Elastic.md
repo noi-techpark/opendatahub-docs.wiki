@@ -7,3 +7,11 @@ Dashboards cannot be shared across spaces in Kibana so they need to be copied. B
 `curl -u USER:PASSWORD https://KIBANAURL/api/kibana/dashboards/export?dashboard=DASHBOARDUUID > export.json`
 * Import the Dashboard to another space using the api
 `curl -H "Content-Type: application/json" -H "kbn-xsrf: true" -u USER:PASSWORD https://KIBANAURL/s/SPACE/api/kibana/dashboards/import --data-binary @export.json`
+
+# How to reduce Index Sizes by Deleting unneded logs
+
+# How to move indices from Instance A to Instance B
+
+# How to implement a hot - warm - cold tier architecture
+
+# Backup Indexes to Amazon S3
