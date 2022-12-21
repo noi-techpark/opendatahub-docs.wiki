@@ -10,8 +10,21 @@ Dashboards cannot be shared across spaces in Kibana so they need to be copied. B
 
 # How to reduce Index Sizes by Deleting unneded logs
 
+Delete documents from index which matches a query  
+`POST /indexname/_delete_by_query?wait_for_completion=false
+{
+  "query": {
+    "match": {
+      "field": "value"
+    }
+  }
+}`
 
-Force merge the index. Means deleting all deleted records (previously marked as deleted) and reduce index to 1 segment (increases size)
+creates a task with an ID which can be viewed with
+`GET /_tasks/taskid`  
+
+After the deletion the index size remains the same, the documents are marked as deleted.  
+Force merge the index. Means deleting all deleted records and reduce index to 1 segment (increases size) or n segments  
 `POST /indexname/_forcemerge?max_num_segments=1`
 
 
