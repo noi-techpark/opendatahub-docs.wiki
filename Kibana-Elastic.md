@@ -12,6 +12,11 @@ Dashboards cannot be shared across spaces in Kibana so they need to be copied. B
 
 # How to move indices from Instance A to Instance B
 
+Install elastic dump  
+`npm install elasticdump`
+Run this command with all urls and basic auth user/pass  
+`elasticdump --input="http://username:password@Source:9200/Sourceindex" --output="http://username:password@Destination:9200/Destination_index"  --type=data`
+
 # How to implement a hot - warm - cold tier architecture
 
 # Backup Indexes to Amazon S3
