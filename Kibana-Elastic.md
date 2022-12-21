@@ -10,6 +10,11 @@ Dashboards cannot be shared across spaces in Kibana so they need to be copied. B
 
 # How to reduce Index Sizes by Deleting unneded logs
 
+
+Force merge the index. Means deleting all deleted records (previously marked as deleted) and reduce index to 1 segment (increases size)
+`POST /indexname/_forcemerge?max_num_segments=1`
+
+
 # How to move indices from Instance A to Instance B
 
 Install elastic dump  
@@ -30,5 +35,9 @@ Primary storage where data is written into the indices
 After 60 days indices are moved to the warm tier
 ## cold - tier
 After 396 days indices are moved to the cold tier
+  
+`GET /indexname/_settings`  
+  
+check tier preference "_tier_preference" : "data_cold,data_warm,data_hot"
 
 # Backup Indexes to Amazon S3
