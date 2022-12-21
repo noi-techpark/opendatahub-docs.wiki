@@ -19,4 +19,13 @@ Run this command with all urls and basic auth user/pass
 
 # How to implement a hot - warm - cold tier architecture
 
+The tier assignment can be defined in the Index Lifecycle Management (ILM)
+
+## hot - tier = content tier
+Primary storage where data is written into the indices
+## warm - tier
+After 60 days indices are moved to the warm tier
+## cold - tier
+After 396 days indices are moved to the cold tier
+
 # Backup Indexes to Amazon S3
