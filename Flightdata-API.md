@@ -19,7 +19,9 @@ The following example combines all those parameters and looks like:
 
     https://mobility.api.opendatahub.com/v2/flat%2Cnode/Flight?limit=-1&offset=0&shownull=false&distinct=true&where=and(sactive.eq.true,smetadata.departure_timestamp.gt.1675692804,smetadata.departure_timestamp.lt.1676038404)
 
-In particular `where=and(sactive.eq.true,smetadata.departure_timestamp.gt.1675692804,smetadata.departure_timestamp.lt.1676038404)` lists all active flights between Monday 06/02/2023 and Thursday 10/02/2023. `lt` means "less than" and `gt` means "greater than. 
+In particular the request parameters `where=and(sactive.eq.true,smetadata.departure_timestamp.gt.1675692804,smetadata.departure_timestamp.lt.1676038404)` list all active flights between Monday 06/02/2023 and Thursday 10/02/2023. 
+
+`lt` means "less than" and `gt` means "greater than. 
 
 
 # Prices
