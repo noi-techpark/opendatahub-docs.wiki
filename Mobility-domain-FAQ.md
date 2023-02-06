@@ -19,3 +19,6 @@
 * [[How can I define a new role?]]  
   A role is a grant to closed data. The special role `GUEST`, defines what is open-data
 
+## Dataset specific information
+* Flightdata API
+
