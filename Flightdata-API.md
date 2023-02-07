@@ -17,9 +17,9 @@ In order to filter on all active flights (not in the past), on "departure_timest
 
 The following example combines all those parameters and looks like:
 
-    https://mobility.api.opendatahub.com/v2/flat%2Cnode/Flight?limit=-1&offset=0&shownull=false&distinct=true&where=and(sactive.eq.true,smetadata.departure_timestamp.gt.1675692804,smetadata.departure_timestamp.lt.1676038404)
+https://mobility.api.opendatahub.testingmachine.eu/v2/flat,node/Flight?limit=-1&offset=0&shownull=false&distinct=true&where=sactive.eq.true&select=scode,smetadata.fromdestination,smetadata.todestination,smetadata.fltsfromperiod,smetadata.std,smetadata.sta&where=and(smetadata.departure_timestamp.gt.1676647946,smetadata.departure_timestamp.lt.1676734346)
 
-In particular the request parameters `where=and(sactive.eq.true,smetadata.departure_timestamp.gt.1675692804,smetadata.departure_timestamp.lt.1676038404)` list all active flights between Monday 06/02/2023 and Thursday 10/02/2023. 
+In particular the request parameters `where=and(smetadata.departure_timestamp.gt.1676647946,smetadata.departure_timestamp.lt.1676734346)` list all active flights between 18/02/2023 and 19/02/2023. 
 
 `lt` means "less than" and `gt` means "greater than. 
 
