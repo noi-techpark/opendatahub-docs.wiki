@@ -11,6 +11,7 @@ This is because you used all your calls that you were allowed to use.
 
 At the moment we have the following limitations in place:
 - Api Requests / Second
+- Date range limit on historic data
 - ... others might follow if needed
 
 ## Api Requests / Second
