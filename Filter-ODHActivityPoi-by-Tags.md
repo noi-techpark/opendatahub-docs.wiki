@@ -17,8 +17,8 @@ ODHActivityPoi has an array where all Tags are stored:
 ```
 The Tag Id, Link to the Detail of the Tag is provided and the **Source** of the Tag.  
 
-It is possible to have the Tags assigned by other Sources. see in this example lts.hiking guides, idm.hiking guides.  
-This is relevant because the Tag source can also be filtered on. At Example it could be that the 'hiking' Tag is assigned by Source x but not from Source y and vice versa.  
+It is possible to have the Tags assigned by different Sources. see in this example `lts.hiking guides`, `idm.hiking guides`, same Tag by 2 sources.  
+This is relevant because the Tag source can also be filtered on. At Example it could be that the `hiking` Tag is assigned by Source x but not from Source y and vice versa.  
 
 ```javascript
 {
@@ -42,7 +42,6 @@ This is relevant because the Tag source can also be filtered on. At Example it c
 "Source": "lts"
 },
 ```
-
 It is possible to filter on this Tags (also by source) with the **tagfilter**  
 
 ## Get all available Tags
@@ -76,7 +75,7 @@ Simply use the Tagsource followed with `.` if you want only to filter on data th
 `https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?tagfilter=idm.paragliding`
 
 Filtering by more Tags:  
-Specify Conjunction OR/AND
+Specify Conjunction OR/AND  
 `https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?tagfilter=or(paragliding,other)`  
 `https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?tagfilter=or(idm.other,lts.hiking)`  
 
