@@ -12,11 +12,12 @@ It iss possible to filter on this Tags with the **odhtagfilter**
 
 ## Get all available ODHTags
 
-Retrieve all Tags
+Retrieve all ODHTags 
 `https://tourism.api.opendatahub.bz.it/v1/ODHTag`
 
-Retrieve all Tags for a certain datatype (accommodation, activity, poi, odhactivitypoi, package, gastronomy, event, article, common .. etc..)  
--available for the datatype ODH activity & poi  
+Retrieve all ODHTags for a certain datatype  
+(accommodation, activity, poi, odhactivitypoi, package, gastronomy, event, article, common .. etc..)  
+Example all ODHTags available for the datatype ODH activity & poi  
 `https://tourism.api.opendatahub.bz.it/v1/ODHTag?validforentity=odhactivitypoi`
 
 It is also possible to use the fields filter to get only the information that is for interest  
@@ -26,12 +27,12 @@ If you want to only select what is for interest in this call use the fields filt
 
 ## Use the ODHTag Ids to filter the Endpoints
 
-Then use the Id of the Tags to filter with
+Then use the Id of the ODHTags to filter with  
 
-Simply pass the Tag Id to the `odhtagfilter`  
+Simply pass the ODHTag Id to the `odhtagfilter`  
 Example on the ODHActivityPoi Endpoint:  
 `https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter=bikeguides`
-Use more tags  
+Use more ODHTags Ids
 `https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?odhtagfilter=bikeguides,brennereien`
 The filter allows only to filter on more tags with an OR conjunction
 
