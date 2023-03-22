@@ -1,4 +1,4 @@
-In addition to the (https://github.com/noi-techpark/odh-docs/wiki/ODHTags) filtering, the ODHActivityPoi Endpoint offers a fine grained Tag filtering  
+In addition to the (https://github.com/noi-techpark/odh-docs/wiki/ODHTags) filtering, the ODHActivityPoi Endpoint offers a more fine grained generic Tag filtering  
   
 ODHActivityPoi has an array where all Tags are stored:  
 ```javascript
