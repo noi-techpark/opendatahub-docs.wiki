@@ -68,6 +68,9 @@ This section contains new articles.
 * [[Operationschedule Format]] <br>
   How are openingtimes stored on Opendatahub Tourism
 
+* [[ODHTags]] <br>
+  How can i filter Data by ODHTags
+
 ### Accommodation
 * [[Accommodation Workflow]] <br>
   Informations about the Accommodation base data, room data, availablity search etc..
