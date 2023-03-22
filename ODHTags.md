@@ -15,9 +15,14 @@ It iss possible to filter on this ODHTags with the **odhtagfilter**
 Retrieve all ODHTags  
 `https://tourism.api.opendatahub.bz.it/v1/ODHTag`
 
-Retrieve all ODHTags for a certain datatype  
-(accommodation, activity, poi, odhactivitypoi, package, gastronomy, event, article, common .. etc..)  
-Example all ODHTags available for the datatype ODH activity & poi  
+Retrieve all ODHTags for a certain entity (Refers to _Meta.Type)
+* accommodation
+* odhactivitypoi
+* event
+* article 
+* region ......
+
+Example all ODHTags available for the entity 'odhactivitypoi'
 `https://tourism.api.opendatahub.bz.it/v1/ODHTag?validforentity=odhactivitypoi`
 
 It is also possible to use the fields filter to get only the information that is for interest  
