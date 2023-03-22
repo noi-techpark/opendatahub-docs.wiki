@@ -12,7 +12,7 @@ It iss possible to filter on this ODHTags with the **odhtagfilter**
 
 ## Get all available ODHTags
 
-Retrieve all ODHTags 
+Retrieve all ODHTags  
 `https://tourism.api.opendatahub.bz.it/v1/ODHTag`
 
 Retrieve all ODHTags for a certain datatype  
