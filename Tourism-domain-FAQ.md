@@ -79,6 +79,10 @@ This section contains new articles.
 ### ODHActivityPoi
 * [[ODHActivityPoi]] <br>
   Informations about how to use the ODHActivityPoi endpoint, how filters should be used etc..
+
+* [[Filter ODHActivityPoi by Tags]] <br>
+  Informations about how to use the tagfilter..
+
 * [[Endpoint Migration Guide]] <br>
   Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
 
