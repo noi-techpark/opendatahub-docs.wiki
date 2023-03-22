@@ -1,4 +1,4 @@
-Most of ODH Data has an array where all Tags are stored:  
+Most of ODH Data has an array where all ODHTags are stored:  
 `
 "ODHTags": [
 {
@@ -8,7 +8,7 @@ Most of ODH Data has an array where all Tags are stored:
 ]
 `
 
-It iss possible to filter on this Tags with the **odhtagfilter**  
+It iss possible to filter on this ODHTags with the **odhtagfilter**  
 
 ## Get all available ODHTags
 
