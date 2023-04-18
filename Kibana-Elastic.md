@@ -61,8 +61,11 @@ In Kibana Menu open Dev tools (Console)
 You can define custom runtime fields, that can be displayed or used in queries.
 This is done using the [runtime_mappings](https://www.elastic.co/guide/en/elasticsearch/reference/current/runtime-search-request.html) functionality, and supplying a script that generates the field.
 The default language for this is called "Painless" and is Java with some extra syntactic sugar like inline regex, automatic imports and dynamic variable typing.
+When generating a field, we first have to define which type it is (here: long).
+We then generate the value, and return it via the `emit()` function
 
-In this example, we have a URI string that contains two dates defining a date range. We need to extract the two days and understand how many days are between those two days.
+In the example use case, we have a URI string that contains two dates defining a date range. We need to extract the two days and understand how many days are between those two days.
+e.g. `/flat/ParkingStation/occupied/2022-01-01T12:30:23.000Z/2023-01-01`
 
 We then use the field to filter for documents that have a date range of 350 days or greater.
 
