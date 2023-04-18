@@ -54,3 +54,62 @@ After 396 days indices are moved to the cold tier
 check tier preference "_tier_preference" : "data_cold,data_warm,data_hot"
 
 # Backup Indexes to Amazon S3
+
+# How to search with on-the-fly generated fields
+In Kibana Menu open Dev tools (Console)
+
+You can define custom runtime fields, that can be displayed or used in queries.
+This is done using the [runtime_mappings](https://www.elastic.co/guide/en/elasticsearch/reference/current/runtime-search-request.html) functionality, and supplying a script that generates the field.
+The default language for this is called "Painless" and is Java with some extra syntactic sugar like inline regex, automatic imports and dynamic variable typing.
+
+In this example, we have a URI string that contains two dates defining a date range. We need to extract the two days and understand how many days are between those two days.
+
+We then use the field to filter for documents that have a date range of 350 days or greater.
+
+The generated field can also be displayed by using the "fields" functionality
+
+    GET filebeat-*/_search
+    {
+      "fields": [
+        "json.uri",
+        "json.user_roles_opendata",
+        "json.user_agent",
+        "historyRangeDays"
+        ],
+      "_source": false,
+      "runtime_mappings": {
+        "historyRangeDays" :{
+          "type": "long",
+          "script" : {
+            "source" : """
+              String uri = doc['json.uri'].value;
+              // match the URI regex pattern so that we get the last two parts of the path
+              def m = /.*\/(.*)\/(.*)$/.matcher(uri);
+              if(m.find()){
+                // Parse the two dates, substring so that we only have the date part, and convert to epoch days
+                def from = LocalDate.parse(m.group(1).substring(0,10)).toEpochDay();
+                def to = LocalDate.parse(m.group(2).substring(0,10)).toEpochDay();
+                // return the difference between the two days as the value for the field
+                emit(to-from);
+              } else {
+                emit(0);
+              }
+            """
+          }
+        }
+      },
+      "query": {
+        "bool": {
+          "must": [
+            {"match": {
+              "json.data_fetcher.command" : "fetchMeasurementHistory"
+            }},
+            {"range": {
+              "historyRangeDays": {
+                "gte": 350
+              }
+            }}
+          ]
+        }
+      }
+    }
