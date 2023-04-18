@@ -65,13 +65,13 @@ The default language for this is called "Painless" and is Java with some extra s
 When generating a field, we first have to define which type it is (here: `long`).
 We then generate the value, and return it via the `emit()` function
 
-In the example use case, we have a URI string that contains two dates defining a date range. We need to extract the two days and understand how many days are between those two days.
+In the example use case, we have a URI string that contains two dates defining a date range. We need to extract the two dates and calculate how many days are between those two dates.
 
 e.g. `/flat/ParkingStation/occupied/2022-01-01T12:30:23.000Z/2023-01-01`
 
-We then use the field to filter for documents that have a date range of 350 days or greater.
+We then use the generated field to filter for documents that have a date range of 350 days or greater.
 
-The generated field is then displayed by using the "fields" functionality
+The generated field is also displayed using the "fields" functionality
 
     GET filebeat-*/_search
     {
