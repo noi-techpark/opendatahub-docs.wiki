@@ -76,8 +76,6 @@ This section contains new articles.
   Informations about the Accommodation base data, room data, availablity search etc..
 * [[Total count of lodging structures]] <br>
   How total count of lodging structures from LTS is composed
-* [[Accommodation result seems not to be consistent]] <br>
-  Depending on the request, accommodations can be shown even without any active offer
 
 ### ODHActivityPoi
 * [[ODHActivityPoi]] <br>
@@ -101,7 +99,7 @@ This section contains new articles.
 ## FAQ
 * [[FAQ How to get a Image from a http url as https content]]  
 
-* [[FAQ The result set seems incorrect when a structure does not have an active offer]]  
+* [[FAQ Accommodation result seems not to be consistent]]  
 
 * [[FAQ Availability and License of images]]  
 
