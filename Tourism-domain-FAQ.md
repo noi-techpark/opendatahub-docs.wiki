@@ -96,6 +96,10 @@ This section contains new articles.
 * [[CSV Import]] <br>
   How CSV Import can be done
 
+### DB Import
+
+* [[Postgres DB Import]] How a Postgres dump can be imported in my local Database
+
 ## FAQ
 * [[FAQ How to get a Image from a http url as https content]]  
 
