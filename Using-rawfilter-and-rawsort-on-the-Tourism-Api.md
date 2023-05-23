@@ -128,3 +128,11 @@ The query parsing is performant, but the execution time on the DB is nothing tha
 The execution performance totally depends on the JSON capabilities of PostgreSQL, the query planner and the indizes that are defined on the fields.
 
 > There exist special filters on the endpoints that are optimized for specific production use cases.
+
+
+## Hints
+
+"error": "22023: cannot cast jsonb null to type boolean"  
+
+By using a isnotnull combined with a null it is possible to avoid this problems, example:  
+`https://tourism.api.opendatahub.com/v1/ODHTag?rawfilter=and(isnotnull(DisplayAsCategory),eq(DisplayAsCategory,true))`
