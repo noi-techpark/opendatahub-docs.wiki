@@ -134,5 +134,5 @@ The execution performance totally depends on the JSON capabilities of PostgreSQL
 
 "error": "22023: cannot cast jsonb null to type boolean"  
 
-By using a isnotnull combined with a null it is possible to avoid this problems, example:  
+By using a isnotnull condition on first position of the query it is possible to avoid this problems, example:  
 `https://tourism.api.opendatahub.com/v1/ODHTag?rawfilter=and(isnotnull(DisplayAsCategory),eq(DisplayAsCategory,true))`
