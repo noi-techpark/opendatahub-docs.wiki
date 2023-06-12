@@ -1,4 +1,3 @@
-# REUSE
 [REUSE](https://reuse.software) is a project by the [Free Software Foundation Europe](https://fsfe.org/) aimed at making licensing for open source software easier.
 
 A REUSE compliant project is guaranteed to have machine readable as well as human readable licensing and copyright information for individual files and is certain to always refer to up to date licenses listed in the SPDX Specification.
