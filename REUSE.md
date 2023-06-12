@@ -2,7 +2,7 @@
 
 A REUSE compliant project is guaranteed to have machine readable as well as human readable licensing and copyright information for individual files and is certain to always refer to up to date licenses listed in the SPDX Specification.
 
-REUSE also provides tooling to continuously check for correct information and to automate parts of the development workflow concerning the management of copyright and licensing information.
+REUSE also provides tooling to continuously check for missing information and to automate parts of the development workflow concerning the management of copyright and licensing information.
 
 **Table of Contents**
 - [Compliance](#compliance)
