@@ -32,6 +32,8 @@ For a project to be REUSE compliant, every file must be associated with its corr
 3. Files which are associated with copyright and licensing information through a header should not be listed in the dep5 file.
 4. Directories which contain auto-generated content should be listed in the dep5 file.
 
+Files and directories which are already listed in the .gitignore file of the project will automatically be ignored.
+
 ## Tools
 ### Helper Tool
 The [REUSE helper tool](https://github.com/fsfe/reuse-tool) can be used to automate some of the tasks required to achieve REUSE compliance:
