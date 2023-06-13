@@ -5,7 +5,7 @@ A REUSE compliant project is guaranteed to have machine readable as well as huma
 REUSE also provides tooling to continuously check for missing information and to automate parts of the development workflow concerning the management of copyright and licensing information.
 
 **Table of Contents**
-- [Compliance](#compliance)
+- [Guidelines](#guidelines)
 - [Tools](#tools)
   - [Helper Tool](#helper-tool)
   - [Github Action](#github-action)
@@ -14,7 +14,7 @@ REUSE also provides tooling to continuously check for missing information and to
   - [Official Badge](#official-badge)
   - [CI Workflow Badge](#ci-workflow-badge)
 
-## Compliance
+## Guidelines
 For a project to be REUSE compliant, every file must be associated with its corrisponding copyright and licensing information. Since REUSE provides multiple methods to achieve this we have settled on some guidelines for our projects:
 
 1. Files which have syntax for comments such as source code files but also files like a README.md should contain a header holding at least the two mandatory SPDX tags which are SPDX-FileCopyrightText and SPDX-License-Identifier. An example header might look like this:
