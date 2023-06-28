@@ -42,6 +42,16 @@ The [REUSE helper tool](https://github.com/fsfe/reuse-tool) can be used to autom
 - `reuse download` makes it easy to download up to date and correct license texts.
 - `reuse lint` enables you to test your project locally for REUSE compliance.
 
+The most common commands for annotating files, adapted for NOI Techpark repositories are the following:
+
+- For source code files:
+```bash
+reuse annotate --copyright="NOI Techpark <digital@noi.bz.it>" --license="AGPL-3.0-or-later" --exclude-year <file-patterns>
+```
+- For other files
+```bash
+reuse annotate --copyright="NOI Techpark <digital@noi.bz.it>" --license="CC0-1.0" --exclude-year 
+
 ### Github Action
 The [REUSE Compliance Check](https://github.com/marketplace/actions/reuse-compliance-check) is a Github Action which automatically tests a Github repository for REUSE compliance on every push when integrated in its CI. Most of our projects include this test in their CI, so no changes to a project will be deployed if they are not REUSE compliant.
 
