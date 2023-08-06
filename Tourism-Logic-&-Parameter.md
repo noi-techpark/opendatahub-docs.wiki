@@ -6,3 +6,5 @@ Here, you'll find a collection of articles detailing specific logics and paramet
 * [[Image Tagging Logic for Summer and Winter]]
 
 * [[Badge Assignment Logic for "barrier-free" and "Behindertengerecht"]]
+
+* [[Theme Assignment Logic]]
