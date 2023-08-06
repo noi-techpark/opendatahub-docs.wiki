@@ -7,4 +7,4 @@ Here, you'll find a collection of articles detailing specific logics and paramet
 
 * [[Badge Assignment Logic for "barrier-free" and "Behindertengerecht"]]
 
-* [[Theme Assignment Logic]]
+* [[Theme Assignment Logic (Sustainability)]]
