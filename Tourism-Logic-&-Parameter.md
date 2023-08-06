@@ -6,4 +6,4 @@ The `SetAccosforLandingpages()` function updates accommodation tags based on Lis
 
 [[Image Tagging Logic for Summer and Winter]]
 
-[[Badge Assignment Logic for "barrier-free" and "Behindertengerecht"]]
+[[Badge Assignment Logic for "barrier-free"]]
