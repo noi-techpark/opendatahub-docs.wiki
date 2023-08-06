@@ -1,6 +1,6 @@
 ## Theme Assignment Logic in `UpdateThemes()`
 
-The `UpdateThemes()` function is integral for managing the theme assignments for accommodations. It focuses on assigning the theme "Sustainability" based on specific criteria related to marketing groups and tags.
+The `UpdateThemes()` function is integral for managing the theme assignments for accommodations. Besides other Themes, it is also assigning the theme "Sustainability" based on specific criteria related to marketing groups and tags.
 
 ### Assignment of **ThemeIds** based on **odhtags**
 
