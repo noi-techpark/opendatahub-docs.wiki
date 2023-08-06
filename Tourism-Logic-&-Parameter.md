@@ -10,3 +10,5 @@ Here, you'll find a collection of articles detailing specific logics and paramet
 * [[Theme Assignment Logic (Sustainability)]]
 
 * [[Handling Bonus Vacanze Tag Logic]]
+
+* [[Accommodations and Their Assigned Cards]]
