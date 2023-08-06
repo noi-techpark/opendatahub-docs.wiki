@@ -4,7 +4,7 @@ It assigns the `SmgTag` "barrier-free" when the badge "Behindertengerecht" is pr
 
 ___
 
-The Code:
+**The Code**:
 ```csharp
 // If the "Behindertengerecht" badge is present, add "barrier-free" as a tag
 UpdateBadgesToSmgTags(myacco, "Behindertengerecht", "barrier-free");
