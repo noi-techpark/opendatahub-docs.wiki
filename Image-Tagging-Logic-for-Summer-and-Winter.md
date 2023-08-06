@@ -1,5 +1,3 @@
-## Image Tagging Logic in `ParseMyAccommodation()`
-
 The `ParseMyAccommodation()` function ensures that images are correctly tagged based on specific criteria.
 
 The function sets specific tags, namely "`Summer`" and "`Winter`", to images within the `ImageGallery`. The assignment is based on the validity dates of the images:
