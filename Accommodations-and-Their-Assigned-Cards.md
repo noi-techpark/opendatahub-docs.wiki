@@ -1,5 +1,5 @@
 ## Based on the `Feature` of Accommodations, Cards are assigned as `SmgTags`
-
+### Guest cards
 1. featureId: `035577098B254201A865684EF050C851` - Card: `bozencardplus`, `guestcard`
 2. featureId: `CEE3703E4E3B44E3BD1BEE3F559DD31C` - Card: `rittencard`, `guestcard`
 3. featureId: `C7758584EFDE47B398FADB6BDBD0F198` - Card: `klausencard`, `guestcard`
@@ -20,8 +20,10 @@
 18. featureId: `C414648944CE49D38506D176C5B58486` - Card: `merancard_allyear`, `guestcard`
 19. featureId: `05988DB63E5146E481C95279FB285C6A` - Card: `accomodation bed bike`, `guestcard`
 20. featureId: `5F22AD3E93D54E99B7E6F97719A47153` - Card: `accomodation bett bike sport`, `guestcard`
-21. featureId: `19ABB47430F64287BEA96237A2E99899` - Card: `seiseralm_balance`
-22. featureId: `D1C1C206AA0B4025A98EE83C2DBC2DFA` - Card: `workation`
+
+### Other Tags
+1. featureId: `19ABB47430F64287BEA96237A2E99899` - Card: `seiseralm_balance`
+2. featureId: `D1C1C206AA0B4025A98EE83C2DBC2DFA` - Card: `workation`
 
 ___
 
