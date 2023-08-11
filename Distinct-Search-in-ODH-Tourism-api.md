@@ -16,21 +16,21 @@ Known Generic ODH parameters:
 
 ## Examples
 
-using on a simple string field
+using on a simple string field  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=_Meta.Source
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Source
-
-using on arrays
+  
+using on arrays  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=PublishedOn.[*]
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=HasLanguage.[*]
-
-using on arrays of objects
+  
+using on arrays of objects  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id
 
-
-Multiple Distinct fields
+  
+Multiple Distinct fields  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
 
