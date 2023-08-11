@@ -11,28 +11,35 @@ Known Generic ODH parameters:
 
 - `fields` --> (String) odh fieldsfilter Dinstict over this selected fields
 - `rawfilter` --> (String) odh rawfilter
-- `rawsort` --> (String) odh rawsort
+- `rawsort` --> (String) odh rawsort, the only constraint here is that we have to sort on selected fields
 - `removenullvalues` --> (Boolean) remove null values from output default: false
 
 ## Examples
 
 using on a simple string field  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=_Meta.Source
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source  
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=_Meta.Source  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Source
   
 using on arrays  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=PublishedOn.[*]
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=PublishedOn.[*]  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=HasLanguage.[*]
   
 using on arrays of objects  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id
 
-  
 Multiple Distinct fields  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
+
+Sorting
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=Source  
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=-Source
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id&rawsort=Tags.[*].Id
+
+Multiple Sorting
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]&rawsort=Source,-PublishedOn.[*]
 
 result
 ```json
