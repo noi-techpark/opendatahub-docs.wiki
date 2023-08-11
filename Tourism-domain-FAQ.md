@@ -37,6 +37,9 @@ This section contains new articles.
 * [[Search over all Entities in ODH Tourism api]]  
   How to use the api to find data over all different odh datatypes
 
+* [[Distinct Search in ODH Tourism api]]  
+  How to use the Distinct aggregation search
+
 * [[Using datefilters on the Tourism Api]]  
   How to use the date filters ODH Tourism api offers
 
