@@ -33,13 +33,13 @@ Multiple Distinct fields
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
 
-Sorting
+Sorting  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=Source  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=-Source
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=-Source  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id&rawsort=Tags.[*].Id
 
-Multiple Sorting
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]&rawsort=Source,-PublishedOn.[*]
+Multiple Sorting  
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]&rawsort=Source,-PublishedOn.[*]  
 
 result
 ```json
