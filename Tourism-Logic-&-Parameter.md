@@ -12,3 +12,5 @@ Here, you'll find a collection of articles detailing specific logics and paramet
 * [[Handling Bonus Vacanze Tag Logic]]
 
 * [[Accommodations and Their Assigned Guest Cards]]
+
+* [[Accommodation Import Workflow]]
