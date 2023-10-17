@@ -25,13 +25,12 @@ using on arrays
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=PublishedOn.[*]  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=HasLanguage.[*]
   
-using on arrays of objects  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source  
+using on arrays of objects (with array fields only one field is allowed)
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id
 
-Multiple Distinct fields  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id,Source
+Multiple Distinct fields (only with non-array fields)
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,OdhActive  
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Type,Source
 
 Sorting  
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=Source  
@@ -39,7 +38,7 @@ https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&r
 https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id&rawsort=Tags.[*].Id
 
 Multiple Sorting  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,PublishedOn.[*]&rawsort=Source,-PublishedOn.[*]  
+https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Source,SyncSourceInterface&rawsort=Source,-SyncSourceInterface  
 
 result
 ```json
