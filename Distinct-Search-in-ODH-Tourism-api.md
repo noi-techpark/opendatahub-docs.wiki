@@ -12,7 +12,7 @@ Known Generic ODH parameters:
 - `fields` --> (String) odh fieldsfilter Dinstict over this selected fields
 - `rawfilter` --> (String) odh rawfilter
 - `rawsort` --> (String) odh rawsort, the only constraint here is that we have to sort on selected fields
-- `removenullvalues` --> (Boolean) remove null values from output default: false
+- `excludenulloremptyvalues` --> (Boolean) remove empty and null values from output default: false
 
 ## Examples
 
