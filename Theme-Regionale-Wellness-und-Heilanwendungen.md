@@ -49,44 +49,43 @@ Code:
 ```csharp
 if (myacco.Features != null)
 {
-    var biken = myacco.Features.Where(x =>
-        x.Id == "8068941DF6F34B9D955965062614A3C2" ||
-        x.Id == "349A4D98B26B448A908679142C3394D6" ||
-        x.Id == "BF108AD2B62042DF9FEAD4E865E11E75" ||
-        x.Id == "05988DB63E5146E481C95279FB285C6A" ||
-        x.Id == "5F22AD3E93D54E99B7E6F97719A47153");
+    var regionalewellness = myacco.Features.Where(x =>
+        x.Id == "B5CFA063BEEB4631B7A0DE836030E2ED" ||
+        x.Id == "E72CE3544DA2475E97B9C034DA6F1595" ||
+        x.Id == "D417529377CB430389E07787D8A3A483" ||
+        x.Id == "5E57209D17244BA09A0400A498E549AE" ||
+        x.Id == "7BCAF604E17B46F2A2C6CAE70C5B621F" ||
+        x.Id == "B2103635BD224E64A812FD2BF53C8DCA");
 
-    bool biken1 = false;
-    bool biken2 = false;
-    bool biken3 = false;
-    bool biken4 = false;
-    bool biken5 = false;
-    bool bikenbadge = false;
+    bool wellness1 = false;
+    bool wellness2 = false;
+    bool wellness3 = false;
+    bool wellness4 = false;
+    bool wellness5 = false;
+    bool wellness6 = false;
 
-    if (myacco.MarketingGroupIds.Where(x => x == "F2CAAF48AC1C4EE88342FB4E59610A68").Count() > 0)
-        bikenbadge = true;
-
-
-    if (biken.Count() > 0)
+    if (regionalewellness.Count() > 0)
     {
-        foreach (var mybiken in biken)
+        foreach (var mywellness in regionalewellness)
         {
-            if (mybiken.Id == "8068941DF6F34B9D955965062614A3C2")
-                biken1 = true;
-            if (mybiken.Id == "349A4D98B26B448A908679142C3394D6")
-                biken2 = true;
-            if (mybiken.Id == "BF108AD2B62042DF9FEAD4E865E11E75")
-                biken3 = true;
-            if (mybiken.Id == "05988DB63E5146E481C95279FB285C6A")
-                biken4 = true;
-            if (mybiken.Id == "5F22AD3E93D54E99B7E6F97719A47153")
-                biken5 = true;
-        }                    
-    }
+            if (mywellness.Id == "B5CFA063BEEB4631B7A0DE836030E2ED")
+                wellness1 = true;
+            if (mywellness.Id == "E72CE3544DA2475E97B9C034DA6F1595")
+                wellness2 = true;
+            if (mywellness.Id == "D417529377CB430389E07787D8A3A483")
+                wellness3 = true;
+            if (mywellness.Id == "5E57209D17244BA09A0400A498E549AE")
+                wellness4 = true;
+            if (mywellness.Id == "7BCAF604E17B46F2A2C6CAE70C5B621F")
+                wellness5 = true;
+            if (mywellness.Id == "B2103635BD224E64A812FD2BF53C8DCA")
+                wellness6 = true;
+        }
 
-    if ((biken1 && biken2 && biken3) || biken4 || biken5 || bikenbadge)
-    {
-        myacco.ThemeIds.Add("Biken");
+        if (wellness1 && wellness2 && (wellness3 || wellness4) && (wellness5 || wellness6))
+        {
+                myacco.ThemeIds.Add("Regionale Wellness");
+        }
     }
 }
 ```
