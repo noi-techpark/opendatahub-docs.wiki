@@ -6,7 +6,7 @@ flowchart TD
     end
 
     subgraph Over Night Check
-    A2(Import Accommodations \n active List LTS) --> B2(Compare with all Accommodations in DB \n and correct all missind changes)
+    A2(Import Accommodations \n active List LTS) --> B2(Import and update AccoHGVInfo) --> C2(Compare with all Accommodations in DB \n and correct all missind changes)
 
 
     end
@@ -30,6 +30,8 @@ flowchart TD
     M --> N(Create Reduced Data)
     N --> O(Compare Objects)
     O --> P(Send push to publisher)
+    P --> Q(GetHotelOverview for each Hotel)
+
     end
 ```
 
@@ -80,6 +82,19 @@ This document outlines the workflow to import and process accommodations data fo
     - **SOAP CALL** to `GetIndependentData` (LTS Interface) and add the result to the accommodation info.
 - Check if there's a related gastronomy entry in the DB for the accommodation and add the result to the accommodation info.
 - If the accommodation supports multiple languages, retrieve details using `GetHotelBaseDataS4` with additional languages.
+
+- During each accommodation import, an additional LTS method, "GetHotelOverview," is called.
+    - This method retrieves detailed information about the accommodation, including:
+        - Total number of rooms, categorized by type (single, double, triple, etc.).
+        - Details about apartments, parking facilities, and camping units.
+        - Information on room sizes and various service timings (check-in/out, reception, room service, baggage service).
+
+- Every night, there is a synchronization process with the HGV Interface.
+    - The method used for this process is "getHotelList."
+    - Each accommodation is updated with the following information obtained from HGV:
+        - Bookability status.
+        - Availability date.
+        - Starting price.
 
 ### 5. Room Data Integration <a name="room-data-integration"></a>
 
