@@ -13,6 +13,8 @@ When an accommodation is associated with certain Tourism Associations, identifie
 ___
 The Code:
 
+Is implemented [here](https://github.com/noi-techpark/odh-api-core/blob/ef67f36b58ccb47f97240b32f2177533b1a2ff24/CDB/Parser/ParseAccommodations.cs).
+
 ```csharp
 List<string> tvtoassign = new List<string>();
 tvtoassign.Add("5228229451CA11D18F1400A02427D15E"); //Bozen
