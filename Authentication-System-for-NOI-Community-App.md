@@ -1,5 +1,3 @@
-# Authentication System for NOI Community App
-
 ## Authentication Logic
 
 ### Initial Login
