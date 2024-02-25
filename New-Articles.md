@@ -4,5 +4,5 @@ This section contains new articles that will be moved later to the correct secti
   How much CC0 data is in ODH?
 * [[How to create an event in the databrowser]]  <br>
 * [[How does the Authentication work for NOI Community App]] <br>
-  How do I handle problems when I can't log in to the NOI Community App
-  What are the steps involved to authenticate a User.
+  How do I handle problems when I can't log in to the NOI Community App? <br>
+  What are the steps involved to authenticate a User?
