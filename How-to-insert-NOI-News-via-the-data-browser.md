@@ -1,3 +1,5 @@
+## Step #1
+
 To create a new News article, go to the webpage of the new Databrowser and look for the Dataset "**Articles by NOI**"
 The direct Link: https://databrowser.opendatahub.com/dataset/table/tourism/v1/Article?source=noi
 On this Page, press on “Add a record”: 
@@ -5,11 +7,15 @@ On this Page, press on “Add a record”:
 
 ___
 
+## Step #2
+
 In the category “**Main data**” you can put where to publish on to “**NOI Community App**” and also need to put the Source to “**noi**”
 All other fields are not of interest, you can leave them out.
 ![image11](https://github.com/noi-techpark/odh-docs/assets/86775313/752f8537-5624-47ed-9fb8-c8259e2b6252)
 
 ___
+
+## Step #3
 
 In the category “**Text information**” you can insert the **Title, Base Text** and **Additional Text** as in the old Data browser.
 ![image12](https://github.com/noi-techpark/odh-docs/assets/86775313/d885ba04-1d38-4544-8448-42074fbe95d2)
@@ -19,6 +25,8 @@ To also insert the data for different language, press on the **Language **you wa
 ![image9](https://github.com/noi-techpark/odh-docs/assets/86775313/b6b96329-e00e-4cfd-9f59-1576d040329f)
 
 ___
+
+## Step #4
 
 In the category “**Contact**” you can insert the Name ”**NOI Techpark**”, the Email “[community@noi.bz.it](mailto:community@noi.bz.it)”, a Webpage URL as in the old data browser and the **Logo**.
 (community@noi.bz.it is the default mail but can always be replaced by another contact)
@@ -39,11 +47,15 @@ UniBz -> https://images.opendatahub.com/api/Image/GetImage?imageurl=UniBz.png
 ![image](https://github.com/noi-techpark/odh-docs/assets/86775313/0ed9cc68-1364-4273-9d0f-710ebc0e0193)
 ___
 
+## Step #5
+
 In the category “**Images**” you can insert the images via pressing on “**Add new image**” and drag and drop the image in the field. Also, you can adjust the ordering by sliding the images up and down.
 
 ![image14](https://github.com/noi-techpark/odh-docs/assets/86775313/8110a888-a3b9-4851-8b55-f6e421190788)
 
 ___
+
+## Step #6
 
 In the category “**Article Details**” you have to insert “**newsfeednoi**” as the Main Type.
 Here you can also insert the Dates from for the News to show up.
@@ -51,6 +63,8 @@ Here you can also insert the Dates from for the News to show up.
 ![image3](https://github.com/noi-techpark/odh-docs/assets/86775313/c361ea80-d678-4ea9-86e1-420825b39e32)
 
 ___
+
+## Step #7
 
 In the category “**License**” you have to put the License Information. In most cases, the License if “**CC0**” and the License Holder is “https://noi.bt.it”
 
