@@ -1,0 +1,60 @@
+To create a new News article, go to the webpage of the new Databrowser and look for the Dataset "Articles by NOI"
+The direct Link: https://databrowser.opendatahub.com/dataset/table/tourism/v1/Article?source=noiand 
+On this Page, press on “Add a record”: 
+![image7](https://github.com/noi-techpark/odh-docs/assets/86775313/27005c5c-f6ee-40d9-937b-77cae989ac93)
+
+___
+
+In the category “**Main data**” you can put where to publish on to “**NOI Community App**” and also need to put the Source to “**noi**”
+All other fields are not of interest, you can leave them out.
+![image11](https://github.com/noi-techpark/odh-docs/assets/86775313/752f8537-5624-47ed-9fb8-c8259e2b6252)
+
+___
+
+In the category “**Text information**” you can insert the **Title, Base Text** and **Additional Text** as in the old Data browser.
+![image12](https://github.com/noi-techpark/odh-docs/assets/86775313/d885ba04-1d38-4544-8448-42074fbe95d2)
+
+To also insert the data for different language, press on the **Language **you want to edit on the top right of the Page.
+
+![image9](https://github.com/noi-techpark/odh-docs/assets/86775313/b6b96329-e00e-4cfd-9f59-1576d040329f)
+
+In the category “**Contact**” you can insert the Name ”**NOI Techpark**”, the Email “[community@noi.bz.it](mailto:community@noi.bz.it)”, a Webpage URL as in the old data browser and the **Logo**.
+For the Logo, it is important to use one of the following URLs because none others will display correctly.
+
+NOI -> https://images.opendatahub.com/api/Image/GetImage?imageurl=NOI.png \
+Company -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Company.png \
+Eurac Research -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Eurac-Research.png \
+Fraunhofer -> https://images.opendatahub.com/api/Image/GetImage? imageurl=Fraunhofer.png \
+Klimahaus Casaclima -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Klimahaus-Casaclima.png \
+Laimburg -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Laimburg.png \
+LVH -> https://images.opendatahub.com/api/Image/GetImage?imageurl=LVH.png \
+SBB -> https://images.opendatahub.com/api/Image/GetImage?imageurl=SBB.png \
+Start-up -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Start-up.png \
+UniBz -> https://images.opendatahub.com/api/Image/GetImage?imageurl=UniBz.png \
+
+___
+
+In the category “**Images**” you can insert the images via pressing on “**Add new image**” and drag and drop the image in the field. Also, you can adjust the ordering by sliding the images up and down.
+
+![image14](https://github.com/noi-techpark/odh-docs/assets/86775313/8110a888-a3b9-4851-8b55-f6e421190788)
+
+___
+
+In the category “**Article Details**” you have to insert “**newsfeednoi**” as the Main Type.
+Here you can also insert the Dates from for the News to show up.
+
+![image3](https://github.com/noi-techpark/odh-docs/assets/86775313/c361ea80-d678-4ea9-86e1-420825b39e32)
+
+___
+
+In the category “**License**” you have to put the License Information. In most cases, the License if “**CC0**” and the License Holder is “**https://noi.bt.it**”
+
+![image13](https://github.com/noi-techpark/odh-docs/assets/86775313/19097727-a35e-4c26-8146-cfce466f16c0)
+
+___
+
+At the moment, there is NO “**send push**” button on the new data browser. If you wish to send out a notification, write a Mail to **help@opendatahub.com** (at least one day before) and it will be sent automatically.
+This is a planned feature and in future there will also be the button on the data browser.
+
+![image4](https://github.com/noi-techpark/odh-docs/assets/86775313/ff386ac6-2800-4a44-831c-aae09e1d85bf)
+
