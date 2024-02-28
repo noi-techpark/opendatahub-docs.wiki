@@ -72,6 +72,8 @@ In the category “**License**” you have to put the License Information. In mo
 
 ___
 
+## Push Button
+
 At the moment, there is NO “**send push**” button on the new data browser. If you wish to send out a notification, write a Mail to **help@opendatahub.com** (at least one day before) and it will be sent automatically.
 This is a planned feature and in future there will also be the button on the data browser.
 
