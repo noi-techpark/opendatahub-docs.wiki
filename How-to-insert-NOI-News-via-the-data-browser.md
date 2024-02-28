@@ -52,7 +52,7 @@ Here you can also insert the Dates from for the News to show up.
 
 ___
 
-In the category “**License**” you have to put the License Information. In most cases, the License if “**CC0**” and the License Holder is “**https://noi.bt.it**”
+In the category “**License**” you have to put the License Information. In most cases, the License if “**CC0**” and the License Holder is “https://noi.bt.it”
 
 ![image13](https://github.com/noi-techpark/odh-docs/assets/86775313/19097727-a35e-4c26-8146-cfce466f16c0)
 
