@@ -18,9 +18,13 @@ To also insert the data for different language, press on the **Language **you wa
 
 ![image9](https://github.com/noi-techpark/odh-docs/assets/86775313/b6b96329-e00e-4cfd-9f59-1576d040329f)
 
-In the category “**Contact**” you can insert the Name ”**NOI Techpark**”, the Email “[community@noi.bz.it](mailto:community@noi.bz.it)”, a Webpage URL as in the old data browser and the **Logo**.
-For the Logo, it is important to use one of the following URLs because none others will display correctly.
+___
 
+In the category “**Contact**” you can insert the Name ”**NOI Techpark**”, the Email “[community@noi.bz.it](mailto:community@noi.bz.it)”, a Webpage URL as in the old data browser and the **Logo**.
+(community@noi.bz.it is the default mail but can always be replaced by another contact)
+
+
+For the Logo, it is important to use one of the following URLs because none others will display correctly.
 NOI -> https://images.opendatahub.com/api/Image/GetImage?imageurl=NOI.png \
 Company -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Company.png \
 Eurac Research -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Eurac-Research.png \
@@ -30,8 +34,9 @@ Laimburg -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Laimburg.
 LVH -> https://images.opendatahub.com/api/Image/GetImage?imageurl=LVH.png \
 SBB -> https://images.opendatahub.com/api/Image/GetImage?imageurl=SBB.png \
 Start-up -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Start-up.png \
-UniBz -> https://images.opendatahub.com/api/Image/GetImage?imageurl=UniBz.png \
+UniBz -> https://images.opendatahub.com/api/Image/GetImage?imageurl=UniBz.png
 
+![image](https://github.com/noi-techpark/odh-docs/assets/86775313/0ed9cc68-1364-4273-9d0f-710ebc0e0193)
 ___
 
 In the category “**Images**” you can insert the images via pressing on “**Add new image**” and drag and drop the image in the field. Also, you can adjust the ordering by sliding the images up and down.
