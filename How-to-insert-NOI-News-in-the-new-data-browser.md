@@ -24,7 +24,7 @@ For the Logo, it is important to use one of the following URLs because none othe
 NOI -> https://images.opendatahub.com/api/Image/GetImage?imageurl=NOI.png \
 Company -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Company.png \
 Eurac Research -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Eurac-Research.png \
-Fraunhofer -> https://images.opendatahub.com/api/Image/GetImage? imageurl=Fraunhofer.png \
+Fraunhofer -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Fraunhofer.png \
 Klimahaus Casaclima -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Klimahaus-Casaclima.png \
 Laimburg -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Laimburg.png \
 LVH -> https://images.opendatahub.com/api/Image/GetImage?imageurl=LVH.png \
