@@ -32,7 +32,7 @@ In the category “**Contact**” you can insert the Name ”**NOI Techpark**”
 (community@noi.bz.it is the default mail but can always be replaced by another contact)
 
 
-For the Logo, it is important to use one of the following URLs because none others will display correctly.
+For the Logo, it is important to use one of the following URLs because none others will display correctly. \
 NOI -> https://images.opendatahub.com/api/Image/GetImage?imageurl=NOI.png \
 Company -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Company.png \
 Eurac Research -> https://images.opendatahub.com/api/Image/GetImage?imageurl=Eurac-Research.png \
