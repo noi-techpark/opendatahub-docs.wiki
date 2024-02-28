@@ -1,4 +1,4 @@
-To create a new News article, go to the webpage of the new Databrowser and look for the Dataset "Articles by NOI"
+To create a new News article, go to the webpage of the new Databrowser and look for the Dataset "**Articles by NOI**"
 The direct Link: https://databrowser.opendatahub.com/dataset/table/tourism/v1/Article?source=noi
 On this Page, press on “Add a record”: 
 ![image7](https://github.com/noi-techpark/odh-docs/assets/86775313/27005c5c-f6ee-40d9-937b-77cae989ac93)
