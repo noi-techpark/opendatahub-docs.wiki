@@ -23,8 +23,3 @@ We strive to keep this wiki structured as much as possible, you can check the si
 * [[Time series API]]
 * NOI Tools
 
-* [[Mobility domain FAQ]]
-* [Tourism domain FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ)
-  * [[Tourism Logic & Parameter]]
-
-
