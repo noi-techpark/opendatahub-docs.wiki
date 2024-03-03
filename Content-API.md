@@ -3,6 +3,9 @@ This wiki section contains suggestions for query tweaking, API usage and some sp
 
 It is considered as an additional information source to the main documentation on [[https://docs.opendatahub.com/en/latest/datasets.html#datasets-in-the-tourism-domain]].
 
+Information about specific Logic or Parameters used in the Content API can be found here:
+[[Tourism Logic & Parameter]]
+
 ## New
 This section contains new articles.
 
