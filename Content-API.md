@@ -107,8 +107,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 ## FAQ
 * [[FAQ How to get a Image from a http url as https content]]  
 
-* [[FAQ Accommodation result seems not to be consistent]]  
-
 * [[FAQ Availability and License of images]]  
 
 * [[FAQ What caused no data availability with source “trevi”]]  
