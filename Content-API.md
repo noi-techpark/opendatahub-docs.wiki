@@ -109,11 +109,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[License status|License status: How much CC0 data is in ODH?]]  <br>
   How much CC0 data is in ODH?
 
-* [[Authentication System for NOI Community App]] <br>
-  How does the Authentication work for NOI Community App? <br>
-  How do I handle problems when I can't log in to the NOI Community App? <br>
-  What are the steps involved to authenticate a User?
-
 * [[FAQ How to get a Image from a http url as https content]]  
 
 * [[FAQ Availability and License of images]]  
