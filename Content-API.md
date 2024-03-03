@@ -6,8 +6,6 @@ It is considered as an additional information source to the main documentation o
 Information about specific Logic or Parameters used in the Content API can be found here:
 [[Tourism Logic & Parameter]]
 
-## New
-This section contains new articles.
 
 ## General query tweaking
 * [[How do I get an authorization token for API?]]  
