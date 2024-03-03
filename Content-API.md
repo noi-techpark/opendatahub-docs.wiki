@@ -114,9 +114,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
   How do I handle problems when I can't log in to the NOI Community App? <br>
   What are the steps involved to authenticate a User?
 
-* [[How to insert NOI News via the data browser]]
-
-
 * [[FAQ How to get a Image from a http url as https content]]  
 
 * [[FAQ Availability and License of images]]  
