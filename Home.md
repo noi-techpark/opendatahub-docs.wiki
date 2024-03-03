@@ -19,8 +19,8 @@ We strive to keep this wiki structured as much as possible, you can check the si
 
 * Data Browser
 * Web Components
-* Content API
-* Time series API
+* [[Content API]]
+* [[Time series API]]
 * NOI Tools
 
 * [[Mobility domain FAQ]]
