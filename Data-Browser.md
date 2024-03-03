@@ -1,4 +1,4 @@
 
-* [[How to create an event in the databrowser]]
+* [[How to create an event in the data browser]]
 
 * [[How to insert NOI News via the data browser]]
