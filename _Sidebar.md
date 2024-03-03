@@ -1,6 +1,6 @@
 # Home
 
-* [Home](https://github.com/noi-techpark/odh-docs/wiki)
+* [Overview](https://github.com/noi-techpark/odh-docs/wiki)
 
 * [[Guidelines for developers and licenses]]
 
