@@ -2,7 +2,6 @@
 
 * [[Guidelines for developers and licenses]]
 
-* [[New Articles]] :fire:
 
 ## Mobility Domain
 * [[Mobility Domain FAQ]]
