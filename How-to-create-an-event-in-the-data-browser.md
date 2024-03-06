@@ -1,6 +1,8 @@
-# How to create an Event in the Databrowser
-## NOIEvents in the Open Data Hub
-The first thing to do is to go on the [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort)
+# NOIEvents in the Open Data Hub
+The first thing to do is to go on the data browser:
+
+For NOI & Eurac - Events: [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort) \
+For NOI Bruneck & Nobis - Ecents: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
 
 This is the page for the NOI Events. To be able to edit events and add records you will have to login first.
 ![SS_1_Login ](https://user-images.githubusercontent.com/101118017/223667128-db4e61f1-0828-4130-abc3-80460b87e12f.png)
@@ -11,31 +13,91 @@ Then to add a record you can click the button on the top left, or to edit an alr
 <!-- ![image](https://user-images.githubusercontent.com/101118017/205593258-9d809208-a930-416c-9324-632aef9a2de8.png)
 ![image](https://user-images.githubusercontent.com/101118017/205593295-35839a0e-d1a0-4df6-b2b7-82dba051af5a.png) -->
 
-### Creating or Editing a record
+## Creating or Editing a record
 After clicking on the add records button this page will open.
 ![SS_3_add_record_main_data_view](https://user-images.githubusercontent.com/101118017/223690202-b5ea8a97-2587-460a-bbbf-62b3a86aa7ba.png)
-There are multiple sections: Main Data, Event details, Images, Files, License.<br>
-In the Main data you can insert: Title, Description, the organizer, the active flags and other info through the toggles.<br>
-In the Event details you can insert: Web and video urls, dates, location, rooms and the filters.
 
-Some attributes are mandatory.
+## Sections Overview
 
-#### Mandatory fields
-Each event must have a title, a short description and an image. If these minimum criteria are not met, it will not appear on the noi.bz.it site, nor on the NOI Community App.
+- **Main Data**: Input essential information about your event.
+- **Event Details**: Add specific details including web and video URLs, dates, locations, and more.
+- **Images**: Requirements for image submission.
+- **Files**: Information on submitting additional files for your event.
+- **License**: Details on the licensing agreement.
 
-By default, the images should be uploaded as jpg or png in landscape format, with a max size of 4MB and in the format of 1170x780px.
+<details>
+<summary>Main Data</summary>
 
-#### The active flags
+In this section, you can insert:
+- Title
+- Description
+- Organizer
+- Active flags
+- Additional information through toggles
+
+</details>
+
+<details>
+<summary>Event Details</summary>
+
+Here, you can insert:
+- Web and video URLs
+- Dates
+- Location
+- Rooms
+- Filters
+
+</details>
+
+<details>
+<summary>Images</summary>
+
+- **Format**: jpg or png, landscape orientation
+- **Size**: Maximum of 4MB
+- **Dimensions**: 1170x780px
+
+</details>
+
+<details>
+<summary>Files</summary>
+
+Provide any additional files related to your event here.
+
+</details>
+
+<details>
+<summary>License</summary>
+
+Details about the licensing agreement for event submission.
+
+</details>
+
+## Mandatory Fields
+
+To be eligible for listing, each event **must include**:
+- **Title**: A clear and concise title for your event.
+- **Short Description**: A brief overview of what the event is about.
+- **Image**: At least one image meeting the specified requirements.
+- **Source**: Organization of the person inserting a Event.
+- **EventLocation**: The Location where the Event will take place.
+
+Please note that account permissions are limited based on the **Source** and **EventLocation** you are authorized to use for your events. \
+Ensure to verify your access rights to these elements carefully before creating an event.
+
+
+
+## The active flags
 There are three active flags in total:
 - **Active** stands for the visualization of the event on today.noi.bz.it.
 - **noi.bz.it Active** represents the visualization on the noi.bz.it website.
 - **NOI-Community App Active** stands for the visualization on the NOI-Community App.
 
+
 The flags are set manually when entering the events in the Main data section. 
 The event manager decides which event is played on the website. Usually it's for all of the Events that NOI Techpark is the organizer of, that take place here and are open to the public. Exceptionally, events from external hosts can also be visualized. In this case, the appropriate box must be selected. Which events on the app
 are played out, however, is decided by the Community Manager. The criteria is the opportunity for community members to take part in the event.
 
-#### Additional fields
+### Additional fields
 **Web page** <br>
 If registration is required, then the corresponding link under "Web Page" must be used.<br>
 **Filters** <br>
@@ -50,7 +112,7 @@ supercategory displayed. On the app, on the other hand, there must always be a d
 
 ![image](https://user-images.githubusercontent.com/101118017/205593964-97b190ae-0d07-4017-9831-d7f9757fa2fc.png)
 
-### Rooms and time management
+## Rooms and time management
 To add a room you should firstly navigate to the event detail section, and then click on the last button and the table with the rooms will show.
 ![SS_4_Room_Mangement](https://user-images.githubusercontent.com/101118017/223693449-d92b7b73-8751-45d5-a523-6e2eb035be8c.png)
 
@@ -62,11 +124,11 @@ Finally, the view for adding the info for the room will open.
 
 > Particular attention is paid when entering the time period of an event.
 
-#### One day events
+### One day events
 
 Events that extend over a maximum of one day are entered with start and end dates and thus visualized on all channels. If the total time of an event, including set-up and dismantling work, differs from the official times of the event, e.g. starts an hour earlier and ends half an hour later, then a separate room must be booked for this with the corresponding time and a comment "x". Comment "x" means that the room is booked internally in the system, but is not displayed as booked on the channels.
 
-#### Multiple day events
+### Multiple day events
 
 Events that extend over several days can be entered for several days, e.g. from 1.11.-3.11. from 9.00-16.00 hrs. In the details, however, a separate room must then be created for each day.<br>
 For example:<br>
