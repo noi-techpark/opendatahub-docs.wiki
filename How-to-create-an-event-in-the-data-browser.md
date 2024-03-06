@@ -1,4 +1,3 @@
-# NOIEvents in the Open Data Hub
 The first thing to do is to go on the data browser:
 
 For NOI & Eurac - Events: [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort) \
