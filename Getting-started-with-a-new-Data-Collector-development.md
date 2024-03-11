@@ -352,6 +352,9 @@ Data collectors and elaborations typically follow this logic:
 #### Push/Pull
 Most data collectors run as a periodic job using a cron schedule. But Some data collectors are listeners that receive data via REST POST or MQTT.
 
+#### Set Provenance
+On startup, data collectors send their Unique provenance record and get a provenance ID for it. They use the provenance ID for all successive calls
+
 #### Sync Data types
 On startup, data collectors sync the data types they send. Sync means that they are created if they don't exist, and updated if they do. Attention, as many data collectors may use the same type and potentially overwrite information
 
