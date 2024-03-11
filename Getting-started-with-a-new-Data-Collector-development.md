@@ -305,3 +305,97 @@ curl -X POST -L "https://share.opendatahub.testingmachine.eu/json/pushData" \
 ## Support
 
 For support, please contact [help@opendatahub.com](mailto:help@opendatahub.com).
+
+## Glossary
+
+#### BDP (Big Data Platform)
+Old name of the mobility/timeseries platform that today is called Open Data Hub. We now use BDP as a shorthand to refer to the timeseries writer API.
+
+#### Data collector
+Small program (microservice) that collects data from an external source, and sends it to the Open Data Hub via the BDP writer API
+
+#### Elaboration
+A data collector that instead of getting external data, transforms data from the Open Data Hub (e.g. some mathematical model, or a simple sum aggregation by time)
+
+## Data structures
+#### Station: 
+Geographical point at which measurements can be taken. Stations are identified by a unique stationcode, a station type (just a string), an origin, and often have associated metadata.
+
+#### Station Metadata: 
+A freeform JSON containing additional information, currently the structure is only defined by the data collector that creates it.
+
+#### Origin: 
+ID of the data provider. Note that this is planned to be phased out in the near future and replaced with provider/source, so we know both who provided the data on a contractual, and on a technical level.
+
+#### Measurement: 
+Single value (double, string, json) at a timestamp. A measurement is always associated to a station, a type, a period and a provenance.
+In BDP context often called 'Records'
+
+#### Data Type (Measurement): 
+Data type with a description and some meta information (e.g. unit, if it's a count or average). Can also have metadata analog to stations
+
+#### Period: 
+Periodicity/validity of a measurement in seconds. In some ways, this can be considered part of the data type. Some stations have measurements of the same type, but different periods. Usually coincides with the update interval of the measurement e.g. a temperature sensor that updates it's status every 5 minutes, will have a period of 300. You may aggregate the average temperature over an hour, with the same data type, but a period of 3600.
+
+#### Provenance: 
+Identifies a version/configuration of a data collector. It's used to identify where exactly (which program version and provider) a measurement comes from.
+
+#### Event: 
+The time series core also supports events, imagine traffic events like road closures, but also events in the sense of a Talk or a Workshop.
+
+#### Edge: 
+A special type of station that represents a connection between two (point) stations. E.g. a road between two traffic stations. The edge itself is also inserted as a "normal" station that can have measurements
+
+## Data collector logic
+Data collectors and elaborations typically follow this logic:
+
+#### Push/Pull
+Most data collectors run as a periodic job using a cron schedule. But Some data collectors are listeners that receive data via REST POST or MQTT.
+
+#### Sync Data types
+On startup, data collectors sync the data types they send. Sync means that they are created if they don't exist, and updated if they do. Attention, as many data collectors may use the same type and potentially overwrite information
+
+#### Sync Stations
+A list of stations, identified by common Origin and StationType is synced. Again, stations are created/updated, and stations that are not in the sync list, are deactivated. The behavior about deactivating can be configured via flags.
+Only one data collector per origin/stationtype should sync stations, or there will be conflicts
+
+#### Push Records
+Once data types and stations are synced, the data collector pushes the actual measurements
+
+#### GetLastRecord
+Sometimes data collectors want to know what the newest record in Open Data Hub is, so that they can ignore older records.
+
+#### Idempotence
+Data collectors should generally be idempotent, which means they should be able to called multiple times and still lead to the same result.
+Syncing stations and data types are idempotent operations by default.
+When records are pushed, the BDP API silently (!!) discards any records that are older than what it already has in the Open Data Hub. This means that if you push the same record twice by mistake, only the first one will be written. This also means that you cannot write old missing data, if there is already newer one existing. This constraint works on a station/datatype/period level. e.g. if the period is different you can still push older data
+
+## Authentication
+We use Oauth2 for authentication. On each API call, you have to pass your access token as an Authorization header.
+
+Some documentation can be found here:
+https://github.com/noi-techpark/documentation/blob/main/README.md#i-want-to-get-an-access-token-from-our-oauth-20-keycloak-server
+
+In practice, you will be provided with credentials by the Open Data Hub team
+
+## Running a local Instance
+clone the bdp-core project
+copy .env.example to .env
+docker compose up
+
+This runs the API and a local empty postgres instance.
+You can now execute example calls in calls.http
+
+When developing a data collector, authorization should also just work (for local development):
+```
+OAUTH_AUTH_URI=https://auth.opendatahub.testingmachine.eu/auth
+OAUTH_TOKEN_URI=https://auth.opendatahub.testingmachine.eu/auth/realms/noi/protocol/openid-connect/token
+OAUTH_BASE_URI=http://localhost:8999/json
+OAUTH_CLIENT_ID=odh-mobility-datacollector-development
+OAUTH_CLIENT_NAME=odh-mobility-datacollector-development
+OAUTH_CLIENT_SECRET=7bd46f8f-c296-416d-a13d-dc81e68d0830
+```
+
+## Example implementations
+BDP client library (Java)
+https://github.com/noi-techpark/bdp-core/blob/main/client/src/main/java/com/opendatahub/timeseries/bdp/client/json/JSONPusher.java
