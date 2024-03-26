@@ -32,7 +32,7 @@ For a project to be REUSE compliant, every file must be associated with its corr
 4. Directories which contain auto-generated content should be listed in the dep5 file.
 
 Files and directories which are already listed in the .gitignore file of the project will automatically be ignored.
-### Files with unknown licenses
+## Files with unknown licenses
 If it's impossible to determine the original license of a file, you can annotate it with a custom LicenseRef:
 e.g. `// SPDX-License-Identifier: LicenseRef-FIXME-Unknown-Author`  
 then create a file `LICENSES/LicenseRef-FIXME-Unknown-Author.txt` in which you document the isses with licensing
