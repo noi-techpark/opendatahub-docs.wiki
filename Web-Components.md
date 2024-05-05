@@ -5,8 +5,11 @@ The Web Components can be found here: https://webcomponents.opendatahub.com/
 
 ___
 
-* [[How to create a web component that meets all the requirements for publication]]
+* [[How to create a web component that meets all the requirements for publication]]   
+  Detailed Guide to Developing, Testing, and Publishing Web Components on the Open Data Hub Store
 
-* [[How to implement a web component in your application]]
+* [[How to implement a web component in your application]]   
+  Comprehensive Steps to Integrate a Web Component from the Store into Your Website
 
-* [[How to publish your web component on the Open Data Hub Store]]
+* [[How to publish your web component on the Open Data Hub Store]]   
+  Guidelines for Publishing and Managing Your Web Component on the Open Data Hub Store
