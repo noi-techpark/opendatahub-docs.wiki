@@ -7,7 +7,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 [[Tourism Logic & Parameter]]
 
 
-## General query tweaking
+## Usage information
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
@@ -62,7 +62,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[ODH Imageresizer]]  
   How does ODH ImageResizer works
 
-## Datasets
+## Dataset specific information 
 
 * [[Get all datasets]] <br>
   Get all available Tourism Datasets at the Opendatahub Tourism API startingpoint  
@@ -91,46 +91,37 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Endpoint Migration Guide]] <br>
   Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
 
-## How To's
 
-## Data Import
 
-### CSV Import
+## Frequently asked questions
 
-* [[CSV Import]] <br>
-  How CSV Import can be done
+* [[Postgres DB Import]]  
+  How a Postgres dump can be imported in my local Database
 
-### DB Import
+* [[License status: How much CC0 data is in ODH?]]  
+ 
+* [[How to get a Image from a http url as https content|FAQ How to get a Image from a http url as https content]]  
 
-* [[Postgres DB Import]] How a Postgres dump can be imported in my local Database
+* [[Availability and License of images|FAQ Availability and License of images]]  
 
-## FAQ
+* [[What caused no data availability with source “trevi”|FAQ What caused no data availability with source “trevi”]]  
 
-* [[License status|License status: How much CC0 data is in ODH?]]  <br>
-  How much CC0 data is in ODH?
+* [[WeatherCode. Enumeration of weather scenarios|FAQ WeatherCode. Enumeration of weather scenarios]]  
 
-* [[FAQ How to get a Image from a http url as https content]]  
+* [[Can a data record in the Open Data Hub be sorted?|FAQ Can a data record in the Open Data Hub be sorted?]]  
 
-* [[FAQ Availability and License of images]]  
+* [[Prefix of IDs (Examples: GASTRO, smgpoi)|FAQ Prefix of IDs (Examples: GASTRO, smgpoi)]]  
 
-* [[FAQ What caused no data availability with source “trevi”]]  
+* [[When are venues active?|FAQ When are venues active?]]  
 
-* [[FAQ WeatherCode. Enumeration of weather scenarios]]  
+* [[What is the total count of lodging structures?|FAQ What is the total count of lodging structures?]]  
 
-* [[FAQ Can a data record in the Open Data Hub be sorted?]]  
+* [[Can company details be shared with third parties?|FAQ Can company details be shared with third parties?]]  
 
-* [[FAQ Prefix of IDs (Examples: GASTRO, smgpoi)]]  
+* [[How is WineAward related content created?|FAQ How is WineAward related content created?]]  
 
-* [[FAQ When are venues active?]]  
+* [[Where and how are new smgtag/odhtags created?|FAQ Where and how are new smgtag/odhtags created?]]  
 
-* [[FAQ What is the total count of lodging structures?]]  
+* [[Who can modify Badges?|FAQ Who can modify Badges?]]  
 
-* [[FAQ Can company details be shared with third parties?]]  
-
-* [[FAQ How is WineAward related content created?]]  
-
-* [[FAQ Where and how are new smgtag/odhtags created?]]  
-
-* [[FAQ Who can modify Badges?]]  
-
-* [[FAQ How do Activities and Pois sync between TIC Web and ODH?]]  
+* [[How do Activities and Pois sync between TIC Web and ODH?|FAQ How do Activities and Pois sync between TIC Web and ODH?]]  
