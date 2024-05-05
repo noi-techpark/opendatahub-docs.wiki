@@ -11,10 +11,6 @@
 * [[Web Components]]
 
 * [[Content API]]
-  * [[Tourism Logic & Parameter]]
-  * [General query tweaking](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#general-query-tweaking)
-  * [Dataset specific info](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#datasets)
-  * [FAQ](https://github.com/noi-techpark/odh-docs/wiki/Tourism-domain-FAQ#faq)
 
 * [[Time series API]]
 
