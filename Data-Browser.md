@@ -1,6 +1,16 @@
+Welcome to the Data Browser section of the Open Data Hub GitHub Wiki.  
+Here, you can find all articles related to our The Data Browser, which is the most convenient way to check out the Datasets of tech Open Data Hub.  
+The Data browser can be found here: https://databrowser.opendatahub.com/
 
-* [[How to create an event in the data browser]]
+___
 
-* [[How to insert NOI News via the data browser]]
+* [[How to create an event in the data browser]]  
+  Comprehensive Guide to Creating and Managing Events on the Data Browser Platform
 
-* [[How To Filter and Search]]
+
+* [[How to insert NOI News via the data browser]]  
+  Step-by-Step Process for Publishing NOI News Articles on the Data Browser Platform
+
+
+* [[How To Filter and Search]]  
+  Basic & Advanced Techniques for Utilizing Filters and Search Functions to Optimize Data Navigation in the Data Browser
