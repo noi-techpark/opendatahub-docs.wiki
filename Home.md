@@ -11,9 +11,12 @@ More in details, in the wiki you can find:
 We strive to keep this wiki structured as much as possible, you can check the sidebar on the right-hand side for quickly moving between the sections.
 
 # General information
-* [[What is the Open Data Hub?]] A quick introduction to the Open Data Hub project
-* [[Link set]] A collection of useful links
-* [[Guidelines for developers and licenses]] Get started as a Open Data Hub developer and learn about policies and licenses
+* [[What is the Open Data Hub?]]  
+  A quick introduction to the Open Data Hub project
+* [[Link set]]  
+  A collection of useful links
+* [[Guidelines for developers and licenses]]  
+  Get started as a Open Data Hub developer and learn about policies and licenses
 
 # Project specific information
 
