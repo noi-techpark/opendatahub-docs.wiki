@@ -95,8 +95,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 ## Frequently asked questions
 
-* [[Postgres DB Import]]  
-  How a Postgres dump can be imported in my local Database
+* [[How a Postgres dump can be imported in my local Database]]  
 
 * [[License status: How much CC0 data is in ODH?]]  
  
