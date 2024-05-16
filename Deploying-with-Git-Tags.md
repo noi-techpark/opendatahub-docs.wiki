@@ -1,9 +1,5 @@
-### Deployment Process for Web Components
-
-Once you've decided on the method of publishing your web component on the Open Data Hub Store, you need to follow specific steps to deploy it effectively. This section provides detailed instructions for deploying a web component using git tags, which is the preferred method for managing version control and releases.
-
 #### Checking Requirements
-Before deploying, ensure your web component meets all the requirements necessary for publication. Refer to the [How-to guide](https://github.com/noi-techpark/odh-docs/wiki/How-to-create-a-web-component-that-meets-all-the-requirements-for-publication) for a comprehensive checklist.
+Before deploying, ensure your web component meets all the requirements necessary for publication. Check out the [How-to guide](https://github.com/noi-techpark/odh-docs/wiki/How-to-create-a-web-component-that-meets-all-the-requirements-for-publication) for a comprehensive checklist.
 
 #### Deploying with Git Tags
 Web components in the Open Data Hub Community are deployed to production using git tags, which allows for precise version control. Here's how you can manage and deploy your web component using this method:
