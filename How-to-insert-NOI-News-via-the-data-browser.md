@@ -74,8 +74,11 @@ ___
 
 ## Push Button
 
-At the moment, there is NO “**send push**” button on the new data browser. If you wish to send out a notification, write a Mail to **help@opendatahub.com** (at least one day before) and it will be sent automatically.
-This is a planned feature and in future there will also be the button on the data browser.
+In the [table view of the NOI news dataset on the data browser](https://databrowser.opendatahub.com/dataset/table/tourism/v1/Article?articletype=newsfeednoi) you fan find the push button on the very right of each entry.
 
-![image4](https://github.com/noi-techpark/odh-docs/assets/86775313/ff386ac6-2800-4a44-831c-aae09e1d85bf)
+![image](https://github.com/noi-techpark/odh-docs/assets/86775313/cae80e76-398d-4e60-b8c8-9d072730a25a)
+
+In the pop-up that appears when pressing on the push button, you can send the push notification impatiently to the NOI Community App with pressing on the "Send out the Push-Notifications" button.
+
+![image](https://github.com/noi-techpark/odh-docs/assets/86775313/fc73ecfd-2582-493e-8573-f7288b0fee86)
 
