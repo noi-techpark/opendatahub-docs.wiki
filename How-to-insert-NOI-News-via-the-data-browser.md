@@ -82,3 +82,13 @@ In the pop-up that appears when pressing on the push button, you can send the pu
 
 ![image](https://github.com/noi-techpark/odh-docs/assets/86775313/fc73ecfd-2582-493e-8573-f7288b0fee86)
 
+### Check if Push was send
+To ensure a push notification was sent, you can press the "Send Push" button in the table view again. Information about the sent pushes will be displayed in the gray area.
+
+**Important to know:** right after sending the push, you will need to refresh the page before the information is shows correctly in pop-up.
+
+![image](https://github.com/noi-techpark/odh-docs/assets/86775313/d87e8fbb-75aa-4a05-ac01-cca68172545d)
+
+
+
+
