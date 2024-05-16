@@ -15,7 +15,8 @@ One of three alternatives can be chosen to publish a Web Component on the Store:
 
     2. Your Web component must be saved (better if in minified form) under a `dist` directory, e.g., as `$ROOT/dist/widget.min.js`, where `$ROOT` is the root directory of your repository.
 
-    3. You need to tag a commit on your master branch with a semantic versioning tag, to communicate to the Store that the corresponding version should be published (example, `git tag -a "v1.2.3" -m "v1.2.3"`).
+    3. You need to tag a commit on your master branch with a semantic versioning tag, to communicate to the Store that the corresponding version should be published (example, `git tag -a "v1.2.3" -m "v1.2.3"`).   
+  A detailed guide about it can be found here: [[Deploying with Git Tags]]
 
 An example of these files and setup can be found in the published example of a generic map, that you can find at https://github.com/noi-techpark/webcomp-generic-map.
 
