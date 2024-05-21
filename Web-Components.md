@@ -20,5 +20,5 @@ ___
 
 ## Common issues
 
-* [[Emojis in Web Components]]
+* [[Emojis in Web Components]]   
   What to do when a Web Component doesn't show correct emojis
