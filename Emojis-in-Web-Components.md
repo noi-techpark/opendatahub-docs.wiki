@@ -6,7 +6,7 @@ When integrating WebComponent with emojis, you might encounter an issue where em
 This issue is typically caused by a character encoding problem. The default character set for HTML documents may not support the correct display of emojis and special icons, leading to rendering issues.
 
 ## Solution
-To ensure that emojis and icons render correctly, you need to explicitly set the character encoding to UTF-8. This can be done by including a <meta charset="UTF-8"> tag in the <head> section of your HTML document.
+To ensure that emojis and icons render correctly, you need to explicitly set the character encoding to **UTF-8**. This can be done by including a `<meta charset="UTF-8">` tag in the `<head>` section of your HTML document.
 
 ## Example
 Here's a simple HTML example that demonstrates how to correctly integrate the day-trip-map-widget with the proper character encoding:
