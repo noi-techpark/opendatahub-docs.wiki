@@ -1,3 +1,5 @@
+TO REVISE - OUTDATED
+
 First check that your web-component meets all the requirements necessary to be published on this how to guide, [here](https://github.com/noi-techpark/odh-docs/wiki/How-to-create-a-web-component-that-meets-all-the-requirements-for-publication).
 
 The purpose of this howto guide is to help you in the process of making available a Web Component that you created with the Open Data Hub Community, by publishing it on Open Data Hub Store.
