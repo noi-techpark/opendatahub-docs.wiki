@@ -95,6 +95,7 @@ Then in your browser in `localhost:8999` you'll see the hello world component in
 
 - Adjust the general parts like title, description, … etc
     > Remember to add your wcs-logo in image. This will be the thumbnail displayed in the store
+- The "searchTags": [] should be ideally no more than 3 and use already existing tags.
 - The configuration section of the manifest is needed for the configurator to know what options to include.
 Here are some examples of what a configuration may include:
 
