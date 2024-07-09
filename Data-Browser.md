@@ -16,6 +16,8 @@ ___
 * [[How To Filter and Search]]  
   Basic & Advanced Techniques for Utilizing Filters and Search Functions to Optimize Data Navigation in the Data Browser
 
-* [[How to Set the End Date of an Event Correctly]]
+* [[How to Set the End Date of an Event Correctly]]  
+  Best Practices for Accurately Scheduling Event End Times to Avoid Confusion & App crashes
+
 
   
