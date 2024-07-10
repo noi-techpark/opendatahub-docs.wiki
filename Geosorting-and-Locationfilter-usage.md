@@ -11,6 +11,20 @@ https://tourism.opendatahub.bz.it/v1/ODHActivityPoi?latitude=46.624975&longitude
 
 Note: An active geofilter overwrites a rawsort Parameter
 
+## Polygon Filter Functionality
+
+`polygon`: Pass a valid GPS Polygon to filter data. Available options WKT Format/Custom Format
+
+examples #
+
+polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)  
+
+By using WKT Format
+polygon=POLYGON((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285))
+polygon=LINESTRING(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)
+polygon=MULTIPOLYGON(((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)),((11.483016 46.537154,11.582580 46.517785,11.557174 46.481863,11.483016 46.537154))) 
+
+
 ## Location Filter locfilter
 
 Get all available locations  
