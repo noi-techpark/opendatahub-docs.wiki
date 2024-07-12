@@ -3,7 +3,7 @@
 ## Geosorting Functionality
 
 `latitude`: GeoFilter Latitude Format ex. '46.624975'  
-`latitude`: GeoFilter Longitude Format ex. '11.369909'  
+`longitude`: GeoFilter Longitude Format ex. '11.369909'  
 `radius`: Radius to Search in Meters. Only Object withhin the given point and radius are returned and sorted by distance. 
 
 example call  #
@@ -13,21 +13,22 @@ Note: An active geofilter overwrites a rawsort Parameter
 
 ## Polygon Filter Functionality
 
-`polygon`: Pass a valid GPS Polygon to filter data. Available options WKT Format/Custom Format
+`polygon`: Pass a valid GPS Polygon to filter data. Available options WKT Format/Custom Format/Using the Open Data Hub GeoShapes api
 
 examples #
 
-By using the shapes api  
-TODO
+1. By using the shapes api  
+Check out /v1/GeoShapes  
+Pass the desired polygon in format Country.Type.Id OR Country.Type.Name  
+'polygon=it.municipality.Bolzano/Bozen'
 
-By bbc/bbi syntax (known from the timeseries api)  
-`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)  `
-
-By using WKT Format  
+2. By using WKT Format  
 `polygon=POLYGON((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285))`  
 `polygon=LINESTRING(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`  
 `polygon=MULTIPOLYGON(((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)),((11.483016 46.537154,11.582580 46.517785,11.557174 46.481863,11.483016 46.537154)))`  
 
+3. By bbc/bbi syntax (known from the timeseries api)  
+`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`
 
 ## Location Filter locfilter
 
