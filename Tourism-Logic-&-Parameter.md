@@ -13,3 +13,5 @@ Here, you'll find a collection of articles detailing specific logics and paramet
 * [[Accommodation Import Workflow]]
 
 * [[Theme Assignment Logic]]
+
+* [[Rules for event venues to be Suedtirol.info active]]
