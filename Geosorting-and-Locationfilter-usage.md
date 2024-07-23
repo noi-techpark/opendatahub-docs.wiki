@@ -30,9 +30,7 @@ It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passe
 `polygon=POLYGON((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.026805 46.688285));SRID=4326`
 
 3. By bbc/bbi syntax (known from the timeseries api)  
-`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`
-
-It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passed string  
+`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`    It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passed string  
 `polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285);SRID=4326`
 
 ## Location Filter locfilter
