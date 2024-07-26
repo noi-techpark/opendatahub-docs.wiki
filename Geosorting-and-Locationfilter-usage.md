@@ -22,6 +22,8 @@ Check out /v1/GeoShapes
 Pass the desired polygon in format Country.Type.Id OR Country.Type.Name  
 'polygon=it.municipality.Bolzano/Bozen'
 
+Example: https://tourism.api.opendatahub.com/v1/ODHActivityPoi?polygon=it.municipality.Bolzano/Bozen
+
 2. By using WKT Format  
 `polygon=POLYGON((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285))`  
 `polygon=LINESTRING(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`  
@@ -29,12 +31,16 @@ Pass the desired polygon in format Country.Type.Id OR Country.Type.Name
 It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passed string  
 `polygon=POLYGON((11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.026805 46.688285));SRID=4326`
   
+Example: https://tourism.api.opendatahub.com/v1/ODHActivityPoi?polygon=POLYGON((11.026805%2046.688285,11.083110%2046.690169,11.081394%2046.660723,11.035045%2046.655775,11.026805%2046.688285))
+  
 Information: The Size of the passed polygon Parameter could hit the GET Parameter Max Length if the passed polygon is too large
-
+  
 3. By bbc/bbi syntax (known from the timeseries api)  
-`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285)`    It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passed string  
-`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285);SRID=4326`
-
+`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285,11.026805 46.688285)`    It is possible to add a custom SRID by adding ;SRID=4326 at the end of the passed string  
+`polygon=bbc(11.026805 46.688285,11.083110 46.690169,11.081394 46.660723,11.035045 46.655775,11.026805 46.688285,11.026805 46.688285);SRID=4326`
+  
+Example: https://tourism.api.opendatahub.com/v1/ODHActivityPoi?polygon=bbc(11.026805%2046.688285,11.083110%2046.690169,11.081394%2046.660723,11.035045%2046.655775,11.026805%2046.688285,11.026805%2046.688285)  
+  
 Information: The Size of the passed polygon Parameter could hit the GET Parameter Max Length if the passed polygon is too large
 
 ## Location Filter locfilter
