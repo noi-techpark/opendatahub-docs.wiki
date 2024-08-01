@@ -32,6 +32,8 @@ If a user is unable to access the app and reaches out for support, the following
 
 1. **CRM Verification**:
     - If the user is not listed in the "Meet" list, it indicates they do not have a "contact" in the CRM or their "contact" lacks the "0. NOI-Community" tag under "Place, Press & Community".
+    - If the email is in one language but has a translated version (i.e. example@agenziacasaclima.it and example@klimahausagentur.it), the CRM treats them as two different emails, so both need to be added
+
 
 1. **Technical Issues**:
     - If there's a different problem, a more technical analysis is required.
