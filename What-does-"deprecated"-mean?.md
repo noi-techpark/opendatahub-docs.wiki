@@ -7,3 +7,10 @@ When a feature is marked as deprecated, it means that users are signaled to tran
 
 Note that every page that has been replaced by a more updated one, remains active on the Open Data Hub website for at least 12 months, in order for the customer to have enough time to adjust and for us to consider and handle all the different dependencies. 
 
+In the context of the Open Data Hub there are several examples of this. 
+
+In the content API - in Swagger - a user can see from the Schemas if an Endpoint is deprecated or if one or more attributes within the JSON response from the API are deprecated.
+![image](https://github.com/user-attachments/assets/52a5f319-4375-4bb3-b7f6-cab122855ec4)
+
+Another example is provided in the TimeSeries API (https://swagger.opendatahub.com/?url=https://mobility.api.opendatahub.com/v2/apispec), also reported here below, where the deprecated timefields are described the same way as in the Content API. 
+![image](https://github.com/user-attachments/assets/38c954ff-a090-4c29-8a70-907abfb4216e)
