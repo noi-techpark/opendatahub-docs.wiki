@@ -17,7 +17,7 @@ We strive to keep this wiki structured as much as possible, you can check the si
   A collection of useful links
 * [[Guidelines for developers and licenses]]  
   Get started as a Open Data Hub developer and learn about policies and licenses
-* [[Quota Limits for Historical Data Access]]  
+* [[Maximum Request Period for Historical Data]]  
   Overview of the data access limitations based on user type
 
 # Project specific information
