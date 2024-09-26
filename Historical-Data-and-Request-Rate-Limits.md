@@ -11,7 +11,7 @@ As of October 2024, the Open Data Hub API enforces the following quota limits fo
 | Premium Data Access | [for a fee](https://opendatahub.com/services/data-access/#pricing) | unlimited  | 200 requests per second | per user-id, referer, IP, and query path |
 
 More information:
-* _Pricing_ section on _Data Access Service_ page: https://opendatahub.com/services/data-access/ 
+* _Pricing_ section on _Data Access Service_ page: https://opendatahub.com/services/data-access/#pricing
 * Http Referer: https://github.com/noi-techpark/odh-docs/wiki/Http-Referer
 
 
