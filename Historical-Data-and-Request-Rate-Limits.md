@@ -1,5 +1,4 @@
 
-# API Quota Limits: Historical Data Access and Request Rate Overview
 As of October 2024, the Open Data Hub API enforces the following quota limits for accessing historical data:
 
 | User Type  | Costs | Max period of historical data | Requests per Second | Rate Limiting Criteria |
