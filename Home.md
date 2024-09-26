@@ -4,9 +4,9 @@ This wiki is the place for additional information alongside the [Open Data Hub -
 More in details, in the wiki you can find:
 
 * FAQs
-* documentation for developers which is subject to changes and might be updated often
+* documentation for developers, which is subject to changes and might be updated often
 * practical examples of queries made against the APIs provided by the Open Data Hub
-* provisional documentation that is still developen and could possibly be later moved to the Official Documentation
+* provisional documentation that is still developed and could possibly be later moved to the Official Documentation
 
 We strive to keep this wiki structured as much as possible, you can check the sidebar on the right-hand side for quickly moving between the sections.
 
@@ -16,8 +16,8 @@ We strive to keep this wiki structured as much as possible, you can check the si
 * [[Link set]]  
   A collection of useful links
 * [[Guidelines for developers and licenses]]  
-  Get started as a Open Data Hub developer and learn about policies and licenses
-* [[Maximum Request Period for Historical Data]]  
+  Get started as an Open Data Hub developer and learn about policies and licenses
+* [[Historical Data and Request Rate Limits]]  
   Overview of the data access limitations based on user type
 
 # Project specific information
