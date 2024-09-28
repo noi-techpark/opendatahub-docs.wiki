@@ -3,8 +3,8 @@ As of October 2024, the Open Data Hub API enforces the following quota limits fo
 
 | User Type  | Costs | Max period of historical data | Requests per Second | Rate Limiting Criteria |
 | :------------- | :-------------: | -------------: | -------------: | -------------: |
-| Unregistered<br>([no referrer](https://github.com/noi-techpark/odh-docs/wiki/Http-Referer))  | [free](https://opendatahub.com/services/data-access/#pricing) | 5 days  | 10 | per IP and query path |
-| Unregistered<br>([with referrer](https://github.com/noi-techpark/odh-docs/wiki/Http-Referer)) | [free](https://opendatahub.com/services/data-access/#pricing) | 100 days  | 20 | per referer, IP, and query path |
+| Unregistered ([no referrer](https://github.com/noi-techpark/odh-docs/wiki/Http-Referer))  | [free](https://opendatahub.com/services/data-access/#pricing) | 5 days  | 10 | per IP and query path |
+| Unregistered ([with referrer](https://github.com/noi-techpark/odh-docs/wiki/Http-Referer)) | [free](https://opendatahub.com/services/data-access/#pricing) | 100 days  | 20 | per referer, IP, and query path |
 | Basic | [free](https://opendatahub.com/services/data-access/#pricing) | 1,000 days  | 50 | per user-id, referer, IP, and query path |
 | Advanced | [for a fee](https://opendatahub.com/services/data-access/#pricing) | unlimited  | 100 | per user-id, referer, IP, and query path |
 | Premium | [for a fee](https://opendatahub.com/services/data-access/#pricing) | unlimited  | 200 | per user-id, referer, IP, and query path |
