@@ -19,5 +19,7 @@ ___
 * [[How to Set the End Date of an Event Correctly]]  
   Best Practices for Accurately Scheduling Event End Times to Avoid Confusion & App crashes
 
+* [[How to Manage eCharging Station Data via the Data Browser on Mobile]]   
+  Step-by-Step Guide for Editing and Inserting Accessibility Data for eCharging Stations on Mobile Devices
 
   
