@@ -1,4 +1,3 @@
-## How to Manage Data via the Databrowser on Mobile
 
 This document summarizes how to edit data (e.g., accessibility data of an eCharging Station) on mobile.
 
@@ -37,8 +36,8 @@ ___
 ___
 
 ### 5. You now have 2 options:
-    1. **Edit data**: [Search for the element you want to edit](How-to-Filter-in-the-Data-Browser-on-Mobile) and press `EDIT`.
-    2. **Create a new entry**: Press `Add a record`.
+1. **Edit data**: [Search for the element you want to edit](https://github.com/noi-techpark/odh-docs/wiki/How-to-Filter-in-the-Data-Browser-on-Mobile) and press `EDIT`.
+2. **Create a new entry**: Press `Add a record`.
 
 ![edit-add-data](https://github.com/user-attachments/assets/cc1e3478-3af1-4351-ae2b-b43fc922ffe0)
 
