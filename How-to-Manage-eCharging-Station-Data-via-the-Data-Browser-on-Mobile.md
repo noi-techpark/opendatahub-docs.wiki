@@ -11,7 +11,8 @@ This document summarizes how to edit data (e.g., accessibility data of an eCharg
 
 ___
 
-### 2. Log in to the databrowser. You can find the exact steps here: [[How to Register and Login to the Data Browser on Mobile]].
+### 2. Log in to the databrowser. You can find the exact steps here: 
+[[How to Register and Login to the Data Browser on Mobile]].
 
 
 
