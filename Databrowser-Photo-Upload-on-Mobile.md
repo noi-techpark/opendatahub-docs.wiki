@@ -1,5 +1,5 @@
 This step-by-step guide will show how to upload photos from a smartphone to a data entry of the databrowser.  
-The exact interface of uploading depends on your phone and browser used. In the following, you see the steps with some common browsers on Android.
+The exact interface of uploading **depends on your phone and browser used**. In the following, you see the steps with some common browsers on Android.
 
 # 1. Make sure the field you want to add an image is expecting to get an image.
 It should look like the following:
