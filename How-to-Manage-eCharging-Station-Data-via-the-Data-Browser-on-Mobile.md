@@ -62,7 +62,7 @@ ___
 - **Numbers**: Pressing the field will open your keyboard, allowing you to input numbers.
 - **True/False switches**: Pressing them will toggle between active and inactive.
 - **Dates**: Opens the default date-time picker of the browser.
-- **Images**: Press the `Browse` link to upload a photograph from your phone.
+- **Images**: Press the `Browse` link to [upload a photograph from your camera or gallery](https://github.com/noi-techpark/odh-docs/wiki/Databrowser-Photo-Upload-on-Mobile).
 
 
 ![edit-form](https://github.com/user-attachments/assets/e317d1e8-bf5b-4688-a8ba-d0370bf84772)
