@@ -22,9 +22,14 @@ We strive to keep this wiki structured as much as possible, you can check the si
 
 # Project specific information
 
+### Tools
 * [[Data Browser]]
 * [[Web Components]]
+* [[NOI Tools]]
+
+### APIs
 * [[Content API]]
 * [[Time series API]]
-* [[NOI Tools]]
+* [[Transmodel API]]
+
 
