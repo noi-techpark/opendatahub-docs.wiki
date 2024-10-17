@@ -24,7 +24,7 @@ The API is part of the **MaaS4Italy** initiative and is integrated with the **Op
 ### Swagger Documentation
 The **Swagger** interface provides detailed information about the NeTEx endpoints, including request and response structures, available parameters, and usage guidelines. This tool allows users to explore the API and test queries interactively.
 
-- **Swagger Link**: [Transmodel API Swagger Documentation](https://transmodel.api.opendatahub.com/apispec)
+- **Swagger Link**: [Transmodel API Swagger Documentation](https://swagger.opendatahub.com/?url=https://transmodel.api.opendatahub.com/apispec#/netex)
 
 ### GitHub Repository
 The source code for the API, along with additional documentation and examples, is available on GitHub. The repository includes scripts for validating NeTEx XML exports against the Italian profile and other useful tools for developers.
