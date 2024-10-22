@@ -1,5 +1,3 @@
-# What does "deprecated" mean?
-
 In the context of technology and software, _"deprecated"_ refers to a feature, function, practice or (web)page that is no longer recommended for use and may be removed in future updates. 
 
 While it may still be functional, its usage is discouraged because it has been **replaced **by a more efficient, secure, or effective alternative. 
