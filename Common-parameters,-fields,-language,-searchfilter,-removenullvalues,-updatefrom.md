@@ -35,7 +35,10 @@ The langfilter filters the data by its `HasLanguage` field.
 ## searchfilter
 
 Search trough **title fields** of the Dataset.  
-If no language is passed, search is done trough all available languages.
+If no language is passed, search is done trough all available languages.  
+This query can take some time to be processed, it is recommended to add a language parameter if a search is done. Also it may show up to many results since the Title field in each language is searched.    
+  
+It is also possible to insert an ID in the searchfilter the api automatically searches all matching ID's.
 
 ## removenullvalues
 
