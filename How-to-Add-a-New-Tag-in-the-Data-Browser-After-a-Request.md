@@ -2,7 +2,9 @@ The request to add a new tag will arrive via email at help@opendatahub.com, spec
 
 When you receive this request, first check if the specified tags already exist in the dataset. If they do not, proceed to add them, associating each with the specified datasets provided in the email.
 
-To create a new Tag, navigate to the Databrowser webpage and log in, as you’ll need special access to create tags. Find the dataset named “Open Data Hub Tags.” Use this direct link to access it: https://databrowser.opendatahub.com/dataset/table/tourism/v1/Tag
+To create a new Tag, navigate to the Databrowser webpage and log in, as you’ll need special access to create tags. Find the dataset named “Open Data Hub Tags.” Use this direct link to access it: 
+
+https://databrowser.opendatahub.com/dataset/table/tourism/v1/Tag
 
 On the dataset page, click the “Add a record” button.
 
