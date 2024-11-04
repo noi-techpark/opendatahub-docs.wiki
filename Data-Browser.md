@@ -22,6 +22,6 @@ ___
 * [[How to Manage eCharging Station Data via the Data Browser on Mobile]]   
   Step-by-Step Guide for Editing and Inserting Accessibility Data for eCharging Stations on Mobile Devices
 
-* [[How to Add a New Tag in the Data Browser After a Request]]
+* [[How to Add a New Tag in the Data Browser After a Request]]   
   Step-by-Step Guide for Creating New Tags on the Data Browser After a Request 
   
