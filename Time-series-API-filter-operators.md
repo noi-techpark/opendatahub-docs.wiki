@@ -1,6 +1,6 @@
 # `dlt` Operator
 
-The `dlt` (distance less than) operator in the Timeseries API allows users to filter results based on proximity to a specific point, within a defined radius. This feature makes it easy to search within a circular area around a location, offering a simpler alternative to bounding box filters (`bbc`, `bbi`).
+The `dlt` (distance less than) operator in the Time series API allows users to filter results based on proximity to a specific point, within a defined radius. This feature makes it easy to search within a circular area around a location, offering a simpler alternative to bounding box filters (`bbc`, `bbi`).
 
 ### Operator Syntax
 
