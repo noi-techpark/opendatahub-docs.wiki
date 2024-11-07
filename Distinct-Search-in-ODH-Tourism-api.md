@@ -73,3 +73,24 @@ By adding pagenumber=1  the result is available paged and wrapped into the stand
 ]
 }
 ```
+
+
+## Get As Array Parameter
+
+By Adding the parameter `getasarray=true` the result is added into an Array without fieldnames.  
+Example Response
+```json
+[
+"noicommunitycategory",
+"eventlocation",
+"cuisinecodes",
+"idmredactionalcategory",
+"ltscategory",
+"eventtopic",
+"seattype",
+"technologyfields",
+"dishcodes",
+"customtagging",
+"categorycodes",
+]
+```
