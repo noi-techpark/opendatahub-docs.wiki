@@ -73,7 +73,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
   How are openingtimes stored on Opendatahub Tourism
 
 * ODHTags <br>
-  - [[ODHTags]] How can i filter Data by ODHTags (Deprecated)
+  - [[ODHTags (Deprecated)]] How can i filter Data by ODHTags (Deprecated)
   - [[Tags]] How can i filter Data by Tags
   - [[Tags Migration Guide]] Differences between the Deprecated ODHTags Endpoint and the new Tag Endpoint
 
