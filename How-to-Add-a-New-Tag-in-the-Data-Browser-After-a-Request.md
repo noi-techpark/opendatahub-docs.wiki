@@ -2,37 +2,35 @@ The request to add a new tag will arrive via email at help@opendatahub.com, spec
 
 When you receive this request, first check if the specified tags already exist in the dataset. If they do not, proceed to add them, associating each with the specified datasets provided in the email.
 
-To create a new Tag, navigate to the Databrowser webpage and log in, as you’ll need special access to create tags. Find the dataset named “Open Data Hub Tags.” Use this direct link to access it: 
-
-https://databrowser.opendatahub.com/dataset/table/tourism/v1/Tag
+To create a new Tag, navigate to the Databrowser webpage and log in, as you’ll need special access to create tags. Find the dataset named “Open Data Hub Tags.” Use this direct link to access it: https://databrowser.opendatahub.com/dataset/table/tourism/v1/Tag
 
 On the dataset page, click the “Add a record” button.
 
-![tag_pic1](https://github.com/user-attachments/assets/9eb74737-49fb-4671-925d-bfef0ba3b297)
+<img width="959" alt="noi_tag_0" src="https://github.com/user-attachments/assets/227bb206-5056-4452-b3ea-a962ff9ddbc6">
 
-In the “Main Data” section, input the tag name as specified in the request email and set the source as “noi”.
+In the “Main Data” section, input the tag name as specified in the request email.
 
-![tag_pic2](https://github.com/user-attachments/assets/0c9b41b2-7352-4411-ba0a-e1b2a307f991)
+<img width="959" alt="noi_tag_1" src="https://github.com/user-attachments/assets/7148c94a-5212-413f-93ff-428c6f94005b">
 
 Below, there is a box titled “Types”, click on “Add new”
 
-![tag_pic3](https://github.com/user-attachments/assets/37e07b40-f459-4449-8294-66b34d88191b)
+<img width="959" alt="noi_tag_2" src="https://github.com/user-attachments/assets/31b5090d-187b-4cbe-bd5e-8f8e4666b2cf">
 
- and select “customtagging”. 
+and select the type of the Tag, which usually is “technologyfields” or “customtagging”. 
 
-![tag_pic4](https://github.com/user-attachments/assets/47288eeb-ba52-4988-9057-b945bf3fa847)
+<img width="959" alt="noi_tag_3" src="https://github.com/user-attachments/assets/2e41fe7f-2724-47f9-a4ac-e5b903ca2a52">
 
-In the “Valid for Entity” box, add each dataset provided in the email for which the tag should be applicable.
+In the “Valid for Entity” box, add each dataset provided in the email for which the tag should be applicable. Here all values which normally are in the _Meta.Type field can be added.
 
-![tag_pic5](https://github.com/user-attachments/assets/37296d91-f583-43af-83bc-e1f9c2f1b09c)
-
-![tag_pic6](https://github.com/user-attachments/assets/4c578eed-5b16-41f9-8c9c-64345c9336d6)
+<img width="959" alt="noi_tag_4" src="https://github.com/user-attachments/assets/239ed6b0-530c-4880-afbd-5d8a3e727bf2">
 
 On the section “Active on Source” select “true”.
-At the bottom of the page, under “Source”, select “NOI AG.”
+At the bottom of the page, under “Source”, select the source of the new tag, typically this should be “NOI AG”
 
-![tag_pic7](https://github.com/user-attachments/assets/4536923e-3120-413b-8dc8-0eaaa7fc5afd)
+<img width="959" alt="noi_tag_5" src="https://github.com/user-attachments/assets/65350bf8-4e41-4f33-9367-7d8a9e32f414">
 
-Now, select the section “License” on the menu on the left side of the page, put “CC0” as “License”, put “https://noi.bz.it/” as “License Holder” and select “False” for “Closed Data”.
+Now, select the section “License” on the menu on the left side of the page. 
 
-![tag_pic8](https://github.com/user-attachments/assets/7790234f-229e-4d09-8eda-f777c4736431)
+If the source of the tag is “NOI AG”, put “CC0” as “License”, put “https://noi.bz.it/” as “License Holder” and select “False” for “Closed Data”.
+
+<img width="962" alt="noi_tag_6" src="https://github.com/user-attachments/assets/fab5f1eb-20f7-4aaa-bb8b-ba607c7c9597">
