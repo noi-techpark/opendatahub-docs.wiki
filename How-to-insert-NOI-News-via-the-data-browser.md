@@ -57,10 +57,10 @@ ___
 
 ## Step #6
 
-In the category “**Article Details**” you have to insert “**newsfeednoi**” as the Main Type.
-Here you can also insert the Dates from for the News to show up.
+In the category “**Article Details**”, select "True" or "False" for the Highlight field. Articles with Highlight "True" would be placed always on top. 
+Insert “**newsfeednoi**” as the Main Type. Insert also the Dates for the News to show up in the specified date range.
 
-![image3](https://github.com/noi-techpark/odh-docs/assets/86775313/c361ea80-d678-4ea9-86e1-420825b39e32)
+![ArticleDetails](https://github.com/user-attachments/assets/7c7f027c-f3be-4788-8c45-cec3be8f4139)
 
 ___
 
