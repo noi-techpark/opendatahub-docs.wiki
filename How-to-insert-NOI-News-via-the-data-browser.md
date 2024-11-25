@@ -57,7 +57,7 @@ ___
 
 ## Step #6
 
-In the category “**Article Details**”, select "True" or "False" for the Highlight field. Articles with Highlight "True" would be placed always on top. 
+In the category “**Article Details**”, it is important to either select "True" or "False" for the Highlight field. Articles with Highlight "True" would be placed always on top. 
 Insert “**newsfeednoi**” as the Main Type. Insert also the Dates for the News to show up in the specified date range.
 
 ![ArticleDetails](https://github.com/user-attachments/assets/7c7f027c-f3be-4788-8c45-cec3be8f4139)
