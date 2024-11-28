@@ -5,7 +5,7 @@ https://api.tourism.testingmachine.eu/v1/Distinct (currently available on the Te
 
 ## Required parameter
 - `fields` --> (String) Pass one or more fields. The standard notation is used here [Common parameters, fields, language, searchfilter, excludenulloremptyvalues, updatefrom](https://github.com/noi-techpark/odh-docs/wiki/Common-parameters%2C-fields%2C-language%2C-searchfilter%2C-removenullvalues%2C-updatefrom#fields)]
-- `odhtype` --> (String) Pass the odhtype/type where the search should be  done, the odhtypes are visible on https://tourism.api.opendatahub.bz.it/v1/MetaData or in the `_Meta` Property of each Object by the Property `Type`. 
+- `type` --> (String) Pass the type where the search should be  done. The Types are visible in the `_Meta` Property of each Object by the Property `Type`. 
 ```
 "_Meta": {
 "Id": "5CEA544EE3463...",
