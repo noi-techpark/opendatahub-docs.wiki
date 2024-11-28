@@ -1,6 +1,6 @@
 ### Where is the Location Endpoint
 
-`https://tourism.api.opendatahub.bz.it/v1/Location`
+`https://tourism.api.opendatahub.com/v1/Location`
 
 ### What is the Location Endpoint for
 With the Location Endpoint we get every possible filtering for the Location Filter used in nearly all api calls.
