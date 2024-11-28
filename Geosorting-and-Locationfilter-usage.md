@@ -7,7 +7,7 @@
 `radius`: Radius to Search in Meters. Only Object withhin the given point and radius are returned and sorted by distance. 
 
 example call  #
-https://tourism.opendatahub.bz.it/v1/ODHActivityPoi?latitude=46.624975&longitude=11.369909&radius=2000
+https://tourism.opendatahub.com/v1/ODHActivityPoi?latitude=46.624975&longitude=11.369909&radius=2000
 
 Note: An active geofilter overwrites a rawsort Parameter
 
@@ -47,13 +47,13 @@ Information: The Size of the passed polygon Parameter could hit the GET Paramete
 
 Get all available locations  
 
-https://tourism.opendatahub.bz.it/v1/Location?showall=true
+https://tourism.opendatahub.com/v1/Location?showall=true
 
 Use `typ`+ `id` and pass as `locfilter` 
 
 example call  
 Get all ODHActivityPois in Tourismarea Ritten
-https://tourism.opendatahub.bz.it/v1/ODHActivityPoi?locfilter=tvs522822D451CA11D18F1400A02427D15E
+https://tourism.opendatahub.com/v1/ODHActivityPoi?locfilter=tvs522822D451CA11D18F1400A02427D15E
 
 ## Area Filter ODHActivity Poi 
 
