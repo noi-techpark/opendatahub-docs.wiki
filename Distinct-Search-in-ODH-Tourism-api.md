@@ -1,5 +1,5 @@
 # Endpoint:
-https://api.tourism.testingmachine.eu/v1/Distinct (currently available on the Test instance, slow due to the DB on testing with little ressources)
+https://tourism.api.opendatahub.com/v1/Distinct (currently available on the Test instance, slow due to the DB on testing with little ressources)
 
 # Parameters
 
