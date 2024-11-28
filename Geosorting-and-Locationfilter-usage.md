@@ -18,7 +18,7 @@ Note: An active geofilter overwrites a rawsort Parameter
 examples #
 
 1. By using the shapes api  
-Check out /v1/GeoShapes  
+Check out https://tourism.api.opendatahub.com/v1/GeoShapes  
 Pass the desired polygon in format Country.Type.Id OR Country.Type.Name  
 'polygon=it.municipality.Bolzano/Bozen'
 
