@@ -1,6 +1,6 @@
 # Endpoints:
-https://tourism.api.opendatahub.bz.it/v1/Filter  
-https://tourism.api.opendatahub.bz.it/v1/Find
+https://tourism.api.opendatahub.com/v1/Filter  
+https://tourism.api.opendatahub.com/v1/Find
 
 # Parameters
 
@@ -9,10 +9,10 @@ https://tourism.api.opendatahub.bz.it/v1/Find
 - `language` --> (String) de,it,en ... by default en is searched  
 
 ## Optional parameters
-- `odhtype` --> (String) Pass the odhtypes where the search is done, the odhtypes are visible on https://tourism.api.opendatahub.bz.it/v1/ Simply comma separate the desired odhtype where the search should be done  
-- `searchbasetext` --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance  
-- `filteronfields` --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName"  
-- `limitto` --> (Number) By default search results are limited to 5 results per searched entity, can be increased here  
+- `type` --> (String) Pass the Type of the Dataset where the search should be, see [Types](https://github.com/noi-techpark/odh-docs/wiki/Dataset-Type). Simply comma separate the desired type where the search should be done.  
+- `searchbasetext` --> (Boolean) The Base Text is also searched in addition to the Title Text. This slows done significantly the performance.  
+- `filteronfields` --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName".  
+- `limitto` --> (Number) By default search results are limited to 5 results per searched entity, can be increased here.  
 
 Known Generic ODH parameters:
 
@@ -23,7 +23,7 @@ Known Generic ODH parameters:
 
 ## Explanation
 
-The search is done by default over the odh entities
+The search is done by default over the Types
 -accommodation
 -odhactivitypoi
 -event
