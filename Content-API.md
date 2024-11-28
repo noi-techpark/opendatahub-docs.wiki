@@ -38,7 +38,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Deprecated Api in ODH Tourism api]]  
   How to use the Deprecated api
 
-* [[Shapes Api and Geo Converter]]  
+* [[Geoshapes Api and Geo Converter]]  
   How to use Geo Shapes Api and the Geo Converter
 
 * [[Geosorting and Locationfilter usage]]  
