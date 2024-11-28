@@ -5,8 +5,8 @@ https://api.tourism.testingmachine.eu/v1/Distinct (currently available on the Te
 
 ## Required parameter
 - `fields` --> (String) Pass one or more fields. The standard notation is used here [Common parameters, fields, language, searchfilter, excludenulloremptyvalues, updatefrom](https://github.com/noi-techpark/odh-docs/wiki/Common-parameters%2C-fields%2C-language%2C-searchfilter%2C-removenullvalues%2C-updatefrom#fields)]
-- `type` --> (String) Pass the type where the search should be  done. Documentation about the Type [Type](https://github.com/noi-techpark/odh-docs/wiki/Dataset-Type)
-A valid odhtype should be passed otherwise the api returns an Error. 
+- `type` --> (String) Pass the type where the search should be  done. Documentation about the [Type](https://github.com/noi-techpark/odh-docs/wiki/Dataset-Type)
+A valid type should be passed otherwise the api returns an Error. 
 
 Known Generic ODH parameters:
 
@@ -18,28 +18,28 @@ Known Generic ODH parameters:
 ## Examples
 
 using on a simple string field  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=_Meta.Source  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Source
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=Source  
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=_Meta.Source  
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Source
   
 using on arrays  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=PublishedOn.[*]  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=HasLanguage.[*]
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=PublishedOn.[*]  
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=HasLanguage.[*]
   
 using on arrays of objects (with array fields only one field is allowed)
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Tags.[*].Id
 
 Multiple Distinct fields (only with non-array fields)
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source,OdhActive  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Type,Source
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=Source,OdhActive  
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Type,Source
 
 Sorting  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=Source  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=webcam&fields=Source&rawsort=-Source  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Tags.[*].Id&rawsort=Tags.[*].Id
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=Source&rawsort=Source  
+https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=Source&rawsort=-Source  
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Tags.[*].Id&rawsort=Tags.[*].Id
 
 Multiple Sorting  
-https://api.tourism.testingmachine.eu/v1/Distinct?odhtype=odhactivitypoi&fields=Source,SyncSourceInterface&rawsort=Source,-SyncSourceInterface  
+https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Source,SyncSourceInterface&rawsort=Source,-SyncSourceInterface  
 
 result
 ```json
