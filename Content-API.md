@@ -17,8 +17,8 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Which license has the dataset?]]  
   Where is the License Information in the data structure
 
-* [[How a bitmask filter works]]  
-  How to deal with a bitmask filter
+* [[Dataset Type]]  
+  What is the Dataset Type in the Content api
 
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
   How to use the custom filtering/sorting ODH Tourism api offers
@@ -64,6 +64,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[ODH Imageresizer]]  
   How does ODH ImageResizer works
+
+* [[How a bitmask filter works]]  
+  How to deal with a bitmask filter
 
 ## Dataset specific information 
 
