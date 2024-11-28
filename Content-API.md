@@ -23,12 +23,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
   How to use the custom filtering/sorting ODH Tourism api offers
 
-* [[Geosorting and Locationfilter usage]]  
-  How to use Geosorting and Location Filter on ODH Tourism api
-
-* [[Location Endpoint]]  
-  How to use the Location Endpoint to populate Location Filter
-
 * [[Using rawfilter and rawsort on the Tourism Api]]  
   How to use the custom filtering/sorting ODH Tourism api offers
 
@@ -43,6 +37,15 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[Deprecated Api in ODH Tourism api]]  
   How to use the Deprecated api
+
+* [[Shapes Api and Geo Converter]]  
+  How to use Geo Shapes Api and the Geo Converter
+
+* [[Geosorting and Locationfilter usage]]  
+  How to use Geosorting and Location Filter on ODH Tourism api
+
+* [[Location Endpoint]]  
+  How to use the Location Endpoint to populate Location Filter
 
 * [[Using datefilters on the Tourism Api]]  
   How to use the date filters ODH Tourism api offers
