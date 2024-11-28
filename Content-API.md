@@ -41,6 +41,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Distinct Search in ODH Tourism api]]  
   How to use the Distinct aggregation search
 
+* [[Deprecated Api in ODH Tourism api]]  
+  How to use the Deprecated api
+
 * [[Using datefilters on the Tourism Api]]  
   How to use the date filters ODH Tourism api offers
 
