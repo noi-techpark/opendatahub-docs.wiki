@@ -26,10 +26,10 @@ using on arrays
 https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=PublishedOn.[*]  
 https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=HasLanguage.[*]
   
-using on arrays of objects (with array fields only one field is allowed)
+using on arrays of objects (with array fields only one field is allowed)  
 https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Tags.[*].Id
 
-Multiple Distinct fields (only with non-array fields)
+Multiple Distinct fields (only with non-array fields)  
 https://tourism.api.opendatahub.com/v1/Distinct?type=webcam&fields=Source,OdhActive  
 https://tourism.api.opendatahub.com/v1/Distinct?type=odhactivitypoi&fields=Type,Source
 
