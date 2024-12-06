@@ -21,9 +21,11 @@ Create secrets under [GitHub>Settings>Secrets](https://github.com/noi-techpark/i
 Some information can be found on [this blog](
 https://engineering.talkdesk.com/test-and-deploy-an-ios-app-with-github-actions-44de9a7dcef6).
 
+OUTDATED see [Simons Blog](https://simondalvai.org/blog/dev-cert-linux/) and [Github Guide](https://docs.github.com/en/actions/use-cases-and-
+
 ## Create a new Certificate
 
-OUTDATED see [Simons Blog](https://simondalvai.org/blog/dev-cert-linux/) and [Github Guide](https://docs.github.com/en/actions/use-cases-and-examples/deploying/installing-an-apple-certificate-on-macos-runners-for-xcode-development)
+examples/deploying/installing-an-apple-certificate-on-macos-runners-for-xcode-development)
 
 When inside https://developer.apple.com/account/resources/certificates/list
 go to "Certificates" and click on + as seen in the [Apple Developer Docs](https://developer.apple.com/account/resources/certificates/add).
