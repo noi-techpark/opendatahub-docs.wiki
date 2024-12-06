@@ -27,7 +27,9 @@ Source: "lts"
 ## Accommodation Room data (static information)
 The Accommodation room data is retrieved from LTS TIC Web.  
 For each Accommodation that is available on HGV also the room data of Source HGV is added to ODH.  
+
 ODH lets is up to the data consumer to decide which room data should be used.   
+
 The room data of an Accommodation between this two sources can differ.    
 Rooms from source "hgv" have a static Price information for example `"PriceFrom": 75` which is helpful to give an indication what the price range is.  
 Rooms from source "lts" does **NOT** have this price information.  
