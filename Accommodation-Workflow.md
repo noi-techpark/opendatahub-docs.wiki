@@ -43,12 +43,38 @@ A empty object means there is no availability for this Accommodation.
 In General an Availability Search can be done with a low detail grade `detail=0` (for displaying an availablity search result on a list) or high detail grade `detail=1` (which returns detailed room informations like descriptions and images).  
 
 There are more possibilities to get the availability of the Accommodations:  
-* using the `/v1/Accommodation` Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS (with base data)
-* using the `/v1/Accommodation/{id}` Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation (with base data)
-* `/v1/AccommodationAvailable` (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability from HGV/LTS ( (with/without base data))
-* `/v1/AvailabilityCheck` (POST) Pass the Ids of the Accommodations to check and get the Availability Inforamtion from HGV/LTS only (No accommodation base data)
+* using the `/v1/Accommodation` (GET) Endpoint (List). Use the filters offered by this endpoint and get the Availability from HGV/LTS (with base data)
+* using the `/v1/Accommodation/{id}` (GET) Endpoint (Single) get the Availability from HGV/LTS for a single Accommodation (with base data)
+* using the `/v1/AccommodationAvailable` (POST) Pass the Ids of the Accommodations to check and get Accommodation Base data with the Availability from HGV/LTS ( (with/without base data))  
+  
+The recommended Endpoint for an Availability check is `/v1/AccommodationAvailable` (POST) it contains the full features, on the standard Accommodation Endpoint the availabilitysearch can be seen as extension.
 
-## Availability Search HGV
+## Parameters of the Availability Search
+
+* `availabilitycheck` Enable the Availabilitycheck (only for Endpoints Accommodation)  
+* `arrival` Departure DATE (yyyy-MM-dd)  
+* `departure` Arrival DATE (yyyy-MM-dd)  
+* `boardfilter` Boardfilter (values: 0 = (all boards), 1 = (without board), 2 = (breakfast), 4 = (half board), 8 = (full board), 16 = (All inclusive), 'null' = No Filter all Boarding options are requested)  
+* `roominfo` Roominfo Filter (Splitter for Rooms '|' Splitter for Persons Ages ',') (Room Types: 0=notprovided, 1=room, 2=apartment, 4=pitch/tent(onlyLTS), 8=dorm(onlyLTS)) possible Values Example 1-18,10|1-18 = 2 Rooms, Room 1 for 2 person Age 18 and Age 10, Room 2 for 1 Person Age 18), (default:'1-18,18')
+Default value : 1-18,18  
+* `bokfilter` Booking Channels Filter (Separator ',' possible values: hgv = (Booking Südtirol), lts = (LTS Availability check))  
+* `detail` Detail of the Availablity check (string, 1 = full Details, 0 = basic Details (default))  
+* `availabilitychecklanguage` Language of the Availability response  
+* `locfilter` Use the Locfilter to prefilter Accommodations
+* `availabilityonly` (only available in Endpoint AccommodationAvailable) true = Shows only the Availability Search result without Accommodation Base data
+* `usemsscache` (only available in Endpoint AccommodationAvailable)
+The MSS offers the possibility to get the Availability Result for all Accommodations, this request is potentially cached by the MSS. 
+By using usemsscache = true the request is done on all Accommodations of South Tyrol. If a location filter or some Ids are passed to the api, the resultset of the MSS is filtered against this parameters. If no filters are passed the plain MSS resultset is returned.
+* `uselcscache` (only available in Endpoint AccommodationAvailable)  Currently not available
+* `removeduplicatesfrom` (only available in Endpoint AccommodationAvailable) 
+If this option is set (possible values hgv,lts) the offers from the selected source is hidden, if on the other source there exists a valid offer.    
+* `msssource` Pass to the HGV interface the Requestor Source (here for compatibility reasons)  
+
+In the AccommodationAvailable Endpoint the Accommodation Ids are passed as POST Body
+Example `"EA615C5794E011D2B48C00407899786,32E7B9548E7B78781AB006097B896BA"`
+
+
+## Availability Search HGV (MSS)
 
 An Availability Search on the HGV System produces a Response where all online bookable (on Booking Southtyrol) Accommodations are listed. 
 All available Accommodations in the requested period on the HGV System are returned and can be booked online.
@@ -60,7 +86,7 @@ The Response includes (with detail:1)
 * room images
 * valid room combinations (if more rooms are requested, with consideration the available room quantity)
 
-## Availability Search LTS
+## Availability Search LTS (LCS)
 
 An Availability Search on the LTS System produces a Response where all available Accommodations on the LTS System in the requested period are included.
 This means the Accommodation is available on request (Inquiry, or by contacting the Accommodation).
