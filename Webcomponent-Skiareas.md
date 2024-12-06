@@ -4,7 +4,12 @@ Get the latest version on [Open Data Hub Web
 Components](https://webcomponents.opendatahub.com/webcomponent/tourism-skiinfo)
 
 Show the status of selected Ski areas.  
+
+![image](https://github.com/user-attachments/assets/dd46bf41-d231-4d4f-a4b1-5595d6c690c1)
+
 Show detailed Information about Ski areas
+
+![image](https://github.com/user-attachments/assets/6a200126-30b0-461c-802e-97215fd65b83)
 
 **Configuration of the Webcomponent**:
 
@@ -26,6 +31,9 @@ It can be configured to
 -   Select the Display Mode: Browsable or Display (Kiosk) Mode
 
 -   Kiosk Mode Finetuning (Autoscroll, Time Intervals....)
+
+![image](https://github.com/user-attachments/assets/47a950a3-22ff-497d-90b8-bb6a4cee01cd)
+
 
 **Integration in a Website**
 
@@ -79,6 +87,7 @@ Click on "*Share*" Embed you find the Code Snippet to integrate it on
 your webpage. Simply add the Code snippet to your website and the
 Webcomponent is displayed.
 
+![image](https://github.com/user-attachments/assets/9209f6bb-f8ea-46ca-bc03-1be0309bbde1)
 
 **Examples**:
 
