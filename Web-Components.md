@@ -22,3 +22,8 @@ ___
 
 * [[Emojis in Web Components]]   
   What to do when a Web Component doesn't show correct emojis
+
+## Webcomponent Single Guides
+
+* [[Webcomponent Skiareas]]   
+  Description of the Webcomponent and its features
