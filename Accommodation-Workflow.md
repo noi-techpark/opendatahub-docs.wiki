@@ -106,7 +106,7 @@ The TIC Web and the HGV System is usually in sync. However it can occur some dat
 ## Performance of the Availability Search
 The Performance of the availability search depends from the response times of the provider HGV & LTS.  
 General Recommendations:  
-Avoid performing Availability Searches over all Accommodations, especially the LTS System (has 10k Accommodations to check) takes a lot of time. The HGV System in this case produces better results because it makes use of a Cache (by passing parameter without mssids=true) but consider that it has a significantly lower amount of Accommodations to check.  
+Avoid performing Availability Searches over all Accommodations, especially the LTS System (has 10k Accommodations to check) takes a lot of time. The HGV System in this case produces better results because it makes use of a Cache (by passing parameter without usemsscache=true) but consider that it has a significantly lower amount of Accommodations to check.  
 Use Caching where it is possible.  
 Reduce the amount of Accommodations to check.  
 Request only what you are able to show as result (Example when a certain amount of Accommodations is requested and the probability of getting over 20 Online Bookable Results is high do not request LTS Availability)
