@@ -90,6 +90,10 @@ Information about specific Logic or Parameters used in the Content API can be fo
 ### Accommodation
 * [[Accommodation Workflow]] <br>
   Informations about the Accommodation base data, room data, availablity search etc..
+
+* [[Availability Search]] <br>
+  How does the Availabilitysearch for Accommodations work
+
 * [[Total count of lodging structures]] <br>
   How total count of lodging structures from LTS is composed
 
