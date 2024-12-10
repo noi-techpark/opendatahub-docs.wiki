@@ -47,6 +47,23 @@ Can only be used if the attribute chosen is an array:
 ### Step 3 - Insert the filter value
 After selecting the operator, you can input the value that you want to use as the filter criterion. This value can be a specific text, a number, a date, or any other relevant data depending on the selected attribute.
 
+## Filter by Date
+For date fields (eg. "Date start", "Date end", "Edited"), the format of the date should be in one of the format below. `yyyy` represents the year, `MM` represents the month and `dd` represents the day.
+
+- `yyyy.MM.dd` for specific day
+- `yyyy.MM`    for specific month
+- `yyyy`       for specific year
+
+#### Example of Filtering by Day
+<img width="1444" alt="FilterByDay" src="https://github.com/user-attachments/assets/d3de6b94-3c1e-430a-bfd5-0f688d71211f">
+
+#### Example of Filtering by Month
+<img width="1444" alt="FilterByMonth" src="https://github.com/user-attachments/assets/228199e1-2966-446e-a222-f862f6f13691">
+
+#### Example of Filtering by Year
+<img width="1437" alt="FilterByYear" src="https://github.com/user-attachments/assets/ad538f09-a7f0-4037-aa86-a2c094ffbe70">
+
+
 # Potential issues and challenges
 While using our filter and search functionalities, it's important to be aware of potential challenges and issues that you may encounter. Here are some common challenges:
 
