@@ -91,9 +91,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Accommodation Workflow]] <br>
   Informations about the Accommodation base data, room data, availablity search etc..
 
-* [[Total count of lodging structures]] <br>
-  How total count of lodging structures from LTS is composed
-
 ### ODHActivityPoi
 * [[ODHActivityPoi]] <br>
   Informations about how to use the ODHActivityPoi endpoint, how filters should be used etc..
@@ -136,4 +133,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[Who can modify Badges?|FAQ Who can modify Badges?]]  
 
-* [[How do Activities and Pois sync between TIC Web and ODH?|FAQ How do Activities and Pois sync between TIC Web and ODH?]]  
+* [[How do Activities and Pois sync between TIC Web and ODH?|FAQ How do Activities and Pois sync between TIC Web and ODH?]]  #
+
+* [[Total count of lodging structures]] How total count of lodging structures from LTS is composed
