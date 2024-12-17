@@ -16,7 +16,13 @@ Below, there is a box titled “Types”, click on “Add new”
 
 <img width="959" alt="noi_tag_2" src="https://github.com/user-attachments/assets/31b5090d-187b-4cbe-bd5e-8f8e4666b2cf">
 
-and select the type of the Tag, which usually is “technologyfields” or “customtagging”. 
+Select the type of the Tag, which provides additional classification for the tag beyond the “Valid for Entity” field. This helps further categorize tags for filtering and understanding their purpose. 
+
+For example:
+* Gastronomy Tags: Types might include cuisinecodes, facilitycodes, dishcodes, or gastronomycategory, distinguishing the context or application of the tags.
+* Event Tags: Types might include eventtopic, eventtag, or eventclassification, clarifying the nature of each tag within a broader category.
+
+This classification is especially useful when multiple datasets share similar tags but need further differentiation.
 
 <img width="959" alt="noi_tag_3" src="https://github.com/user-attachments/assets/2e41fe7f-2724-47f9-a4ac-e5b903ca2a52">
 
