@@ -1,7 +1,54 @@
-## GeoShapes Api
+## GeoShapes API
+[GeoShapes API Documentation](https://tourism.api.opendatahub.com/swagger/index.html#/Geo).
 
-https://tourism.api.opendatahub.com/swagger/index.html#/Geo
+The GeoShapes API provides geographic and administrative data for various entities, primarily in Italy. It can be used as a standalone API to retrieve geoshapes of entities in Europe or in combination with other API endpoints of the Open Data Hub to filter specific regions. 
+### Details
 
+#### Key Fields:
+
+- **ID (`id`)**: Unique identifier for the geographic entity.
+- **Name (`name`)**: Name of the entity in the local language.
+- **Alternative Name (`name_alternative`)**: Optional alternative name.
+- **Type (`type`)**: Administrative unit type in English (e.g., "municipality").
+- **Country (`country`)**: Two-letter country code (e.g., "IT").
+- **Abbreviation (`abbrev`)**: Shortened version of the name, if available (nullable).
+- **Administrative Codes**:
+  - **`code_rip`**: Italian macro-region code (nullable).
+  - **`code_reg`**: Italian region code (nullable).
+  - **`code_prov`**: Italian province code (nullable).
+  - **`code_cm`**: Italian metropolitan city code (nullable).
+  - **`code_uts`**: Italian territorial unit code (nullable).
+  - **`istatnumber`**: ISTAT statistical code for the entity (nullable).
+- **Geometry (`geometry`)**: PostGIS multipolygon with EPSG:4326 projection.
+- **Shape Length (`shape_leng`)**: Length of the polygon boundary (optional).
+- **Shape Area (`shape_area`)**: Area of the polygon (optional).
+
+#### Additional Metadata:
+
+- **Source (`source`)**: Indicates the origin of the data (e.g., "istat").
+- **License Info (`licenseinfo`)**: JSON structure containing licensing information:
+- **Meta (`_meta`)**: Contains metadata about the entity:
+
+---
+
+#### Coordinate System
+
+The primary coordinate system for the API's geographic data is **EPSG:4326**, representing latitude and longitude in the WGS84 datum. This ensures compatibility with most geospatial tools.
+
+---
+
+### Usage
+
+The API can be used directly to retrieve the boundaries of different entities. 
+
+Alternatively, the data can be used with other endpoints of the Open Data Hub, where users can pass it as the parameter `polygon` in the form of `Country.Type.Id` or `Country.Type.Name`.
+
+For example, to get all webcams located in Switzerland, the following API call can be used:
+```
+https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=ch.state.Switzerland&removenullvalues=false
+```
+
+More information on how to use the polygon filter can be found in the [Polygon Filter Functionality Documentation](https://github.com/noi-techpark/odh-docs/wiki/Geosorting-and-Locationfilter-usage#polygon-filter-functionality).
 ## GeoConverter Api
 
 https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter
