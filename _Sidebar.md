@@ -20,4 +20,4 @@
 
 
 ## Official Documentation
-[Open Data Hub - Official Documentation :link:](https://docs.opendatahub.bz.it/en/latest/) 
+[Open Data Hub - Official Documentation :link:](https://docs.opendatahub.com/en/latest/) 
