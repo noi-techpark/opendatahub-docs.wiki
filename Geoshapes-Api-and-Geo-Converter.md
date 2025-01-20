@@ -49,6 +49,34 @@ https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polyg
 ```
 
 More information on how to use the polygon filter can be found in the [Polygon Filter Functionality Documentation](https://github.com/noi-techpark/odh-docs/wiki/Geosorting-and-Locationfilter-usage#polygon-filter-functionality).
-## GeoConverter Api
 
-https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter
+
+
+
+
+## GeoConverter API
+[GeoConverter API Documentation](https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter).
+
+The GeoConverter API converts **KML** and **GPX** files to **GeoJSON** format.
+
+### Endpoints
+
+#### Convert KML to GeoJSON
+
+- **GET** `/v1/GeoConverter/KmlToGeoJson`: Converts a KML file from a URL.
+- **POST** `/v1/GeoConverter/KmlToGeoJson`: Converts a KML file provided in the request body.
+
+#### Convert GPX to GeoJSON
+
+- **GET** `/v1/GeoConverter/GpxToGeoJson`: Converts a GPX file from a URL.
+- **POST** `/v1/GeoConverter/GpxToGeoJson`: Converts a GPX file provided in the request body.
+
+### Example
+
+#### Convert KML from URL
+
+```http
+GET /v1/GeoConverter/KmlToGeoJson?url=https://example.com/myfile.kml
+```
+
+For more details, visit the Swagger:  [GeoConverter API Documentation](https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter).
