@@ -1,5 +1,5 @@
 - Project website
-https://opendatahub.bz.it
+https://opendatahub.com
 
 - Documentation
 https://opendatahub.readthedocs.io/en/latest/index.html
@@ -11,7 +11,7 @@ https://opendatahub.readthedocs.io/en/latest/howto.html
 https://opendatahub.readthedocs.io/en/latest/faq.html
 
 - Issue tracker
-https://issues.opendatahub.bz.it
+https://issues.opendatahub.com
 
 - Main NOI Techpark repo
 https://github.com/noi-techpark
