@@ -1,5 +1,5 @@
 # Introduction
-This wiki is the place for additional information alongside the [Open Data Hub - Official Documentation :link: ](https://docs.opendatahub.bz.it/en/latest/) and does not in any case replace the Official Documentation, but might contain some more specific information on single datasets, data records, API troubleshooting and FAQs.
+This wiki is the place for additional information alongside the [Open Data Hub - Official Documentation :link: ](https://docs.opendatahub.com/en/latest/) and does not in any case replace the Official Documentation, but might contain some more specific information on single datasets, data records, API troubleshooting and FAQs.
 
 More in details, in the wiki you can find:
 
