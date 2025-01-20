@@ -79,4 +79,4 @@ The GeoConverter API converts **KML** and **GPX** files to **GeoJSON** format.
 GET /v1/GeoConverter/KmlToGeoJson?url=https://example.com/myfile.kml
 ```
 
-For more details, visit the Swagger:  [GeoConverter API Documentation](https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter).
+Visit the Swagger to test it in action:  [GeoConverter API Documentation](https://tourism.api.opendatahub.com/swagger/index.html#/GeoConverter).
