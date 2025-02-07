@@ -10,11 +10,32 @@
      "Reduced": false,
      "LastUpdate": "2024-08-22T14:16:20.3124948+00:00",
      "UpdateInfo": {
-     "UpdatedBy": "12457845",
-     "UpdateSource": "https://example.com/"
-}
+          "UpdatedBy": "12457845",
+          "UpdateSource": "https://example.com/"
+          "UpdateHistory": 
+           [
+              { 
+                "UpdatedBy":"12457845",
+                "UpdateSource":"https://example.com/",
+                "LastUpdate":"2024-08-22T14:16:20.3124948+00:00"
+              },
+              { 
+                "UpdatedBy":"ABCDEFGAH",
+                "UpdateSource":"https://newexample.com/",
+                "LastUpdate":"2024-08-20T10:25:20.3124948+00:00"
+              },
+
+           ]
+     }
 }
 ```
+The `_Meta` section contains general Infos about the dataset.  
+
+`Type` The Type of the data ()  
+`Source` The Source of the data    
+`Reduced` Is this data reduced    
+`LastUpdate` The date when this data was last `saved`/`imported` by Open Data Hub    
+`Id` Unique identifier of the data  
 
 ## LicenseInfo
 
