@@ -20,8 +20,8 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Dataset Type]]  
   What is the Dataset Type in the Content api
 
-* [[Common Structures (_Meta, LicenseInfo ...)]]  
-  Common structures all datasets offers
+* [[Common Structures]]  
+  Common structures (_Meta, LicenseInfo ...) all datasets offers
 
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
   How to use the custom filtering/sorting ODH Tourism api offers
