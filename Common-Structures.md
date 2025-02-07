@@ -1,3 +1,5 @@
+# _Meta, LicenseInfo, GpsInfo
+
 ## _Meta
 
 ```json
@@ -23,3 +25,8 @@ See [LicenseInfo](https://github.com/noi-techpark/odh-docs/wiki/Which-license-ha
 `_Meta.LastUpdate` indicates when the data was last imported/saved  
 `LastChange` indicates when the data had a real change registered
 
+## GpsInfo
+
+## Source
+
+## AdditionalProperties
