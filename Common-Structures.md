@@ -31,7 +31,7 @@
 ```
 The `_Meta` section contains general Infos about the dataset.  
 
-`Type` The Type of the data ()  
+`Type` The Type of the data (see https://github.com/noi-techpark/odh-docs/wiki/Dataset-Type)  
 `Source` The Source of the data    
 `Reduced` Is this data reduced    
 `LastUpdate` The date when this data was last `saved`/`imported` by Open Data Hub    
