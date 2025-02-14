@@ -8,15 +8,14 @@ However the User needs the right Permissions to perform this.
 The route to push data is a POST Method
 `https://tourism.importer.opendatahub.com/CustomDataPush/{type}/{publisher}`  
   
-{type}  
+**type**  
 As type we can pass a valid Open Data Hub Content Api Type see here [Type](https://github.com/noi-techpark/odh-docs/wiki/Dataset-Type#how-to-get-all-available-types)  
   
-{publisher}  
+**publisher**  
 And a valid Publisher has to be added 
 `https://tourism.api.opendatahub.com/v1/Distinct?type=publisher&fields=Id&getasarray=true`
   
-{Filling the Ids as Body}
-  
+**Filling the Ids as Body**    
 The Idlist has to be added in the POST Body as Json  
 Format: 
 `
