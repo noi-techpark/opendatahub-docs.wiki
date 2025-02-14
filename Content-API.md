@@ -59,6 +59,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Getting Data as JsonLD / schema.org]]  
   How to get Data in in modelled in schema.org Format as JsonLD
 
+* [[Push data to Publisher]]  
+  How to Push multiple data to a specific Publisher
+
 * [[License status: How much CC0 data is in ODH Tourism]]  
   Overview on how many records contain CC0 data in the ODH
 
