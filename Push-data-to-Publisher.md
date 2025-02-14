@@ -84,3 +84,8 @@ We get a complete Result with all Informations inside.
 ## Additional Information
 The service surely can take long time if we push hundreds of Ids, so it is better to split up the Id list in reasonable chunks to avoid HTTP Timeouts.
 
+## Future Improvements
+A parameter to the api could be added that returns the Data already in this format  
+`[
+"id1","id2","id3"
+]`
