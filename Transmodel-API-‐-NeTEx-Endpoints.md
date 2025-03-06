@@ -13,7 +13,11 @@ The API is part of the **MaaS4Italy** initiative and is integrated with the **Op
 - **Method**: `GET`
 - **Description**: Returns a partial NeTEx export focused on parking-related data. This includes parking facilities, locations, capacities, and relevant metadata.
 
-### 3. **/netex/sharing**
+### 3. **/netex/flights**
+- **Method**: `GET`
+- **Description**: Returns flight data in NeTEx format.
+
+### 4. **/netex/sharing**
 - **Method**: `GET`
 - **Description**: Provides a NeTEx export that focuses on sharing services, such as bike or car-sharing stations. It includes details like station locations, available vehicles, and operator information.
 
