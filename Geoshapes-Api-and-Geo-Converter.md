@@ -8,9 +8,14 @@ The GeoShapes API provides geographic and administrative data for various entiti
 
 - **ID (`id`)**: Unique identifier for the geographic entity.
 - **Name (`name`)**: Name of the entity in the local language.
-- **Alternative Name (`name_alternative`)**: Optional alternative name.
 - **Type (`type`)**: Administrative unit type in English (e.g., "municipality").
 - **Country (`country`)**: Two-letter country code (e.g., "IT").
+- **Source (`source`)**: Source of the shape data.
+- **Srid (`srid`)**: Spatial Reference Identifier, currently 3 Srids supported, EPSG:4326, EPSG:32632, EPSG:3857.
+- **Geometry (`geometry`)**: PostGIS Geometry field.
+
+This Additional Information is stored into the `Mapping Column`
+- **Alternative Name (`name_alternative`)**: Optional alternative name.
 - **Abbreviation (`abbrev`)**: Shortened version of the name, if available (nullable).
 - **Administrative Codes**:
   - **`code_rip`**: Italian macro-region code (nullable).
@@ -19,7 +24,6 @@ The GeoShapes API provides geographic and administrative data for various entiti
   - **`code_cm`**: Italian metropolitan city code (nullable).
   - **`code_uts`**: Italian territorial unit code (nullable).
   - **`istatnumber`**: ISTAT statistical code for the entity (nullable).
-- **Geometry (`geometry`)**: PostGIS multipolygon with EPSG:4326 projection.
 - **Shape Length (`shape_leng`)**: Length of the polygon boundary (optional).
 - **Shape Area (`shape_area`)**: Area of the polygon (optional).
 
@@ -35,15 +39,28 @@ The GeoShapes API provides geographic and administrative data for various entiti
 
 The primary coordinate system for the API's geographic data is **EPSG:4326**, representing latitude and longitude in the WGS84 datum. This ensures compatibility with most geospatial tools.
 
+By passing the parameter `srid` the desired coordinate system is returned:
+EPSG:4326/WGS84 (standard)
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=4326` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=wgs84`  
+EPSG:32632
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=32632`  
+EPSG:3857/Mercator
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=3857` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=mercator` 
+
+
 ---
 
 ### Usage
 
 The API can be used directly to retrieve the boundaries of different entities. 
 
-Alternatively, the data can be used with other endpoints of the Open Data Hub, where users can pass it as the parameter `polygon` in the form of `Country.Type.Id` or `Country.Type.Name`.
+Alternatively, the data can be used with other endpoints of the Open Data Hub, where users can pass it as the parameter `polygon` in the form of `Id` or (Compatibility reasons) `Country.Type.Id` or `Country.Type.Name`.
 
 For example, to get all webcams located in Switzerland, the following API call can be used:
+```
+https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=Switzerland&removenullvalues=false
+```
+OR
 ```
 https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=ch.state.Switzerland&removenullvalues=false
 ```
