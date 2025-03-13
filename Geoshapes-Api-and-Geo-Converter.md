@@ -14,24 +14,26 @@ The GeoShapes API provides geographic and administrative data for various entiti
 - **Srid (`srid`)**: Spatial Reference Identifier, currently 3 Srids supported, EPSG:4326, EPSG:32632, EPSG:3857.
 - **Geometry (`geometry`)**: PostGIS Geometry field.
 
-This Additional Information is stored into the `Mapping Column`
-- **Alternative Name (`name_alternative`)**: Optional alternative name.
-- **Abbreviation (`abbrev`)**: Shortened version of the name, if available (nullable).
-- **Administrative Codes**:
-  - **`code_rip`**: Italian macro-region code (nullable).
-  - **`code_reg`**: Italian region code (nullable).
-  - **`code_prov`**: Italian province code (nullable).
-  - **`code_cm`**: Italian metropolitan city code (nullable).
-  - **`code_uts`**: Italian territorial unit code (nullable).
-  - **`istatnumber`**: ISTAT statistical code for the entity (nullable).
-- **Shape Length (`shape_leng`)**: Length of the polygon boundary (optional).
-- **Shape Area (`shape_area`)**: Area of the polygon (optional).
-
 #### Additional Metadata:
 
 - **Source (`source`)**: Indicates the origin of the data (e.g., "istat").
 - **License Info (`licenseinfo`)**: JSON structure containing licensing information:
 - **Meta (`_meta`)**: Contains metadata about the entity:
+
+#### Additional Information:
+
+This Additional Information is stored into the `Mapping Column`
+- Alternative Name (`name_alternative`): Optional alternative name.
+- Abbreviation (`abbrev`): Shortened version of the name, if available (nullable).
+- Shape Length (`shape_leng`): Length of the polygon boundary (optional).
+- Shape Area (`shape_area`): Area of the polygon (optional).- Administrative Codes:
+  - `code_rip`: Italian macro-region code (nullable).
+  - `code_reg`: Italian region code (nullable).
+  - `code_prov`: Italian province code (nullable).
+  - `code_cm`: Italian metropolitan city code (nullable).
+  - `code_uts`: Italian territorial unit code (nullable).
+  - `istatnumber`: ISTAT statistical code for the entity (nullable).
+  
 
 ---
 
@@ -39,13 +41,19 @@ This Additional Information is stored into the `Mapping Column`
 
 The primary coordinate system for the API's geographic data is **EPSG:4326**, representing latitude and longitude in the WGS84 datum. This ensures compatibility with most geospatial tools.
 
-By passing the parameter `srid` the desired coordinate system is returned:
-EPSG:4326/WGS84 (standard)
-`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=4326` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=wgs84`  
-EPSG:32632
+By passing the parameter `srid` the desired coordinate system is returned:  
+  
+### EPSG:4326/WGS84 (standard)
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat` OR  
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=4326` OR  
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=wgs84`  
+  
+### EPSG:32632
 `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=32632`  
-EPSG:3857/Mercator
-`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=3857` OR `https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=mercator` 
+  
+### EPSG:3857/Mercator
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=3857` OR  
+`https://tourism.api.opendatahub.com/v1/GeoShape/3014_istat?srid=mercator` 
 
 
 ---
@@ -58,11 +66,11 @@ Alternatively, the data can be used with other endpoints of the Open Data Hub, w
 
 For example, to get all webcams located in Switzerland, the following API call can be used:
 ```
-https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=Switzerland&removenullvalues=false
-```
-OR
-```
 https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=ch.state.Switzerland&removenullvalues=false
+```
+OR By using its ID (8032_swisstopo)
+```
+https://tourism.api.opendatahub.com/v1/WebcamInfo?pagenumber=1&pagesize=10&polygon=8032_swisstopo&removenullvalues=false
 ```
 
 More information on how to use the polygon filter can be found in the [Polygon Filter Functionality Documentation](https://github.com/noi-techpark/odh-docs/wiki/Geosorting-and-Locationfilter-usage#polygon-filter-functionality).
