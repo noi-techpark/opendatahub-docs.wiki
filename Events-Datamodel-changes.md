@@ -11,8 +11,9 @@ Some fields where removed, which are not used anymore
 * `EventDate.[].GpsNorth`
 * `EventPrices`
 * `EventBenefit`
-EventCrossSelling
-EventDescAdditional
+* `EventCrossSelling`
+* `EventDescAdditional`
+* `EventOperationScheduleOverview`
 
 ## Deprecated Fields
 
@@ -26,6 +27,9 @@ EventDescAdditional
 * `EventAdditionalInfos.language.WhatToBring`
 * `EventAdditionalInfos.language.MeetingPoint`
 * `EventAdditionalInfos.language.Registration`
+* `EventAdditionalInfos.language.Location`
+* `EventAdditionalInfos.language.ServiceDescription`
+* `EventAdditionalInfos.language.CancellationModality`
 * `newfield`
 * `newfield`
 
