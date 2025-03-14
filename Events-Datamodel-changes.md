@@ -52,6 +52,8 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 
 ## Special Logic
 
+### Date Range Synced
+
 ### Publisher Resorting
-To have the Publisher IDM ''
+To have the Publisher IDM 'C9475CF585664B2887DE543481182A2D' on first position in EventPublisher a special sort is implemented
 
