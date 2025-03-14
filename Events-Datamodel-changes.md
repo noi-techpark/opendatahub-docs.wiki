@@ -13,10 +13,10 @@ Some fields where removed, which are not used anymore
 * `EventDate.[].GpsNorth` not used anymore
 * `EventPrices` use EventVariants
 * `EventBenefit` not used anymore
-* `EventCrossSelling`
-* `EventDescAdditional`
-* `EventOperationScheduleOverview`
-* `NextBeginDate` unneded can be calculated out of 
+* `EventCrossSelling` not used anymore
+* `EventDescAdditional` not used anymore
+* `EventOperationScheduleOverview` not used anymore
+* `NextBeginDate` unneded can be calculated out of EventDates / EventDatesBegin
 
 ## Deprecated Fields
 
