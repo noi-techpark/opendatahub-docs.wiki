@@ -9,8 +9,11 @@ Some fields where removed, which are not used anymore
 * `GrpEvent` not used anymore
 * `LTSTags` not used anymore will be included in Tags (type _eventcategory_)
 * `Hashtag` not used anymore will be included in Tags (type _eventtag_)
-* `EventDate.[].GpsEast` not used anymore
-* `EventDate.[].GpsNorth` not used anymore
+* `EventDate`
+  * `GpsEast` not used anymore
+  * `GpsNorth` not used anymore
+  * `InscriptionTill` not used anymore
+  * `EventDateAdditionalTime` not used anymore
 * `EventPrices` use EventVariants
 * `EventBenefit` not used anymore
 * `EventCrossSelling` not used anymore
@@ -33,18 +36,31 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 * `Ticket` Obsolete, use EventProperty.TicketRequired
 * `SignOn` Obsolete, use EventProperty.RegistrationRequired
 * `OrgRID` Obsolete, use EventProperty.EventOrganizerId
+* `EventAdditionalInfos`
+   * `Mplace` obsolete use Meetingpoint
+   * `Reg` obsolete use Registration
 
 ## New Fields
 
 * `EventUrls` Includes BookingUrls (type _bookingUrl_), Includes UrlAlias(type _urlAlias_), Includes Urls (type _urls_)
-* `EventAdditionalInfos.language.WhatToBring`
-* `EventAdditionalInfos.language.MeetingPoint`
-* `EventAdditionalInfos.language.Registration`
-* `EventAdditionalInfos.language.Location`
-* `EventAdditionalInfos.language.ServiceDescription`
-* `EventAdditionalInfos.language.CancellationModality`
+* `EventAdditionalInfos`
+   * `WhatToBring`
+   * `MeetingPoint`
+   * `Registration`
+   * `Location`
+   * `ServiceDescription`
+   * `CancellationModality`
+* `EventDate`
+   * `EventVariantIDs`
+   * `EventCalculatedDays`
+   * `EventDateTicketInfo`
+   * `EventDateOpeningInfo`
+   * `EventCalculatedDay`
+      * `SoldOut`
+      * `EventCalculatedDay`
 * `EventProperty`
 * `EventVariants`
+* `EventDate`
 
 ## Changes
 
