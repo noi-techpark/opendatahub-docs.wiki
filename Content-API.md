@@ -104,10 +104,13 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Filter ODHActivityPoi by Tags]] <br>
   Informations about how to use the new tagfilter for ODHActivityPois which offers more possibilities to filter..
 
+### Migration Guides
+
 * [[Endpoint Migration Guide]] <br>
   Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
 
-
+* [[Events Datamodel changes]] <br>
+  Changes in the Event Datamodel by using the new LTS Interface
 
 ## Frequently asked questions
 
