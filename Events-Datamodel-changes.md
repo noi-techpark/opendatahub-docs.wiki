@@ -7,6 +7,8 @@ Some fields where removed, which are not used anymore
 * `PayMet` not used anymore
 * `Type` not used anymore
 * `GrpEvent` not used anymore
+* `LTSTags` not used anymore will be included in Tags (type _eventcategory_)
+* `Hashtag` not used anymore will be included in Tags (type _eventtag_)
 * `EventDate.[].GpsEast` not used anymore
 * `EventDate.[].GpsNorth` not used anymore
 * `EventPrices` use EventVariants
@@ -14,16 +16,23 @@ Some fields where removed, which are not used anymore
 * `EventCrossSelling`
 * `EventDescAdditional`
 * `EventOperationScheduleOverview`
+* `NextBeginDate` unneded can be calculated out of 
 
 ## Deprecated Fields
 
 Deprecated fields are there for Compatibility reasons will be removed after a certain period
 
-* EventCalculatedDay
-* EventPrice
-* ODHTags
-* OdhActive
+* `EventCalculatedDay`
+* `EventPrice` Obsolete, use EventVariants
+* `ODHTags` will be deprecated soon, switch to `Tags`
+* `OdhActive`not used anymore, please use `PublishedOn`
 * `EventBooking` the properties `BookableTo, BookableFrom, AccommodationAssignment` are not provided anymore, the Booking Urls can be found in EventUrls (type _bookingUrl_) 
+* `ClassificationRID` will be included in Tags (type _eventclassification_)
+* `Topics` / `TopicRids` will be included in Tags (type _eventcategory_)
+* `Gpstype`,`Latitude`,`Longitude`,`Altitude`,`AltitudeUnitofMeasure` on Root level are deprecated use `GpsInfo`
+* `Ticket` Obsolete, use EventProperty.TicketRequired
+* `SignOn` Obsolete, use EventProperty.RegistrationRequired
+* `OrgRID` Obsolete, use EventProperty.EventOrganizerId
 
 ## New Fields
 
@@ -35,8 +44,6 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 * `EventAdditionalInfos.language.ServiceDescription`
 * `EventAdditionalInfos.language.CancellationModality`
 * `EventProperty`
-* `EventVariants`
-* `EventVariants`
 * `EventVariants`
 
 ## Changes
