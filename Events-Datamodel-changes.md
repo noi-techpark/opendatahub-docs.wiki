@@ -52,12 +52,15 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
    * `CancellationModality`
 * `EventDate`
    * `EventVariantIDs`
-   * `EventCalculatedDays`
+   * `EventCalculatedDays` Representation of EventCalculatedDay (deprecated) as List
    * `EventDateTicketInfo`
+   * `IsCancelled`
    * `EventDateOpeningInfo`
    * `EventCalculatedDay`
       * `SoldOut`
-      * `EventCalculatedDay`
+      * `AvailabilityLow`
+      * `AvailabilityCalculatedValue`
+      * `EventDateCalculatedDayVariant`
 * `EventProperty`
 * `EventVariants`
 * `EventDate`
