@@ -25,7 +25,8 @@ Some fields where removed, which are not used anymore
 
 Deprecated fields are there for Compatibility reasons will be removed after a certain period
 
-* `EventCalculatedDay`
+* `EventDate`
+   * `EventCalculatedDay` is replaced by EventCalculatedDays
 * `EventPrice` Obsolete, use EventVariants
 * `ODHTags` will be deprecated soon, switch to `Tags`
 * `OdhActive`not used anymore, please use `PublishedOn`
@@ -43,14 +44,14 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 ## New Fields
 
 * `EventUrls` Includes BookingUrls (type _bookingUrl_), Includes UrlAlias(type _urlAlias_), Includes Urls (type _urls_)
-* `EventAdditionalInfos`
+* `EventAdditionalInfos`  Includes new Text Information like ServiceDescription, CancellationModality, WhatToBring etc...
    * `WhatToBring`
    * `MeetingPoint`
    * `Registration`
    * `Location`
    * `ServiceDescription`
    * `CancellationModality`
-* `EventDate`
+* `EventDate` Represents the EventDate LTS Datamodel of the new Interface
    * `EventVariantIDs`
    * `EventCalculatedDays` Representation of EventCalculatedDay (deprecated) as List
    * `EventDateTicketInfo`
@@ -61,9 +62,8 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
       * `AvailabilityLow`
       * `AvailabilityCalculatedValue`
       * `EventDateCalculatedDayVariant`
-* `EventProperty`
-* `EventVariants`
-* `EventDate`
+* `EventProperty` Contains EventClassificationId, RegistrationRequired, EventOrganizerId, TicketRequired, IncludedInSuedtirolGuestPass Properties
+* `EventVariants` New Datamodel from LTS Api which contains the pricing modalities
 
 ## Changes
 
@@ -72,6 +72,7 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 ## Special Logic
 
 ### Date Range Synced
+The api tries to sync all EventDates from 6 Months before the Sync Date up to 1 year after the Sync Date
 
 ### Publisher Resorting
 To have the Publisher IDM 'C9475CF585664B2887DE543481182A2D' on first position in EventPublisher a special sort is implemented
