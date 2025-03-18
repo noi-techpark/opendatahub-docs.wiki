@@ -185,12 +185,10 @@ Request with passed 100 Ids
 #### LCS
 
 LCS offers caching by default. If the same request is done in a certain time period the response is served by the LCS Cache, and therefore has a faster response time.
-LCS Offers the possibility to not send any IDs, in this case LCS checks all Accommodations in South Tyrol.
+LCS offers the possibility to do a request without passing Accommodation IDs, in this case LCS checks all Accommodations in South Tyrol.
+So the parameter "uselcscache=true" has only sense when using it on an Availability check over the whole Accommodations, at the moment all it does is to omit the Accommodation IDs loading and filling the IDs into the request. 
 
-So the parameter "uselcscache=true" does only 
-
-
-
+No significant performance optimizations noticed.
 
 # FAQ:
 
