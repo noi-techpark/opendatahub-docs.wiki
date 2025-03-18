@@ -111,6 +111,12 @@ Use Caching where it is possible.
 Reduce the amount of Accommodations to check.  
 Request only what you are able to show as result (Example when a certain amount of Accommodations is requested and the probability of getting over 20 Online Bookable Results is high do not request LTS Availability)
 
+## The AccommodationAvailable Endpoint
+
+
+
+
+
 # FAQ:
 
 ### When is an Accommodation available on HGV/Booking Suedtirol  
