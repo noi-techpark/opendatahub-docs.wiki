@@ -117,22 +117,31 @@ Request only what you are able to show as result (Example when a certain amount 
 
 #### MSS (HGV)
 
+The Ids are directly passed to MSS and the Plain Resultset is returned.
+If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the passed IDs. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.
+
 #### LCS (LTS)
 
+The Ids are directly passed to LCS and the Plain Resultset is returned. The parameter `uselcscache=true` has no affections in this modality.
 
 ### Using the Locfilter
 
 #### MSS (HGV)
+Opendatahub queries the DB and filters by the given location filter (By default, publisher idm-marketplace, only active accommodations and only bookable Accommodations are filtered) then all Ids are directly passed to MSS and the Plain Resultset is returned.
+If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the result of the IDs with the given location filter. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.
 
 #### LCS (LTS)
-
-By default accommodations are filtered with publisher "idm-marketplace"
+Opendatahub queries the DB and filters by the given location filter (By default, publisher idm-marketplace and only active accommodations are filtered) then all Ids are directly passed to LCS and the Plain Resultset is returned. The parameter `uselcscache=true` has no affections in this modality.
 
 ### Search over all Accommodations
 
 #### MSS (HGV)
+Opendatahub uses a cached Bookable Ids Resultset (By default is is filtered by publisher idm-marketplace, only active and only bookable Accommodations), all Ids are directly passed to MSS and the Plain Resultset is returned.   
+If `usemsscache=true` is used no IDs are loaded the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is plain returned. In this case the response can also contain not active / not publishedon idm-marketplace or even unknown Accommodation IDs and has to be checked on client side. The best performance if a search is done over all Accommodations is by using this MSS Caching mechanism.
 
 #### LCS (LTS)
+Opendatahub uses a cached Ids Resultset (By default is is filtered by publisher idm-marketplace, only active Accommodations), all Ids are directly passed to LCS and the Plain Resultset is returned.  
+If `uselcscache=true` is used no IDs are loaded and passed to the LCS, so the LCS Resultset over all Accommodations (which is potentially cached) is used and the resultset is plain returned. In this case the response can also contain not active / not publishedon idm-marketplace and has to be checked on client side. The best performance if a search is done over all Accommodations is by using this LCS Caching mechanism.
 
 
 # FAQ:
