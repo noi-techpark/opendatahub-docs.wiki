@@ -118,7 +118,8 @@ Request only what you are able to show as result (Example when a certain amount 
 #### MSS (HGV)
 
 The Ids are directly passed to MSS and the Plain Resultset is returned.
-If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the passed IDs. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.
+If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the passed IDs. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.  
+If no parameter `usemsscache` is provided, the query is done without the usage of MSS Caching.
 
 #### LCS (LTS)
 
@@ -128,7 +129,8 @@ The Ids are directly passed to LCS and the Plain Resultset is returned. The para
 
 #### MSS (HGV)
 Opendatahub queries the DB and filters by the given location filter (By default, publisher idm-marketplace, only active accommodations and only bookable Accommodations are filtered) then all Ids are directly passed to MSS and the Plain Resultset is returned.
-If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the result of the IDs with the given location filter. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.
+If `usemsscache=true` is used the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is filtered by the result of the IDs with the given location filter. If a very high number of IDs (>2500) is requested, the use of the cache may speed up the query.  
+Since Open Data Hub does not know about the amount of IDs the query produced and no parameter `usemsscache` is provided, the query is done without the usage of MSS Caching.
 
 #### LCS (LTS)
 Opendatahub queries the DB and filters by the given location filter (By default, publisher idm-marketplace and only active accommodations are filtered) then all Ids are directly passed to LCS and the Plain Resultset is returned. The parameter `uselcscache=true` has no affections in this modality.
@@ -136,12 +138,58 @@ Opendatahub queries the DB and filters by the given location filter (By default,
 ### Search over all Accommodations
 
 #### MSS (HGV)
-Opendatahub uses a cached Bookable Ids Resultset (By default is is filtered by publisher idm-marketplace, only active and only bookable Accommodations), all Ids are directly passed to MSS and the Plain Resultset is returned.   
+If `usemsscache=false` is used, Opendatahub uses a cached Bookable Ids Resultset (By default is is filtered by publisher idm-marketplace, only active and only bookable Accommodations), all Ids are directly passed to MSS and the Plain Resultset is returned.   
 If `usemsscache=true` is used no IDs are loaded the MSS Resultset over all Accommodations (which is potentially cached) is used and the resultset is plain returned. In this case the response can also contain not active / not publishedon idm-marketplace or even unknown Accommodation IDs and has to be checked on client side. The best performance if a search is done over all Accommodations is by using this MSS Caching mechanism.
+If no parameter `usemsscache`is passed Open Data Hub** in this case uses the cached MSS Strategy**.
+
 
 #### LCS (LTS)
 Opendatahub uses a cached Ids Resultset (By default is is filtered by publisher idm-marketplace, only active Accommodations), all Ids are directly passed to LCS and the Plain Resultset is returned.  
 If `uselcscache=true` is used no IDs are loaded and passed to the LCS, so the LCS Resultset over all Accommodations (which is potentially cached) is used and the resultset is plain returned. In this case the response can also contain not active / not publishedon idm-marketplace and has to be checked on client side. The best performance if a search is done over all Accommodations is by using this LCS Caching mechanism.
+
+### Recap Caching Features of MSS and LCS
+
+#### MSS
+
+Caching is only available if the request is done over all Accommodations. If a similar Request was done in a certain time period before, The request is served by the MSS Cache and the response time is significantely lower.
+
+Request over all Accommodations
+
+| bokfilter | type | cache parameter | test1 | test2 | test3 | test4 | test5 | test6 | median | strategy |
+| --------- | ---- | --------------- | ----- | ----- | ----- | ----- | ----- | ----- | ------ | -------- |
+| mss | without ids | null | 2,67 | 0,987 | 0,933 | 0,885 | 1,02 | 1,01 | 0,9985 | mss caching used |
+| mss | without ids | cache false | 2,54 | 2,62 | 2,5 | 2,56 | 2,63 | 2,53 | 2,55 | mss caching disabled |
+| mss | without ids | cache true | 2,51 | 0,925 | 0,976 | 0,979 | 0,978 | 0,953 | 0,977 | mss caching used |
+
+Request with a Locationfilter of about 3300 Accommodations
+| bokfilter | type | cache parameter | test1 | test2 | test3 | test4 | test5 | test6 | median | strategy |
+| --------- | ---- | --------------- | ----- | ----- | ----- | ----- | ----- | ----- | ------ | -------- |
+| mss | 3260 ids | null | 2,19 | 1,96 | 1,84 | 1,85 | 1,92 | 2,01 | 1,94 | mss caching NOT used |
+| mss | locfilter (more regs   3260) | cache false | 1,88 | 1,89 | 1,95 | 2,08 | 1,99 | 2,03 | 1,97 | mss caching disabled |
+| mss | locfilter (more regs   3260) | cache true | 1,61 | 1,45 | 1,28 | 1,38 | 1,3 | 1,32 | 1,35 | mss caching used |
+
+Request with passed 1000 Ids
+| bokfilter | type | cache parameter | test1 | test2 | test3 | test4 | test5 | test6 | median | strategy |
+| --------- | ---- | --------------- | ----- | ----- | ----- | ----- | ----- | ----- | ------ | -------- |
+| mss | locfilter (Gröden   1150) | cache null | 1,32 | 1,43 | 1,24 | 1,29 | 1,29 | 1,27 | 1,29| mss caching NOT  used |
+| mss | locfilter (Gröden   1150) | cache false | 1,39 | 1,29 | 1,22 | 1,31 | 1,33 | 1,33 | 1,32| mss caching disabled |
+| mss | locfilter (Gröden   1150) | cache true | 1,06 | 1,14 | 1,05 | 0,992 | 0,995 | 1,06 | 1,055| mss caching used |
+
+Request with passed 100 Ids
+| bokfilter | type | cache parameter | test1 | test2 | test3 | test4 | test5 | test6 | median | strategy |
+| --------- | ---- | --------------- | ----- | ----- | ----- | ----- | ----- | ----- | ------ | -------- |
+| mss | idlist (100 random) | null | 0,442 | 0,37 | 0,312 | 0,358 | 0,34 | 0,325 | 0,349 | mss caching NOT used |
+| mss | idlist (100 random) | cache false | 0,4 | 0,36 | 0,305 | 0,395 | 0,302 | 0,322 | 0,341 | mss caching disabled |
+| mss | idlist (100 random) | cache true | 2,41 | 0,774 | 0,784 | 0,793 | 0,922 | 0,784 | 0,7885 | mss caching used |
+
+#### LCS
+
+LCS offers caching by default. If the same request is done in a certain time period the response is served by the LCS Cache, and therefore has a faster response time.
+LCS Offers the possibility to not send any IDs, in this case LCS checks all Accommodations in South Tyrol.
+
+So the parameter "uselcscache=true" does only 
+
+
 
 
 # FAQ:
@@ -208,3 +256,4 @@ ODH represents all valid combinations in the object `CheapestOfferDetail`
               "Price": 626
             }
 ```
+
