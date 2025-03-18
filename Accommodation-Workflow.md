@@ -111,10 +111,28 @@ Use Caching where it is possible.
 Reduce the amount of Accommodations to check.  
 Request only what you are able to show as result (Example when a certain amount of Accommodations is requested and the probability of getting over 20 Online Bookable Results is high do not request LTS Availability)
 
-## The AccommodationAvailable Endpoint
+## The AccommodationAvailable Endpoint (POST)
+
+### Passing IDs in the Body 
+
+#### MSS (HGV)
+
+#### LCS (LTS)
 
 
+### Using the Locfilter
 
+#### MSS (HGV)
+
+#### LCS (LTS)
+
+By default accommodations are filtered with publisher "idm-marketplace"
+
+### Search over all Accommodations
+
+#### MSS (HGV)
+
+#### LCS (LTS)
 
 
 # FAQ:
