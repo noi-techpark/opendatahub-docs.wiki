@@ -43,27 +43,63 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 
 ## New Fields
 
-* `EventUrls` Includes BookingUrls (type _bookingUrl_), Includes UrlAlias(type _urlAlias_), Includes Urls (type _urls_)
-* `EventAdditionalInfos`  Includes new Text Information like ServiceDescription, CancellationModality, WhatToBring etc...
-   * `WhatToBring`
-   * `MeetingPoint`
-   * `Registration`
-   * `Location`
-   * `ServiceDescription`
-   * `CancellationModality`
-* `EventDate` Represents the EventDate LTS Datamodel of the new Interface
-   * `EventVariantIDs`
+* `EventUrls` **Array** Includes BookingUrls (type _bookingUrl_), Includes UrlAlias(type _urlAlias_), Includes Urls (type _urls_)
+   * `Type` (string)
+   * `Url` (Dictionary<string,string>)
+   * `Active` (nullable bool)
+* `EventAdditionalInfos` **Dictionary with language key**  Includes new Text Information like ServiceDescription, CancellationModality, WhatToBring etc...
+   * `WhatToBring` (string)
+   * `MeetingPoint` (string)
+   * `Registration` (string)
+   * `Location` (string)
+   * `ServiceDescription` (string)
+   * `CancellationModality` (string)
+* `EventDate` **Array** Represents the EventDate LTS Datamodel of the new Interface
+   * `EventVariantIDs` (nullable nullable string array)
    * `EventCalculatedDays` Representation of EventCalculatedDay (deprecated) as List
-   * `EventDateTicketInfo`
-   * `IsCancelled`
+      * `EventCalculatedDay`
+         * `SoldOut` (nullable bool)
+         * `AvailabilityLow` (nullable bool)
+         * `AvailabilityCalculatedValue`  (nullable int)
+         * `EventDateCalculatedDayVariant` **Array**
+            * `VariantRID` (string)
+            * `AvailabilityLow` (nullable bool)
+            * `AvailabilityCalculatedValue` (nullable int)
+   * `EventDateTicketInfo` (nullable nullable string array)
+        * `Active` (nullable bool)
+        * `OnlineSaleUntil` (nullable int)
+        * `OnlineContingent` (nullable int)
+   * `IsCancelled` (nullable bool)
    * `EventDateOpeningInfo`
-   * `EventCalculatedDay`
-      * `SoldOut`
-      * `AvailabilityLow`
-      * `AvailabilityCalculatedValue`
-      * `EventDateCalculatedDayVariant`
+      * `MondayOpen` (nullable bool)
+      * `TuesdayOpen` (nullable bool)
+      * `WednesdayOpen` (nullable bool)
+      * `ThursdayOpen` (nullable bool)
+      * `FridayOpen` (nullable bool) 
+      * `SaturdayOpen` (nullable bool)
+      * `SundayOpen` (nullable bool)
+      * `Entrance1` (nullable timespan)
+      * `Begin1` (nullable timespan)
+      * `End1` (nullable timespan)
+      * `Entrance2` (nullable timespan)
+      * `Begin2` (nullable timespan)
+      * `End2` (nullable timespan)
+   * `EventDateTicketInfo`
+      * `Active` (nullable bool)
+      * `OnlineSaleUntil` (nullable int)
+      * `OnlineContingent` (nullable int)
 * `EventProperty` Contains EventClassificationId, RegistrationRequired, EventOrganizerId, TicketRequired, IncludedInSuedtirolGuestPass Properties
-* `EventVariants` New Datamodel from LTS Api which contains the pricing modalities
+      * `EventClassificationId` (string)
+      * `RegistrationRequired` (nullable bool)
+      * `EventOrganizerId` (string)
+      * `TicketRequired` (nullable bool)
+      * `IncludedInSuedtirolGuestPass` (nullable bool)
+* `EventVariants` **Array** New Datamodel from LTS Api which contains the pricing modalities
+      * `Order` (nullable int)
+      * `Price` (nullable price)
+      * `VariantId` (string)
+      * `VariantCategoryId` (string)
+      * `Name` (Dictionary<string,string>)
 
 ## Changes
 
