@@ -89,17 +89,17 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
       * `OnlineSaleUntil` (nullable int)
       * `OnlineContingent` (nullable int)
 * `EventProperty` Contains EventClassificationId, RegistrationRequired, EventOrganizerId, TicketRequired, IncludedInSuedtirolGuestPass Properties
-      * `EventClassificationId` (string)
-      * `RegistrationRequired` (nullable bool)
-      * `EventOrganizerId` (string)
-      * `TicketRequired` (nullable bool)
-      * `IncludedInSuedtirolGuestPass` (nullable bool)
+   * `EventClassificationId` (string)
+   * `RegistrationRequired` (nullable bool)
+   * `EventOrganizerId` (string)
+   * `TicketRequired` (nullable bool)
+   * `IncludedInSuedtirolGuestPass` (nullable bool)
 * `EventVariants` **Array** New Datamodel from LTS Api which contains the pricing modalities
-      * `Order` (nullable int)
-      * `Price` (nullable price)
-      * `VariantId` (string)
-      * `VariantCategoryId` (string)
-      * `Name` (Dictionary<string,string>)
+   * `Order` (nullable int)
+   * `Price` (nullable price)
+   * `VariantId` (string)
+   * `VariantCategoryId` (string)
+   * `Name` (Dictionary<string,string>)
 
 ## Changes
 
