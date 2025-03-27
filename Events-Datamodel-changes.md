@@ -94,6 +94,7 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
    * `EventOrganizerId` (string)
    * `TicketRequired` (nullable bool)
    * `IncludedInSuedtirolGuestPass` (nullable bool)
+   * `IsBookable` (nullable bool)
 * `EventVariants` **Array** New Datamodel from LTS Api which contains the pricing modalities
    * `Order` (nullable int)
    * `Price` (nullable price)
