@@ -104,19 +104,19 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 
 ## Mapping of Different LTS Description fields
 
-* `longDescription` --> `Detail.lang.BaseText`
-* `shortDescription` --> `Detail.lang.IntroText`
-* `howToPark` --> `Detail.lang.ParkingInfo`
-* `howToArrive` --> `Detail.lang.GetThereText`
-* `routeDescription` --> `Detail.lang.AdditionalText`
-* `publicTransport` --> `Detail.lang.PublicTransportationInfo`
-* `authorTip` --> `Detail.lang.AuthorTip`
-* `safetyInstructions` --> `Detail.lang.SafetyInfo`
-* `equipment` --> `Detail.lang.EquipmentInfo`
+* `longDescription` maps to `Detail.lang.BaseText`
+* `shortDescription` maps to `Detail.lang.IntroText`
+* `howToPark` maps to `Detail.lang.ParkingInfo`
+* `howToArrive`maps to `Detail.lang.GetThereText`
+* `routeDescription` maps to `Detail.lang.AdditionalText`
+* `publicTransport` maps to `Detail.lang.PublicTransportationInfo`
+* `authorTip` maps to `Detail.lang.AuthorTip`
+* `safetyInstructions` maps to `Detail.lang.SafetyInfo`
+* `equipment` maps to `Detail.lang.EquipmentInfo`
 
-* `serviceDescription` --> `EventAdditionalInfos.lang.ServiceDescription`
-* `whatToBring` --> `EventAdditionalInfos.lang.WhatToBring`
-* `cancellationModality` --> `EventAdditionalInfos.lang.CancellationModality`
+* `serviceDescription` maps to `EventAdditionalInfos.lang.ServiceDescription`
+* `whatToBring` maps to `EventAdditionalInfos.lang.WhatToBring`
+* `cancellationModality` maps to `EventAdditionalInfos.lang.CancellationModality`
 
 ## Changes
 
