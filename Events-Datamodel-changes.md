@@ -102,6 +102,22 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
    * `VariantCategoryId` (string)
    * `Name` (Dictionary<string,string>)
 
+## Mapping of Different LTS Description fields
+
+* `longDescription` --> `Detail.lang.BaseText`
+* `shortDescription` --> `Detail.lang.IntroText`
+* `howToPark` --> `Detail.lang.ParkingInfo`
+* `howToArrive` --> `Detail.lang.GetThereText`
+* `routeDescription` --> `Detail.lang.AdditionalText`
+* `publicTransport` --> `Detail.lang.PublicTransportationInfo`
+* `authorTip` --> `Detail.lang.AuthorTip`
+* `safetyInstructions` --> `Detail.lang.SafetyInfo`
+* `equipment` --> `Detail.lang.EquipmentInfo`
+
+* `serviceDescription` --> `EventAdditionalInfos.lang.ServiceDescription`
+* `whatToBring` --> `EventAdditionalInfos.lang.WhatToBring`
+* `cancellationModality` --> `EventAdditionalInfos.lang.CancellationModality`
+
 ## Changes
 
 
