@@ -9,6 +9,10 @@ The old Tag Endpoint & Tag Assignments in the data has some scalability issues, 
 ODHTag Endpoint is https://tourism.api.opendatahub.com/v1/ODHTag  
 The new Tag Endpoint ODHTag Endpoint is https://tourism.api.opendatahub.com/v1/Tag
 
+## Tag Assignment in the data
+
+see here https://github.com/noi-techpark/opendatahub-docs/wiki/Tags
+
 ## Datamodel Differences
 
 `Source` --> CHANGED only one Source allowed, Source is taken from https://tourism.api.opendatahub.com/v1/Source. ODHTag had a Source Array with other sources.  
