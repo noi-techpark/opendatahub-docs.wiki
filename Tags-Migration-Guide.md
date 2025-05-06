@@ -11,7 +11,7 @@ The new Tag Endpoint ODHTag Endpoint is https://tourism.api.opendatahub.com/v1/T
 
 ## Tag Assignment in the data
 
-see here https://github.com/noi-techpark/opendatahub-docs/wiki/Tags
+The Tags are stored with their Source & Type directly in the data, see here https://github.com/noi-techpark/opendatahub-docs/wiki/Tags
 
 ## Datamodel Differences
 
