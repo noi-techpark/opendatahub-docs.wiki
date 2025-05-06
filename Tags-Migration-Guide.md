@@ -2,7 +2,7 @@
 
 Most of the old `ODHTags` contains german Tag Ids/Keys.  
 Also the use of some special characters (umlaut) as Tag Ids/Keys leads to problems.  
-Scalability issues, the `Source` and the `Type` of the Tag cannot be determined. The idea of the new Tag Endpoint is to add all Tags with the regarding Source and Type of the Tag. So all other fields with categorizations will be obsolete. It is up to the data consumer to decide which Tags he wants to use, Open Data Hub offers all available Tags.
+The old Tag Endpoint & Tag Assignments in the data has some scalability issues, the `Source` and the `Type` of the Tag cannot be determined. The idea of the new Tag Endpoint is to add all Tags with the regarding Source and Type of the Tag. So all other fields with categorizations will be obsolete. It is up to the data consumer to decide which Tags he wants to use, Open Data Hub offers all available Tags.
 
 ## EndPoint
 
