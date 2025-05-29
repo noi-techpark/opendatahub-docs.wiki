@@ -19,7 +19,18 @@ The API is part of the **MaaS4Italy** project.
 - **Description**: Retrieves real-time updates for shared mobility services, such as bike or car-sharing. Information includes available vehicles, operator details, and station status.
 
 ---
+## Other Available SIRI Services (published by STA)
 
+### 1. **https://efa.sta.bz.it/siri-lite/estimated-timetable**
+- **Description**: Supports the exchange of estimated schedules in real time, including updates.
+
+### 2. **https://efa.sta.bz.it/siri-lite/vehicle-monitoring**
+- **Description**: Provides information about the movement of a vehicle, and its progress against the target schedule.
+
+### 3. **https://efa.sta.bz.it/siri-lite/situation-exchange**
+- **Description**: Covers the exchange of information describing an incident, typically an unplanned event such as a disruption, but also planned events that affect public transport or its use.
+
+---
 ## Filtering Options
 
 The SIRI-Lite endpoints support flexible filtering to enable refined queries for specific data. Users can filter results by facility reference, geographic location, operator, and other criteria to narrow down real-time information.
