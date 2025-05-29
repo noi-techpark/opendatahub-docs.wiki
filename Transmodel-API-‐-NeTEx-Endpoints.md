@@ -35,7 +35,10 @@ The source code for the API, along with additional documentation and examples, i
 
 - **GitHub Repository**: [Transmodel API GitHub](https://github.com/noi-techpark/transmodel-api)
 
+### National Access Point
+Link to the National Access Point where the data provided by the Open Data Hub are published.
 
+- **National Access Point link**: https://www.cciss.it/nap/mmtis/public/catalog/Organisation/1381
 ---
 
 ## Support & Contact Information
