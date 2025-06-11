@@ -112,6 +112,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Events Datamodel changes]] <br>
   Changes in the Event Datamodel by using the new LTS Interface
 
+* [[ODHActivityPoi Datamodel changes]] <br>
+  Changes in the ODHActivityPoi Datamodel
+
 ## Frequently asked questions
 
 * [[How a Postgres dump can be imported in my local Database]]  
