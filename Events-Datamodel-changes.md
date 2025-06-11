@@ -104,6 +104,8 @@ Deprecated fields are there for Compatibility reasons will be removed after a ce
 
 ## Mapping of Different LTS Description fields
 
+How the LTS Description fields maps to the Open Data Hub Detail Fields
+
 * `longDescription` maps to `Detail.lang.BaseText`
 * `shortDescription` maps to `Detail.lang.IntroText`
 * `howToPark` maps to `Detail.lang.ParkingInfo`
