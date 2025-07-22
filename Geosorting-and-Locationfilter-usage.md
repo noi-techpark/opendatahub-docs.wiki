@@ -53,7 +53,11 @@ Use `typ`+ `id` and pass as `locfilter`
 
 example call  
 Get all ODHActivityPois in Tourismarea Ritten
-https://tourism.opendatahub.com/v1/ODHActivityPoi?locfilter=tvs522822D451CA11D18F1400A02427D15E
+`https://tourism.opendatahub.com/v1/ODHActivityPoi?locfilter=tvs522822D451CA11D18F1400A02427D15E`
+  
+The Location Filter supports multiple values of different types, if inserted the location ids are combined with 'OR' logic.  
+Example
+https://tourism.opendatahub.com/v1/Accommodation?`locfilter=tvs5228229B51CA11D18F1400A02427D15E,mun99A8B1D4A8D64303B1B965AA7C20FA60,fra79CBD63151C911D18F1400A02427D15E`
 
 ## Area Filter ODHActivity Poi 
 
