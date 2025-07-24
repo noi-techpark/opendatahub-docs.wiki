@@ -1,15 +1,20 @@
 WIP: not finished yet
 
-## Removed Fields
+## Field to be Removed shortly
 * `CustomId`
-* `PoiServices`
 * `Type`
 * `SubType`
 * `PoiType`
+* `SmgId`
+* `Highlight`
+* `OwnerRid`
+* `ChildPoiIds`
+* `MasterPoiIds`
+* `PoiServices`
 
+## Deprecated Fields that will be removed
 
-## Deprecated Fields
-
+* `PoiProperty`
 * `SyncSourceInterface`
 * `SyncUpdateMode`
 * `GpsPoints`
@@ -17,16 +22,13 @@ WIP: not finished yet
 * `OutdooractiveElevationID`
 * `SmgId`
 * `Difficulty`
-* `SmgActive`
 * `AreaId`
 * `AdditionalPoiInfos`
 * `ODHActivityPoiTypes`
 * `LTSTags`
 * `CopyrightChecked`
 * `SmgTags`
-* `OwnerRid`
-* `ChildPoiIds`
-* `MasterPoiIds`
+* `SmgActive`
 
 ## Properties changes
 
@@ -59,9 +61,9 @@ ODHActivityPoiProperties
 ## Specific changes for Gastronomies from Source LTS
 
 * `CategoryCodes` -> available in the Tags section
-* `DishRates`
-* `CapacityCeremony`
-* `Facilities`
+* `DishRates` -> available in the Tags section
+* `CapacityCeremony` -> available in the Tags section
+* `Facilities` -> available in the Tags section
 
 ## Specific changes for Pois from Source LTS
 
