@@ -11,6 +11,8 @@ WIP: not finished yet
 * `ChildPoiIds`
 * `MasterPoiIds`
 * `PoiServices`
+* `ODHActivityPoiTypes`
+
 
 ## Deprecated Fields that will be removed
 
@@ -24,7 +26,6 @@ WIP: not finished yet
 * `Difficulty`
 * `AreaId`
 * `AdditionalPoiInfos`
-* `ODHActivityPoiTypes`
 * `LTSTags`
 * `CopyrightChecked`
 * `SmgTags`
