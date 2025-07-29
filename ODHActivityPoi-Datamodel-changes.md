@@ -1,35 +1,34 @@
 WIP: not finished yet
 
 ## Field to be Removed shortly
-* `CustomId`
-* `Type`
-* `SubType`
-* `PoiType`
-* `SmgId`
-* `Highlight`
-* `OwnerRid`
-* `ChildPoiIds`
-* `MasterPoiIds`
-* `PoiServices`
-* `ODHActivityPoiTypes`
+* `CustomId` -> If needed it is moved to Mapping
+* `SmgId` -> If needed it is moved to Mapping
+* `Type` -> Obsolete refer to Tags
+* `SubType` -> Obsolete refer to Tags
+* `PoiType` -> Obsolete refer to Tags
+* `Highlight` -> Obsolete
+* `OwnerRid` -> If needed it is moved to Mapping
+* `ChildPoiIds` -> If needed it is moved to Mapping
+* `MasterPoiIds` -> If needed it is moved to Mapping
+* `PoiServices` -> Obsolete
+* `ODHActivityPoiTypes` -> Obsolete
 
 
 ## Deprecated Fields that will be removed
 
-* `PoiProperty`
-* `SyncSourceInterface`
-* `SyncUpdateMode`
-* `GpsPoints`
-* `OutdooractiveID`
-* `OutdooractiveElevationID`
-* `SmgId`
-* `Difficulty`
-* `AreaId`
-* `AdditionalPoiInfos`
-* `LTSTags`
-* `CopyrightChecked`
-* `SmgTags`
-* `SmgActive`
+* `PoiProperty` -> Obsolete
+* `SyncSourceInterface` -> Obsolete
+* `SyncUpdateMode` -> Obsolete
+* `GpsPoints` -> Obsolete rfer to GpsInfo
+* `OutdooractiveID` -> If needed it is moved to Mapping
+* `OutdooractiveElevationID` -> If needed it is moved to Mapping
+* `Difficulty` -> Found in Ratings 
+* `AreaId` -> Obsolete refer to LocationInfo
+* `AdditionalPoiInfos` -> Obsolete refer to 
+* `LTSTags` -> Obsolete refer to Tags
+* `CopyrightChecked` -> Obsolete
+* `SmgTags` -> Obsolete refer to Tags
+* `SmgActive` -> Obsolete refer to PublishedOn
 
 ## Properties changes
 
