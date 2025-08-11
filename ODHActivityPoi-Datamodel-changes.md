@@ -6,6 +6,9 @@ WIP: not finished yet
 * `Type` -> Obsolete refer to Tags
 * `SubType` -> Obsolete refer to Tags
 * `PoiType` -> Obsolete refer to Tags
+* `AdditionalPoiInfos.MainType` -> Obsolete
+* `AdditionalPoiInfos.SubType` -> Obsolete
+* `AdditionalPoiInfos.PoiType` -> Obsolete
 * `Highlight` -> Obsolete
 * `OwnerRid` -> If needed it is moved to Mapping
 * `ChildPoiIds` -> If needed it is moved to Mapping
@@ -24,9 +27,6 @@ WIP: not finished yet
 * `OutdooractiveElevationID` -> If needed it is moved to Mapping
 * `Difficulty` -> Found in Ratings 
 * `AreaId` -> Obsolete refer to LocationInfo
-* `AdditionalPoiInfos.MainType` -> Obsolete
-* `AdditionalPoiInfos.SubType` -> Obsolete
-* `AdditionalPoiInfos.PoiType` -> Obsolete
 * `LTSTags` -> Obsolete refer to Tags
 * `CopyrightChecked` -> Obsolete
 * `SmgTags` -> Obsolete refer to Tags
