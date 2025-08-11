@@ -24,7 +24,9 @@ WIP: not finished yet
 * `OutdooractiveElevationID` -> If needed it is moved to Mapping
 * `Difficulty` -> Found in Ratings 
 * `AreaId` -> Obsolete refer to LocationInfo
-* `AdditionalPoiInfos` -> Obsolete refer to 
+* `AdditionalPoiInfos.MainType` -> Obsolete
+* `AdditionalPoiInfos.SubType` -> Obsolete
+* `AdditionalPoiInfos.PoiType` -> Obsolete
 * `LTSTags` -> Obsolete refer to Tags
 * `CopyrightChecked` -> Obsolete
 * `SmgTags` -> Obsolete refer to Tags
