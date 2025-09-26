@@ -34,12 +34,11 @@ WIP: not finished yet
 
 ## Properties changes
 
-The following properties from the root object will move to 
-ODHActivityPoiProperties
+The following properties from the root object will be removed and be in the appropriate AdditionalProperties object (see below)
+For compatibility reasons they stay in the root object for some months
 
 * `AgeFrom`
 * `AgeTo`
-* `MaxSeatingCapacity`
 * `AltitudeDifference`
 * `AltitudeHighestPoint`
 * `AltitudeLowestPoint`
@@ -53,20 +52,51 @@ ODHActivityPoiProperties
 * `RunToValley`
 * `IsWithLigth`
 * `HasRentals`
-* `HasFreeEntrance`
 * `LiftAvailable`
 * `FeetClimb`
 * `BikeTransport`
 * `WayNumber`
 * `Number`
+* `IsOpen`
+* `HasFreeEntrance`
+* `CategoryCodes`
+* `DishRates`
+* `CapacityCeremony`
+* `Facilities`
+* `MaxSeatingCapacity`
 
 ## Specific changes for Gastronomies from Source LTS
 
-* `CategoryCodes` -> available in the Tags section
-* `DishRates` -> available in the Tags section
-* `CapacityCeremony` -> available in the Tags section
-* `Facilities` -> available in the Tags section
+* `CategoryCodes` -> available in the Tags/AdditionalProperties section
+* `DishRates` -> available in the Tags/AdditionalProperties section
+* `CapacityCeremony` -> available in the Tags/AdditionalProperties section
+* `Facilities` -> available in the Tags/AdditionalProperties section
+* `MaxSeatingCapacity` -> available in the AdditionalProperties section
 
 ## Specific changes for Pois from Source LTS
 
+* `AgeFrom` -> available in the AdditionalProperties section
+* `AgeTo` -> available in the AdditionalProperties section
+* `IsOpen` -> available in the AdditionalProperties section
+* `HasFreeEntrance` -> available in the AdditionalProperties section
+
 ## Specific changes for Activities from Source LTS
+* `AltitudeDifference` -> available in the AdditionalProperties section
+* `AltitudeHighestPoint` -> available in the AdditionalProperties section
+* `AltitudeLowestPoint` -> available in the AdditionalProperties section
+* `AltitudeSumUp` -> available in the AdditionalProperties section
+* `AltitudeSumDown` -> available in the AdditionalProperties section
+* `DistanceDuration` -> available in the AdditionalProperties section
+* `DistanceLength` -> available in the AdditionalProperties section
+* `Highlight` -> available in the AdditionalProperties section
+* `IsOpen` -> available in the AdditionalProperties section
+* `IsPrepared` -> available in the AdditionalProperties section
+* `RunToValley` -> available in the AdditionalProperties section
+* `IsWithLigth` -> available in the AdditionalProperties section
+* `HasRentals` -> available in the AdditionalProperties section
+* `LiftAvailable` -> available in the AdditionalProperties section
+* `FeetClimb` -> available in the AdditionalProperties section
+* `BikeTransport` -> available in the AdditionalProperties section
+* `WayNumber` -> available in the AdditionalProperties section
+* `Number` -> available in the AdditionalProperties section
+* `IsOpen` -> available in the AdditionalProperties section
