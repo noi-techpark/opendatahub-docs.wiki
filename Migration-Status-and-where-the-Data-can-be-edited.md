@@ -2,8 +2,8 @@ Last Update 09/10/25
 
 ## Background info
 
-Legacy Instance service.suedtirol.info (api + Databrowser)  
-Main Instance tourism.api.opendatahub.com / databrowser.opendatahub.com  
+* Legacy Instance: `service.suedtirol.info` (api + Databrowser)  
+* Main Instance: `tourism.api.opendatahub.com` / `databrowser.opendatahub.com`  
   
 We are in a migration phase so it is not always clear where data can/should be modified.
 
