@@ -1,9 +1,32 @@
-## Where can data be edited
-
 Last Update 09/10/25
 
-Events Source LTS
+## Background info
 
-Gastronomies Source LTS
+Legacy Instance service.suedtirol.info (api + Databrowser)  
+Main Instance tourism.api.opendatahub.com / databrowser.opendatahub.com  
+  
+We are in a migration phase so it is not always clear where data can/should be modified.
 
-Accommodations Source LTS
+Goal is to remove all Edit/Save functionality on the Legacy Instance where the data is fully migrated!
+
+## Migration Status
+
+| Data                | migration status | additional infos   | Editable Legacy Instance | Editable on main instance |
+|---------------------|------------------|--------------------|--------------------------|---------------------------|
+| Event               | LTS api v2       | fully migrated     |                          |X                          |
+| Gastronomy          | LTS api v2       | fully migrated     |                          |X                          |
+| Activity            | LTS api v2       | fully migrated     |                          |X                          |
+| Poi                 | LTS api v2       | fully migrated     |                          |X                          |
+| Accommodation       | LTS legacy api   | partially migrated |X                         |                           |
+| Webcams             | LTS legacy api   |                    |X                         |                           |
+| Measuringpoints     | LTS legacy api   |                    |X                         |                           |
+| Venues              | LTS legacy api   |                    |X                         |                           |
+| ODHTags             |                  |                    |X                         |                           |
+| Tags                |                  | main instane only  |                          |X                          |
+| District            |                  |                    |X                         |                           |
+| Municipality        |                  |                    |X                         |                           |
+| TV                  |                  |                    |X                         |                           |
+| Region              |                  |                    |X                         |                           |
+| Skiarea/Skiregion   |                  |                    |X                         |                           |
+| Wine Companies      |                  |                    |X                         |                           |
+| Availability Search | LTS api v2       | fully migrated     |                          |                           |
