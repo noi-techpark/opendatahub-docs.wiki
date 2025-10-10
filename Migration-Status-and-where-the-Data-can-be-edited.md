@@ -1,4 +1,4 @@
-Last Update 09/10/25
+Last Update 10/10/25
 
 ## Background info
 
@@ -7,7 +7,7 @@ Last Update 09/10/25
   
 We are in a migration phase so it is not always clear where data can/should be modified.
 
-Goal is to remove all Edit/Save functionality on the Legacy Instance where the data is fully migrated!
+Goal is to remove all Edit/Save functionality on the Legacy Instance when the data is fully migrated!
 
 ## Migration Status
 
