@@ -7,7 +7,7 @@ Last Update 10/10/25
   
 We are in a migration phase so it is not always clear where data can/should be modified.
 
-Goal is to remove all Edit/Save functionality on the Legacy Instance when the data is fully migrated!
+_Simple Hint: If Save/Delete functionality on the Legacy Instance is no more present, that means the data has been fully migrated to the main instance and has to be modified there._
 
 ## Migration Status
 
