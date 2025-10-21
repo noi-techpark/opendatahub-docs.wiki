@@ -23,10 +23,10 @@ _Simple Hint: If Save/Delete functionality on the Legacy Instance is no more pre
 | Venues              | LTS legacy api   |                    |X                         |                           |
 | ODHTags             |                  |                    |X                         |                           |
 | Tags                |                  | main instane only  |                          |X                          |
-| District            |                  |                    |X                         |                           |
-| Municipality        |                  |                    |X                         |                           |
-| TV                  |                  |                    |X                         |                           |
-| Region              |                  |                    |X                         |                           |
-| Skiarea/Skiregion   |                  |                    |X                         |                           |
-| Wine Companies      |                  |                    |X                         |                           |
-| Availability Search | LTS api v2       | fully migrated     |                          |                           |
+| District            |                  | fully migrated     |                          |X                          |
+| Municipality        |                  | fully migrated     |                          |X                          |
+| TV                  |                  | fully migrated     |                          |X                          |
+| Region              |                  | fully migrated     |                          |X                          |
+| Skiarea/Skiregion   |                  | fully migrated     |                          |X                          |
+| Wine Companies      |                  | fully migrated     |                          |X                          |
+| Availability Search | LTS api v2       | fully migrated     |                          |X                          |
