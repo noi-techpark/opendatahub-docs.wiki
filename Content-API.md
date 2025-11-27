@@ -115,6 +115,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[ODHActivityPoi Datamodel changes]] <br>
   Changes in the ODHActivityPoi Datamodel
 
+* [[Migration-Status-and-where-the-Data-can-be-edited]] <br>
+  Migration status
+
 ## Frequently asked questions
 
 * [[How a Postgres dump can be imported in my local Database]]  
