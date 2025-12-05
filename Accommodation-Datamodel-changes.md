@@ -19,7 +19,16 @@ WIP: not finished yet
 
 * `Gpstype`,`Latitude`,`Longitude`,`Altitude`,`AltitudeUnitofMeasure` on Root level are deprecated use `GpsInfo`
 * `SmgTags` -> Obsolete refer to Tags
+* `ODHTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
+* `ODHActive` -> Obsolete refer to PublishedOn
 * `AccoType`,`AccoTypeId` -> to define if only used into Tags
-* `AccoType`,`AccoCategoryId` -> to define if only used into Tags
-* `AccoType`,`AccoTypeId` -> to define if only used into Tags
+* `AccoCategory`,`AccoCategoryId` -> to define if only used into Tags
+* `AccoBoards`,`BoardIds` -> to define if only used into Tags
+* `AccoBadges`,`BadgeIds` -> to define if only used into Tags
+* `AccoThemes`,`ThemeIds` -> to define if only used into Tags
+* `MarketingGroupIds` -> to define if only used into Tags
+* `AccoType`,`SpecialFeaturesIds` -> to define if only used into Tags
+* `AccoType`,`ThemeIds` -> to define if only used into Tags
+* `TourismVereinId`
+* `MainLanguage`
