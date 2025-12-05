@@ -1,5 +1,3 @@
-WIP: not finished yet
-
 ## Field to be Removed shortly
 * `CustomId` -> If needed it is moved to Mapping
 * `SmgId` -> If needed it is moved to Mapping
