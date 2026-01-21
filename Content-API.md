@@ -11,8 +11,8 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
 
-* [[How is the Token handled by the ODH Api?]]  
-  How ODH responds to expired/invalid tokens
+* [[How is the Token handled by the Open Data Hub Api?]]  
+  How Open Data Hub responds to expired/invalid tokens
 
 * [[Which license has the dataset?]]  
   Where is the License Information in the data structure
@@ -24,34 +24,34 @@ Information about specific Logic or Parameters used in the Content API can be fo
   Common structures (_Meta, LicenseInfo ...) all datasets offers
 
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
-  How to use the custom filtering/sorting ODH Tourism api offers
+  How to use the custom filtering/sorting Open Data Hub Tourism api offers
 
 * [[Using rawfilter and rawsort on the Tourism Api]]  
-  How to use the custom filtering/sorting ODH Tourism api offers
+  How to use the custom filtering/sorting Open Data Hub Tourism api offers
 
 * [[The seed parameter]]  
   How to use the seed parameter for random sorting
 
-* [[Search over all Entities in ODH Tourism api]]  
-  How to use the api to find data over all different odh datatypes
+* [[Search over all Entities in Open Data Hub Tourism api]]  
+  How to use the api to find data over all different Open Data Hub datatypes
 
-* [[Distinct Search in ODH Tourism api]]  
+* [[Distinct Search in Open Data Hub Tourism api]]  
   How to use the Distinct aggregation search
 
-* [[Deprecated Api in ODH Tourism api]]  
+* [[Deprecated Api in Open Data Hub Tourism api]]  
   How to use the Deprecated api
 
 * [[Geoshapes Api and Geo Converter]]  
   How to use Geo Shapes Api and the Geo Converter
 
 * [[Geosorting and Locationfilter usage]]  
-  How to use Geosorting and Location Filter on ODH Tourism api
+  How to use Geosorting and Location Filter on Open Data Hub Tourism api
 
 * [[Location Endpoint]]  
   How to use the Location Endpoint to populate Location Filter
 
 * [[Using datefilters on the Tourism Api]]  
-  How to use the date filters ODH Tourism api offers
+  How to use the date filters Open Data Hub Tourism api offers
 
 * [[Export data to csv format]]  
   How to export json data into csv
@@ -62,17 +62,17 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Push data to Publisher]]  
   How to Push multiple data to a specific Publisher
 
-* [[License status: How much CC0 data is in ODH Tourism]]  
-  Overview on how many records contain CC0 data in the ODH
+* [[License status: How much CC0 data is in Open Data Hub Tourism]]  
+  Overview on how many records contain CC0 data in the Open Data Hub
 
 * [[Http Referer]]  
-  How, and why a HTTP Referer Header should be passed in each ODH Call
+  How, and why a HTTP Referer Header should be passed in each Open Data Hub Call
 
 * [[Api Quota]]  
-  How does ODH Api Rate Limiting Works
+  How does Open Data Hub Api Rate Limiting Works
 
-* [[ODH Imageresizer]]  
-  How does ODH ImageResizer works
+* [[Open Data Hub Imageresizer]]  
+  How does Open Data Hub ImageResizer works
 
 * [[How a bitmask filter works]]  
   How to deal with a bitmask filter
@@ -125,7 +125,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[How a Postgres dump can be imported in my local Database]]  
 
-* [[License status: How much CC0 data is in ODH?]]  
+* [[License status: How much CC0 data is in Open Data Hub?]]  
  
 * [[How to get a Image from a http url as https content|FAQ How to get a Image from a http url as https content]]  
 
@@ -151,6 +151,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[Who can modify Badges?|FAQ Who can modify Badges?]]  
 
-* [[How do Activities and Pois sync between TIC Web and ODH?|FAQ How do Activities and Pois sync between TIC Web and ODH?]]  #
+* [[How do Activities and Pois sync between TIC Web and Open Data Hub?|FAQ How do Activities and Pois sync between TIC Web and Open Data Hub?]]  #
 
 * [[Total count of lodging structures]] How total count of lodging structures from LTS is composed
