@@ -62,9 +62,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Push data to Publisher]]  
   How to Push multiple data to a specific Publisher
 
-* [[License status: How much CC0 data is in Open Data Hub Content Api]]  
-  Overview on how many records contain CC0 data in the Open Data Hub
-
 * [[Http Referer]]  
   How, and why a HTTP Referer Header should be passed in each Open Data Hub Call
 
@@ -126,8 +123,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[I get CORS errors by using the open data hub api]]  
 
 * [[How a Postgres dump can be imported in my local Database]]  
-
-* [[License status: How much CC0 data is in Open Data Hub?]]  
  
 * [[How to get a Image from a http url as https content|FAQ How to get a Image from a http url as https content]]  
 
