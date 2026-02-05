@@ -62,7 +62,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Push data to Publisher]]  
   How to Push multiple data to a specific Publisher
 
-* [[License status: How much CC0 data is in Open Data Hub Content]]  
+* [[License status: How much CC0 data is in Open Data Hub Content Api]]  
   Overview on how many records contain CC0 data in the Open Data Hub
 
 * [[Http Referer]]  
