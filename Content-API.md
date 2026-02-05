@@ -26,32 +26,32 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
   How to use the custom filtering/sorting Open Data Hub Tourism api offers
 
-* [[Using rawfilter and rawsort on the Tourism Api]]  
+* [[Using rawfilter and rawsort on the Open Data Hub Content Api]]  
   How to use the custom filtering/sorting Open Data Hub Tourism api offers
 
 * [[The seed parameter]]  
   How to use the seed parameter for random sorting
 
-* [[Search over all Entities in Open Data Hub Tourism api]]  
+* [[Search over all Entities in Open Data Hub Content api]]  
   How to use the api to find data over all different Open Data Hub datatypes
 
-* [[Distinct Search in Open Data Hub Tourism api]]  
+* [[Distinct Search in Open Data Hub Content api]]  
   How to use the Distinct aggregation search
 
-* [[Deprecated Api in Open Data Hub Tourism api]]  
+* [[Deprecated Api in Open Data Hub Content api]]  
   How to use the Deprecated api
 
 * [[Geoshapes Api and Geo Converter]]  
   How to use Geo Shapes Api and the Geo Converter
 
 * [[Geosorting and Locationfilter usage]]  
-  How to use Geosorting and Location Filter on Open Data Hub Tourism api
+  How to use Geosorting and Location Filter on Open Data Hub Content api
 
 * [[Location Endpoint]]  
   How to use the Location Endpoint to populate Location Filter
 
 * [[Using datefilters on the Tourism Api]]  
-  How to use the date filters Open Data Hub Tourism api offers
+  How to use the date filters Open Data Hub Content api offers
 
 * [[Export data to csv format]]  
   How to export json data into csv
@@ -62,7 +62,7 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Push data to Publisher]]  
   How to Push multiple data to a specific Publisher
 
-* [[License status: How much CC0 data is in Open Data Hub Tourism]]  
+* [[License status: How much CC0 data is in Open Data Hub Content]]  
   Overview on how many records contain CC0 data in the Open Data Hub
 
 * [[Http Referer]]  
@@ -80,12 +80,12 @@ Information about specific Logic or Parameters used in the Content API can be fo
 ## Dataset specific information 
 
 * [[Get all datasets]] <br>
-  Get all available Tourism Datasets at the Opendatahub Tourism API startingpoint  
+  Get all available Tourism Datasets at the Open Data Hub Content API startingpoint  
 
 ### Common Structures
 
 * [[Operationschedule Format]] <br>
-  How are openingtimes stored on Opendatahub Tourism
+  How are openingtimes stored on Open Data Hub Content Api
 
 * ODHTags <br>
   - [[ODHTags (Deprecated)]] How can i filter Data by ODHTags (Deprecated)
