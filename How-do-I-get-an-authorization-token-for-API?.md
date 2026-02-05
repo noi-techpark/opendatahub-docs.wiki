@@ -42,9 +42,9 @@ Of course you should got a valid username/password/client_id/client_secret from 
 
 * Register on our Authentication Server (at example by visiting the Open Data Hub Databrowser https://databrowser.opendatahub.com/ Go to Register)
 * Activate Account by following the Verify Email link from the Email
-* Use the generic client `odh-api-core-generic` By using the generic client no Client Secret is needed.
-* Retrieve the token from `https://auth.opendatahub.com/auth/realms/noi/protocol/openid-connect/token`
-* Pass the token on each Call with the Header `Authorization Bearer TOKEN`
+* Use the generic client `odh-generic-client` By using the generic client no Client Secret is needed.
+* Retrieve the token from `https://auth.opendatahub.com/auth/realms/noi/protocol/openid-connect/token` 
+* Pass the token on each Request with Header `Authorization Bearer TOKEN`
 
 
 ### Username / Password (Oauth2 refresh_token flow)
