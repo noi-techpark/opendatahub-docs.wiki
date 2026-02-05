@@ -123,6 +123,8 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 ## Frequently asked questions
 
+* [[I get CORS errors by using the open data hub api]]  
+
 * [[How a Postgres dump can be imported in my local Database]]  
 
 * [[License status: How much CC0 data is in Open Data Hub?]]  
