@@ -20,16 +20,18 @@
 * `ODHTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
 * `ODHActive` -> Obsolete refer to PublishedOn
-* `AccoType`,`AccoTypeId` -> to define if only used into Tags
-* `AccoCategory`,`AccoCategoryId` -> to define if only used into Tags
-* `AccoBoards`,`BoardIds` -> to define if only used into Tags
-* `AccoBadges`,`BadgeIds` -> to define if only used into Tags
-* `AccoThemes`,`ThemeIds` -> to define if only used into Tags
-* `MarketingGroupIds` -> to define if only used into Tags
-* `AccoType`,`SpecialFeaturesIds` -> to define if only used into Tags
-* `AccoType`,`ThemeIds` -> to define if only used into Tags
-* `TourismVereinId`
-* `MainLanguage`
+* `TourismVereinId` -> This is found into Mapping 'lts.tourismOrganization.rid'
+* `MainLanguage` -> Not more available
+* `AccoType`,`AccoTypeId` -> only use Information that is published into Tags
+* `AccoCategory`,`AccoCategoryId` -> only use Information that is published into Tags
+* `AccoBoards`,`BoardIds` -> only use Information that is published into Tags
+* `AccoFeatures` -> only use Information that is published into Tags (not yet published on Tags)
+
+* `AccoBadges`,`BadgeIds` -> only use Information that is published into Tags (not yet published on Tags)
+* `AccoThemes`,`ThemeIds` -> only use Information that is published into Tags (not yet published on Tags)
+* `SpecialFeaturesIds` -> only use Information that is published into Tags (not yet published on Tags)
+* `MarketingGroupIds` -> only use Information that is published into Tags (not yet published on Tags)
+
 
 ## Fields that differs because of the Interface changes
 
