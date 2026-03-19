@@ -12,6 +12,7 @@
 * `IsAccommodation` -> moved to AccoProperties
 * `TVMember` -> moved to AccoProperties
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
+* `MainLanguage` -> Not more available
 
 ## Deprecated Fields that will be removed
 
@@ -22,7 +23,6 @@
 * `SmgActive` -> Obsolete refer to PublishedOn
 * `ODHActive` -> Obsolete refer to PublishedOn
 * `TourismVereinId` -> This is found into Mapping 'lts.tourismOrganization.rid'
-* `MainLanguage` -> Not more available
 * `AccoType`,`AccoTypeId` -> only use Information that is published into Tags
 * `AccoCategory`,`AccoCategoryId` -> only use Information that is published into Tags
 * `AccoBoards`,`BoardIds` -> only use Information that is published into Tags
