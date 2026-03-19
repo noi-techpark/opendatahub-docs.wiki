@@ -16,6 +16,7 @@
 ## Deprecated Fields that will be removed
 
 * `Gpstype`,`Latitude`,`Longitude`,`Altitude`,`AltitudeUnitofMeasure` on Root level are deprecated use `GpsInfo`
+* `GpsPoints` deprecated use `GpsInfo`
 * `SmgTags` -> Obsolete refer to Tags
 * `ODHTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
