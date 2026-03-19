@@ -35,6 +35,8 @@ WIP: not finished yet
 
 ## Fields that differs because of the Interface changes
 
+### Accommodations
+
 * `Review.trustyou.Score`,`TrustYouScore` -> Corrected, example from 960.0 to 96.0
 * `Review.trustyou.State` -> Info is populated from the new LTS Interface
 * `Mapping.lts.representationMode` --> Info is populated from the new LTS Interface
@@ -60,4 +62,11 @@ WIP: not finished yet
 * `AccoProperties` --> More infos added like HasDorm,HasPitches
 * `OperationSchedule` --> Info is populated from the new LTS interface
 
+### Accommodation Rooms Source lts
 
+* `Mapping` --> More infos available 
+* `PriceFrom` --> More infos available
+* `PriceFromPerUnit` --> More infos available 
+* `Properties` --> More infos available like Baths, Toilets, DiningRooms, LivingRooms, SquareMeters, SleepingRooms
+* `ImageGallery.ImageDesc` --> shifted to `ImageGallery.ImageTitle`
+* `ImageGallery.ImageName` --> added LTS RID as ImageName
