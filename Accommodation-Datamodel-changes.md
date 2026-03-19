@@ -32,3 +32,33 @@ WIP: not finished yet
 * `AccoType`,`ThemeIds` -> to define if only used into Tags
 * `TourismVereinId`
 * `MainLanguage`
+
+## Fields that differs because of the Interface changes
+
+* `Review.trustyou.Score` ->
+* `Review.trustyou.State` ->
+* `Mapping.lts.representationMode` -->
+* `TagIds` -->
+* `RatePlan` -->
+* `AccoDetail.LANG.Vat` -->
+* `AccoDetail.LANG.Lastname` -->
+* `AccoDetail.LANG.Firstname` -->
+* `AccoDetail.LANG.NameAddition` -->
+* `AccoOverview.Apartments` -->
+* `AccoOverview.MaxPersons` -->
+* `AccoOverview.TotalRooms` -->
+* `AccoOverview.DoubleRooms` -->
+* `AccoOverview.SingleRooms` -->
+* `AccoOverview.TripleRooms` -->
+* `AccoOverview.ApartmentBeds` -->
+* `AccoOverview.QuadrupleRooms` -->
+* `GastronomyId` -->
+* `ImageGallery.ImageDesc` --> shifted to `ImageGallery.ImageTitle`
+* `ImageGallery.ImageName` -->
+* `IsGastronomy` -->
+* `AccoProperties` -->
+* `OperationSchedule` -->
+* `ImageGallery.Height` -->
+* `ImageGallery.Height` -->
+* `ImageGallery.Height` -->
+
