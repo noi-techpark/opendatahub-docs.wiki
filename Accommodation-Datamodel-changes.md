@@ -35,30 +35,29 @@ WIP: not finished yet
 
 ## Fields that differs because of the Interface changes
 
-* `Review.trustyou.Score` ->
-* `Review.trustyou.State` ->
-* `Mapping.lts.representationMode` -->
-* `TagIds` -->
-* `RatePlan` -->
-* `AccoDetail.LANG.Vat` -->
-* `AccoDetail.LANG.Lastname` -->
-* `AccoDetail.LANG.Firstname` -->
-* `AccoDetail.LANG.NameAddition` -->
-* `AccoOverview.Apartments` -->
-* `AccoOverview.MaxPersons` -->
-* `AccoOverview.TotalRooms` -->
-* `AccoOverview.DoubleRooms` -->
-* `AccoOverview.SingleRooms` -->
-* `AccoOverview.TripleRooms` -->
-* `AccoOverview.ApartmentBeds` -->
-* `AccoOverview.QuadrupleRooms` -->
-* `GastronomyId` -->
+* `Review.trustyou.Score`,`TrustYouScore` -> Corrected, example from 960.0 to 96.0
+* `Review.trustyou.State` -> Info is populated from the new LTS Interface
+* `Mapping.lts.representationMode` --> Info is populated from the new LTS Interface
+* `MainLanguage` --> Info no more available
+* `TagIds`,`Tags`  --> Added also Tags for accommodationmealplans
+* `RatePlan` --> Info is populated from the new LTS Interface
+* `AccoDetail.LANG.Vat` --> This info is no more available from the new LTS interface
+* `AccoDetail.LANG.Lastname` --> This info is no more available from the new LTS interface, used name2 to populate this field
+* `AccoDetail.LANG.Firstname` --> This info is no more available from the new LTS interface, used name2 to populate this field
+* `AccoDetail.LANG.NameAddition` --> This info is no more available from the new LTS interface, used name2 to populate this field
+* `AccoOverview.Apartments` --> This info is no more available from the new LTS interface
+* `AccoOverview.MaxPersons` --> This info is no more available from the new LTS interface
+* `AccoOverview.TotalRooms` --> This info is no more available from the new LTS interface
+* `AccoOverview.DoubleRooms` --> This info is no more available from the new LTS interface
+* `AccoOverview.SingleRooms` --> This info is no more available from the new LTS interface
+* `AccoOverview.TripleRooms` --> This info is no more available from the new LTS interface
+* `AccoOverview.ApartmentBeds` --> This info is no more available from the new LTS interface
+* `AccoOverview.QuadrupleRooms` --> This info is no more available from the new LTS interface
+* `GastronomyId` --> This info is no more available from the new LTS interface
 * `ImageGallery.ImageDesc` --> shifted to `ImageGallery.ImageTitle`
-* `ImageGallery.ImageName` -->
-* `IsGastronomy` -->
-* `AccoProperties` -->
-* `OperationSchedule` -->
-* `ImageGallery.Height` -->
-* `ImageGallery.Height` -->
-* `ImageGallery.Height` -->
+* `ImageGallery.ImageName` --> added LTS RID as ImageName
+* `IsGastronomy` --> This info is no more available from the new LTS interface
+* `AccoProperties` --> More infos added like HasDorm,HasPitches
+* `OperationSchedule` --> Info is populated from the new LTS interface
+
 
