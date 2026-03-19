@@ -13,6 +13,7 @@
 * `TVMember` -> moved to AccoProperties
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
 * `MainLanguage` -> Not more available
+* `Representation` -> moved to Mapping Section
 
 ## Deprecated Fields that will change in the near future
 
