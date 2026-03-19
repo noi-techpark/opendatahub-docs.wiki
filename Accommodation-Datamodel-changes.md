@@ -26,7 +26,6 @@
 * `AccoCategory`,`AccoCategoryId` -> only use Information that is published into Tags
 * `AccoBoards`,`BoardIds` -> only use Information that is published into Tags
 * `AccoFeatures` -> only use Information that is published into Tags (not yet published on Tags)
-
 * `AccoBadges`,`BadgeIds` -> only use Information that is published into Tags (not yet published on Tags)
 * `AccoThemes`,`ThemeIds` -> only use Information that is published into Tags (not yet published on Tags)
 * `SpecialFeaturesIds` -> only use Information that is published into Tags (not yet published on Tags)
