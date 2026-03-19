@@ -14,7 +14,7 @@
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
 * `MainLanguage` -> Not more available
 
-## Deprecated Fields that will be removed
+## Deprecated Fields that will change in the near future
 
 * `Gpstype`,`Latitude`,`Longitude`,`Altitude`,`AltitudeUnitofMeasure` on Root level are deprecated use `GpsInfo`
 * `GpsPoints` deprecated use `GpsInfo`
@@ -32,6 +32,7 @@
 * `SpecialFeaturesIds` -> to check if this is moved to Tags / AdditionalProperties
 * `MarketingGroupIds` -> to check if this is moved to Tags / AdditionalProperties
 * `IndependentData` -> to check if this is moved to AdditionalProperties
+* `AccoHGVInfo`,`AccoLTSInfo` -> to check if this is moved to AdditionalProperties
 
 ## Fields that differs because of the Interface changes
 
