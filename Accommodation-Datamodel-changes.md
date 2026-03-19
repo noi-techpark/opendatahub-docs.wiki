@@ -31,6 +31,7 @@
 * `AccoThemes`,`ThemeIds` -> to check if this is moved to Tags / AdditionalProperties
 * `SpecialFeaturesIds` -> to check if this is moved to Tags / AdditionalProperties
 * `MarketingGroupIds` -> to check if this is moved to Tags / AdditionalProperties
+* `IndependentData` -> to check if this is moved to AdditionalProperties
 
 ## Fields that differs because of the Interface changes
 
