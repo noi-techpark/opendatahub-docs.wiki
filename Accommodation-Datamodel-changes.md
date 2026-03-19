@@ -1,5 +1,3 @@
-WIP: not finished yet
-
 ## Field to be Removed shortly
 * `TrustYouID` -> moved to Review.trustyou
 * `TrustYouScore` -> moved to Review.trustyou
