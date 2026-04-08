@@ -38,12 +38,9 @@
 
 ### Accommodations
 
-* `Review.trustyou.Score`,`TrustYouScore` -> Corrected, example from 960.0 to 96.0
-* `Review.trustyou.State` -> Info is populated from the new LTS Interface
-* `Mapping.lts.representationMode` --> Info is populated from the new LTS Interface
+* `TrustYouScore` -> Corrected, example from 960.0 to 96.0
 * `MainLanguage` --> Info no more available
 * `TagIds`,`Tags`  --> Added also Tags for accommodationmealplans
-* `RatePlan` --> Info is populated from the new LTS Interface
 * `AccoDetail.LANG.Vat` --> This info is no more available from the new LTS interface
 * `AccoDetail.LANG.Lastname` --> This info is no more available from the new LTS interface, used name2 to populate this field
 * `AccoDetail.LANG.Firstname` --> This info is no more available from the new LTS interface, used name2 to populate this field
@@ -62,6 +59,10 @@
 * `IsGastronomy` --> This info is no more available from the new LTS interface
 * `AccoProperties` --> More infos added like HasDorm,HasPitches
 * `OperationSchedule` --> Info is populated from the new LTS interface
+* `RatePlan` --> Info is populated from the new LTS Interface
+* `Review.trustyou.Score` -> Info is populated from the new LTS Interface
+* `Review.trustyou.State` -> Info is populated from the new LTS Interface is not more numeric has values ("rated","notRated","underValued")
+* `Mapping.lts.representationMode` --> New field Info is populated from the new LTS Interface is not more numeric has this values ("full","minimal","none")
 
 ### Accommodation Rooms Source lts
 
