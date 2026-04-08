@@ -1,3 +1,6 @@
+## Field not more available after LTS Interface switch
+* `MainLanguage` -> Not more available
+
 ## Field to be Removed shortly
 * `TrustYouID` -> moved to Review.trustyou
 * `TrustYouScore` -> moved to Review.trustyou
@@ -12,7 +15,6 @@
 * `IsAccommodation` -> moved to AccoProperties
 * `TVMember` -> moved to AccoProperties
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
-* `MainLanguage` -> Not more available
 * `Representation` -> moved to Mapping Section (Mapping.lts.representationMode Values can be ("full","minimal","none")
 
 ## Deprecated Fields that will change in the near future
