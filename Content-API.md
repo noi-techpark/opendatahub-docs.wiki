@@ -115,6 +115,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Accommodation Datamodel changes]] <br>
   Changes in the Accommodation Datamodel
 
+* [[Suedtirol Wine Pois and WineAwards Datamodel changes]] <br>
+  Changes in the Suedtirol Wine Pois and WineAwards Datamodel
+
 * [[Migration-Status-and-where-the-Data-can-be-edited]] <br>
   Migration status
 
