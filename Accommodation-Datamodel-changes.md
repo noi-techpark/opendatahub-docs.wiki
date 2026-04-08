@@ -1,6 +1,3 @@
-## Field not more available after LTS Interface switch
-* `MainLanguage` -> Not more available
-
 ## Field to be Removed shortly
 * `TrustYouID` -> moved to Review.trustyou
 * `TrustYouScore` -> moved to Review.trustyou
