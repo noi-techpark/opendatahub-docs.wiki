@@ -118,6 +118,9 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Suedtirol Wine Pois and WineAwards Datamodel changes]] <br>
   Changes in the Suedtirol Wine Pois and WineAwards Datamodel
 
+* [[EventShort to Event Migration guide]] <br>
+  The obsolete Endpoint EventShort will be integrated into the Event Endpoint, full migration guide here
+
 * [[Migration-Status-and-where-the-Data-can-be-edited]] <br>
   Migration status
 
