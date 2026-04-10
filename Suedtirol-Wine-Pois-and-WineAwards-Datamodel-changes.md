@@ -100,6 +100,7 @@ has been **migrated and normalized** into: `AdditionalProperties.SuedtirolWeinCo
 
 ##### Important Notes
 
+- Native **multilanguage support via dictionaries**
 - `PoiProperty` and `PoiServices` are **deprecated** and will be removed.
 - String booleans like `"True"` / `"False"` are now **actual booleans**.
 - Comma-separated values (e.g. wines) are now proper arrays.
