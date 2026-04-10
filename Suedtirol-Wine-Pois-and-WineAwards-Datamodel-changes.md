@@ -35,10 +35,6 @@ All wine-related POI data previously exposed via:
 
 has been **migrated and normalized** into: `AdditionalProperties.SuedtirolWeinCompanyDataProperties`
 
-- Strong typing (booleans, arrays, strings instead of string values)
-- Structured fields instead of `Name` / `Value` pairs
-- Native **multilanguage support via dictionaries**
-
 #### Example
 
 ##### Before (deprecated)
