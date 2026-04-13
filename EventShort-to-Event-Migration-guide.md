@@ -6,115 +6,35 @@ SPDX-License-Identifier: CC0-1.0
 
 # Mitigation Guide 
 
-The goal was to kill the 'EventShort' endpoint and let everything depend on the 'Event' endpoint. To allow this it was necessar to adapt the APIs of 'EventShort' to the APIs of 'Event'.
+The objective is to migrate the responsibilities of the *EventShort* endpoint to the *Event* endpoint, ensuring that all services depend solely on the latter. To enable this transition, it was necessary to align and adapt the *EventShort* APIs so that they are fully compatible with the *Event* APIs.
 
 ## Fiels
 
-'Event' and 'EventShort' have different structures with different field names. To reuse the existing structure it was necessari to adapt the code to the new field names.
+The *Event* and *EventShort* entities have different data structures and use different field names. In order to reuse the existing structure, it was necessary to update the code to accommodate the new field names.
 
-#### <b>Event start date</b>
-Old field
-```
-RoomStartDate
-```
-New field :
-```
-EventDate.FromUTC
-```
-
-#### <b>Event end date</b>
-Old field
-```
-RoomEndDate
-```
-New field :
-```
-EventDate.ToUTC
-```
-
-#### <b>subTitle</b>
-Old field
-```
-Subtitle
-```
-New field :
-```
-EventDate.EventDateAdditionalInfo.en.Description
-```
-
-#### <b>companyName</b>
-Old field
-```
-CompanyName
-```
-New field :
-```
-OrganizerInfos.en.CompanyName
-```
-
-#### <b>webAddress</b>
-Old field
-```
-EventWebAddress
-```
-New field :
-```
-contactinfo.en.Url
-```
+| Old Field| New Field |
+|-------------------------|----------|
+| `RoomStartDate` | `EventDate.FromUTC` |
+| `RoomEndDate` | `EventDate.ToUTC` |
+| `Subtitle` | `EventDate.EventDateAdditionalInfo.en.Description` |
+| `EventWebAddress` | `contactinfo.en.Url` |
+| `SpaceDesc` | `EventData.VenueRoomDetailsIds` |
 
 #### <b>Room</b>
 
-In the "Event" endpoint the id of the room is stored as an alfanumeric string. Through an http request to the Venues collector it is possible to find the name of the room corrisponding to the id.
-
-Old field
-```
-SpaceDesc
-```
-New field :
-```
-EventData.VenueRoomDetailsIds
-```
+In the *Event* endpoint, the room ID is stored as an alphanumeric string. By sending an HTTP request to the Venues collector, it is possible to retrieve the corresponding room name associated with that ID.
 
 ## Query parameters
-The 'Event' endpoint has also different query parameters. Parameters changed : 
+The Event endpoint also introduces different query parameters. The parameters that have changed are:
 
-#### <b>Location </b>
-Old field
-```
-eventlocation
-```
-New field :
-```
-tagfilter
-```
-
-#### <b>Start date</b>
-Old field
-```
-startdate
-```
-New field :
-```
-begindate
-```
-
-#### <b>Sorting</b>
-Old field
-```
-sortorder
-```
-New field :
-```
-sort
-```
-
-#### <b>Fields addes</b>
-
-```
-["active", "true"],
-["optimizedates", "true"],
-["denormalize", "true"],
-```
+| Old Field | New Field | Type |
+|-------------------------|----------|----------|
+| `eventlocation` | `tagfilter` | `string` : `eventlocation:xxx`  |
+| `startdate` | `begindate` | `timestamp` |
+| `sortorder` | `sort` | `string` |
+| `-` | `active` | `boolean` |
+| `-` | `optimizedates` | `boolean` |
+| `-` | `denormalize` | `boolean` |
 
 ## API
 
