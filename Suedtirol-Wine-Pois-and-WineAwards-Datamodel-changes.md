@@ -112,3 +112,19 @@ has been **migrated and normalized** into: `AdditionalProperties.SuedtirolWeinCo
 
 Endpoint WineAward
 
+### How to filter the Data
+
+* publishedon --> The PublishedOn Filter can be used to retreive all data that are for interest of a data consumer. The Publisher is only added if the data is Active.
+
+---
+---
+
+### Deprecated fields
+
+This field are deprecated and should not be used since they will be removed in the near future
+
+* `OdhActive` --> use `PublishedOn`
+* `CustomId` --> use `Mapping`
+* `SmgActive` --> use `PublishedOn`
+
+---
