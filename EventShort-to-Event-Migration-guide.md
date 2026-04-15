@@ -4,9 +4,9 @@ SPDX-FileCopyrightText: NOI Techpark <digital@noi.bz.it>
 SPDX-License-Identifier: CC0-1.0
 -->
 
-# Mitigation Guide 
+# Migration Guide 
 
-The objective is to migrate the responsibilities of the *EventShort* endpoint to the *Event* endpoint, ensuring that all services depend solely on the latter. To enable this transition, it was necessary to align and adapt the *EventShort* APIs so that they are fully compatible with the *Event* APIs.
+The objective is to migrate the responsibilities of the *EventShort* endpoint to the *Event* endpoint, ensuring that all services depend solely on the latter. Since the *EventShort* API returns a JSON structure different from the *Event* API, the latter needed to be adapted to match the former and ensure compatibility
 
 ## Fiels
 
