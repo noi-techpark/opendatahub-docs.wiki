@@ -17,11 +17,11 @@ _Simple Hint: If Save/Delete functionality on the Legacy Instance is no more pre
 | Gastronomy          | LTS api v2       | fully migrated     |                          |X                          |
 | Activity            | LTS api v2       | fully migrated     |                          |X                          |
 | Poi                 | LTS api v2       | fully migrated     |                          |X                          |
-| Accommodation       | LTS api v2       | partially migrated |                          |X                          |
+| Accommodation       | LTS api v2       | fully migrated     |                          |X                          |
 | Webcams             | LTS api v2       | fully migrated     |                          |X                          |
 | Measuringpoints     | LTS api v2       | fully migrated     |                          |X                          |
 | Venues              | LTS api v2       | fully migrated     |                          |X                          |
-| ODHTags             |                  |                    |X                         |                           |
+| ODHTags             |                  | fully migrated     |                          |X                          |
 | Tags                |                  | main instane only  |                          |X                          |
 | District            |                  | fully migrated     |                          |X                          |
 | Municipality        |                  | fully migrated     |                          |X                          |
