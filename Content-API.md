@@ -124,6 +124,13 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[Migration-Status-and-where-the-Data-can-be-edited]] <br>
   Migration status
 
+### Inserting Data with the Databrowser
+
+* [[How to insert Events]] <br>
+  Use the Databrowser to manually insert Events
+
+
+
 ## Frequently asked questions
 
 * [[I get CORS errors by using the open data hub api]]  
