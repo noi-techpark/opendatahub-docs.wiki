@@ -8,30 +8,49 @@ SPDX-License-Identifier: CC0-1.0
 
 The objective is to migrate the responsibilities of the *EventShort* endpoint to the *Event* endpoint, ensuring that all services depend exclusively on the latter. To enable this transition, it was necessary to align and adapt the *EventShort* APIs to make them fully compatible with the *Event* APIs.
 
+EventShort endpoint :
+```
+https://tourism.api.opendatahub.com/v1/EventShort/
+```
+
+Event endpoint : 
+```
+https://tourism.api.opendatahub.com/v1/Event/
+```
+
+## Denormalize
+
 In the *EventShort* endpoint, events can contain multiple values for the *RoomBooked* field. This allows a single event to take place in different rooms on different dates. 
 The web component would retrieve an event from the *EventShort* endpoint and, for each *RoomBooked* value, create a record which was then displayed. This resulted in multiple records being displayed for the same event.
 To avoid this, HTTP requests were made to the *EventShort/GetbyRoomBooked* endpoint, which created the various records separately so that, with the correct query parameters, it returned only one record, which was then displayed correctly.
 
 In the *Event* endpoint we have the same situation. Intead of multiple *RoomBooked* entries, there are multiple *EventDate*. To obtain only the required record, the query parameter `denormalize` was added.
-When the query parameter `denormalize=true` is used, an Event with multiple *EventDates* is taken, and one Event is created for each *EventDate* record.
+When the query parameter `denormalize=true` is used, an event with multiple *EventDates* is taken, and one Event is created for each *EventDate* record.
 The data model remains the same, except that only one record is present in *EventDates*.
 The web component uses only the record filtered by the query parameters.
 The concept applied through  `denormalize` can be extended  to any array-based structure, thus offering greater portability.
 
 ## Fields
 
-The *Event* and *EventShort* entities have different data structures and use different field names. In order to reuse the existing structure, it was necessary to update the code to accommodate the new field names.
+The *Event* and *EventShort* entities have different data structures and use different field names. In order to reuse the existing structure, it was necessary to update the code to accommodate the new field names. Most fields are now mapped into nested structures.
 
 | Old Field| New Field |
 |-------------------------|----------|
-| `RoomStartDate` | `EventDate.FromUTC` |
-| `RoomEndDate` | `EventDate.ToUTC` |
+| `RoomStartDate` | `EventDate.From` |
+| `RoomEndDate` | `EventDate.To` |
+| `RoomStartDateUTC` | `EventDate.FromUTC` |
+| `RoomEndDateUTC` | `EventDate.ToUTC` |
 | `Subtitle` | `EventDate.EventDateAdditionalInfo.en.Description` |
 | `EventWebAddress` | `contactinfo.en.Url` |
 | `SpaceDesc` | `EventData.VenueRoomDetailsIds` |
+| `CompanyName` | `OrganizerInfos.en.CompanyName` |
 
-#### <b>Room</b>
+<br>Some fields are no longer stored as simple values, but as arrays:
+- `EventDate`
+- `VenueRoomDetailsIds` 
 
+#### <b>Venue</b>
+In the *EventShort* endpoint, specifically in *EventShort/GetbyRoomBooked*, rooms were stored in the fields `SpaceDesc` and `SpaceDescList`. In the *Event* endpoint, rooms were stored only in `EventData.VenueRoomDetailsIds`. 
 In the *Event* endpoint, the room ID is stored as an alphanumeric string. By sending an HTTP request to the *Venues* collector, it is possible to retrieve the room name corresponding to that ID.
 
 ## Query parameters
@@ -48,15 +67,22 @@ The Event endpoint also introduces different query parameters. The parameters th
 
 ## API
 
-#### <b>Base</b>
+#### <b>Event</b>
 To retrieve the current events, a request is sent to the endoint : 
 ```
 "https://tourism.api.opendatahub.com/v1/Event?"
 ```
 
 #### <b>Venues</b>
-To obtain the room name of an event, a request is sent to the endpoint: : 
+To obtain the room name of an event, a request is sent to the endpoint: 
 ```
 "https://tourism.api.opendatahub.com/v1/Venue?"
 ```
-This ensures that the room name can be retrieved dynamically
+As the room is stored as an alphanumeric id, this call ensures that the actual room name can be retrieved dynamically.
+
+#### <b>Room mapping</b>
+There was a function called `fetchRoomMapping` that allowed linking a room name to a URL displaying the room on a map of the NOI building. This functionality also depended on the *EventShort* endpoint.
+For the *Event* endpoint, the process was more complex. It was necessary to retrieve the venues from another API and create a similar structure to the previous one. To achieve this, a request is sent to the following endpoint:
+```
+"https://tourism.api.opendatahub.testingmachine.eu/v1/Venue?idlist=urn:venue:noi:6b3f0a14-3c5b-5d09-81f3-3ebe5b7885ea&denormalize=true&fields=RoomDetails.[*].Shortname,RoomDetails.[*].Mapping.maps.roommapping"
+```
