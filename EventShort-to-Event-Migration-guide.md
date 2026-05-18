@@ -84,5 +84,5 @@ As the room is stored as an alphanumeric id, this call ensures that the actual r
 There was a function called `fetchRoomMapping` that allowed linking a room name to a URL displaying the room on a map of the NOI building. This functionality also depended on the *EventShort* endpoint.
 For the *Event* endpoint, the process was more complex. It was necessary to retrieve the venues from another API and create a similar structure to the previous one. To achieve this, a request is sent to the following endpoint:
 ```
-"https://tourism.api.opendatahub.testingmachine.eu/v1/Venue?idlist=urn:venue:noi:6b3f0a14-3c5b-5d09-81f3-3ebe5b7885ea&denormalize=true&fields=RoomDetails.[*].Shortname,RoomDetails.[*].Mapping.maps.roommapping"
+"https://tourism.api.opendatahub.com/v1/Venue?idlist=urn:venue:noi:6b3f0a14-3c5b-5d09-81f3-3ebe5b7885ea&denormalize=true&fields=RoomDetails.[*].Shortname,RoomDetails.[*].Mapping.maps.roommapping"
 ```
