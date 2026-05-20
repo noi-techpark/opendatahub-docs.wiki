@@ -37,7 +37,7 @@ Source: Provider of this Tag
 ## Get all available Tags
 
 Retrieve all Tags  
-`https://tourism.api.opendatahub.bz.it/v1/Tag`
+`https://tourism.api.opendatahub.com/v1/Tag`
 
 Retrieve all Tags for a certain entity (Refers to _Meta.Type)
 * accommodation
@@ -47,18 +47,18 @@ Retrieve all Tags for a certain entity (Refers to _Meta.Type)
 * region ......
 
 Example all Tags available for the entity 'odhactivitypoi'
-`https://tourism.api.opendatahub.bz.it/v1/Tag?validforentity=odhactivitypoi`
+`https://tourism.api.opendatahub.com/v1/Tag?validforentity=odhactivitypoi`
 
 It is also possible to use the fields filter to get only the information that is for interest  
 example:  
 If you want to only select what is for interest in this call use the fields filter (Here only the Id and the Tagname in de is retrieved)  
-`https://tourism.api.opendatahub.bz.it/v1/Tag?validforentity=odhactivitypoi&fields=Id,TagName.de`
+`https://tourism.api.opendatahub.com/v1/Tag?validforentity=odhactivitypoi&fields=Id,TagName.de`
 
 Retrieve all Tags from a source
-`https://tourism.api.opendatahub.bz.it/v1/Tag?source=noi`
+`https://tourism.api.opendatahub.com/v1/Tag?source=noi`
 
 Retrieve all Tags of a certain Type
-`https://tourism.api.opendatahub.bz.it/v1/Tag?types=eventcategory`
+`https://tourism.api.opendatahub.com/v1/Tag?types=eventcategory`
 
 
 Example
@@ -78,8 +78,8 @@ Then use the Id of the Tags to filter with
 
 Simply pass the Tag Id to the `tagfilter`  
 Example on the ODHActivityPoi Endpoint:  
-`https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?tagfilter=bikeguides`  
+`https://tourism.api.opendatahub.com/v1/ODHActivityPoi?tagfilter=bikeguides`  
 Use more Tag Ids  
-`https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi?tagfilter=bikeguides,brennereien`  
+`https://tourism.api.opendatahub.com/v1/ODHActivityPoi?tagfilter=bikeguides,brennereien`  
 The filter allows only to filter on more Tagswith an OR conjunction
 
