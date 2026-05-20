@@ -81,5 +81,5 @@ Example on the ODHActivityPoi Endpoint:
 `https://tourism.api.opendatahub.com/v1/ODHActivityPoi?tagfilter=bikeguides`  
 Use more Tag Ids  
 `https://tourism.api.opendatahub.com/v1/ODHActivityPoi?tagfilter=bikeguides,brennereien`  
-The filter allows only to filter on more Tagswith an OR conjunction
+The filter allows only to filter on more Tags with an OR conjunction
 
