@@ -65,8 +65,10 @@ Example
 
 ## Tag Types
 
-Currently there are this Tag Types available
+Currently there are this Tag Types available.  
+Use the Distinct Filter to get all available Types:
 
+`https://tourism.api.opendatahub.com/v1/Distinct?type=tag&fields=Types.[]&getasarray=true`
 
 
 
