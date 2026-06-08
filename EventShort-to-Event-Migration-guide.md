@@ -58,7 +58,7 @@ The Event endpoint also introduces different query parameters. The parameters th
 
 | Old Field | New Field | Type |
 |-------------------------|----------|----------|
-| `eventlocation` | `tagfilter` | `string` : `eventlocation:xxx`  |
+| `eventlocation` | `tagfilter` | `string` : `noi|ec|noibruneck` (Noi Techpark, Eurac, Noi Bruneck)  |
 | `startdate` | `begindate` | `timestamp` |
 | `sortorder` | `sort` | `string` |
 | `-` | `active` | `boolean` |
