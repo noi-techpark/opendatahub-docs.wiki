@@ -110,9 +110,10 @@ Here, you can choose from the available rooms for the selected venue.
 Note: Changing the venue will remove any previously selected rooms.<br>
 ![Rooms](https://raw.githubusercontent.com/LucaBarbolini/Noi-tech-park-databrowser-event-guide-images/main/Rooms.png)<br>
 If some rooms are missing, for NOI and NOI Bruneck it is possible to add a new room using the following endpoints:
-- [NOI](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:noi:6b3f0a14-3c5b-5d09-81f3-3ebe5b7885ea?searchfilter=noi#room-management)
-- [NOI Bruneck](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:noibruneck:aa571d89-36c1-50fa-9400-7f15b1ae814b?searchfilter=noi#room-management)
-
+- [NOI](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:noi:6b3f0a14-3c5b-5d09-81f3-3ebe5b7885ea?searchfilter=NOI Techpark#room-management)
+- [NOI Bruneck](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:noibruneck:aa571d89-36c1-50fa-9400-7f15b1ae814b?searchfilter=noi bruneck#room-management)
+- [Eurac](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:eurac:df155f71-5cea-5a29-9ebc-213fad6ac1eb?searchfilter=eurac#room-management)
+- [Other](https://databrowser.opendatahub.testingmachine.eu/dataset/detail/tourism/v1/Venue/urn:venue:out:f917939b-ddca-506a-a8fa-944d5bda39b1?searchfilter=other#room-management)
 
 ### One day events
 Events that extend over a maximum of one day are entered with start and end dates and thus visualized on all channels. If the total time of an event, including set-up and dismantling work, differs from the official times of the event, e.g. starts an hour earlier and ends half an hour later, then a separate room must be booked for this with the corresponding time and *Active* should be set as false. *Active=false* means that the room is booked internally in the system, but is not displayed as booked on the channels.
