@@ -44,6 +44,11 @@ The *Event* and *EventShort* entities have different data structures and use dif
 | `EventWebAddress` | `contactinfo.en.Url` |
 | `SpaceDesc` | `EventData.VenueRoomDetailsIds` |
 | `CompanyName` | `OrganizerInfos.en.CompanyName` |
+| `TechnologyFields` | `TagIds` |
+| `TechnologyFields` | `Tags` |
+| `CustomTagging` | `TagIds` |
+| `CustomTagging` | `Tags` |
+
 
 <br>Some fields are no longer stored as simple values, but as arrays:
 - `EventDate`
@@ -58,7 +63,7 @@ The Event endpoint also introduces different query parameters. The parameters th
 
 | Old Field | New Field | Type |
 |-------------------------|----------|----------|
-| `eventlocation` | `tagfilter` | `string` : `noi|ec|noibruneck` (Noi Techpark, Eurac, Noi Bruneck)  |
+| `eventlocation` | `tagfilter` | `string` : `noi,ec,noibruneck` (Noi Techpark, Eurac, Noi Bruneck)  |
 | `startdate` | `begindate` | `timestamp` |
 | `sortorder` | `sort` | `string` |
 | `-` | `active` | `boolean` |
