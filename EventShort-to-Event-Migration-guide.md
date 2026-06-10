@@ -54,6 +54,9 @@ The *Event* and *EventShort* entities have different data structures and use dif
 - `EventDate`
 - `VenueRoomDetailsIds` 
 
+#### Tags
+Note: The Tags which were located in `TechnologyFields` and `CustomTagging` all now shifted to `TagIds` (where only the Ids are saved) and also to `Tags` (where more detailed info on the Tag is available). The Tag itself 
+
 #### <b>Venue</b>
 In the *EventShort* endpoint, specifically in *EventShort/GetbyRoomBooked*, rooms were stored in the fields `SpaceDesc` and `SpaceDescList`. In the *Event* endpoint, rooms were stored only in `EventData.VenueRoomDetailsIds`. 
 In the *Event* endpoint, the room ID is stored as an alphanumeric string. By sending an HTTP request to the *Venues* collector, it is possible to retrieve the room name corresponding to that ID.
@@ -73,7 +76,7 @@ The Event endpoint also introduces different query parameters. The parameters th
 ## API
 
 #### <b>Event</b>
-To retrieve the current events, a request is sent to the endoint : 
+To retrieve the current events, a request is sent to the endpoint : 
 ```
 "https://tourism.api.opendatahub.com/v1/Event?"
 ```
