@@ -56,11 +56,11 @@ The *Event* and *EventShort* entities have different data structures and use dif
 
 #### Tags
 Note: The Tags which were located in `TechnologyFields` and `CustomTagging` all now shifted to `TagIds` (where only the Ids are saved) and also to `Tags` (where more detailed info on the Tag is available). The Tag itself contains more detailed Infos about the added Tags.
-
-The complete Tag Information is available in the Tags Endpoint 
-`v1/Tag?types=customtagging` Custom Tags
-`v1/Tag?types=technologyfields` Technology Fields
-`v1/Tag?types=eventlocation` EventLocation
+  
+The complete Tag Information is available in the Tags Endpoint  
+`v1/Tag?types=customtagging` Custom Tags  
+`v1/Tag?types=technologyfields` Technology Fields  
+`v1/Tag?types=eventlocation` EventLocation  
 
 #### <b>Venue</b>
 In the *EventShort* endpoint, specifically in *EventShort/GetbyRoomBooked*, rooms were stored in the fields `SpaceDesc` and `SpaceDescList`. In the *Event* endpoint, rooms were stored only in `EventData.VenueRoomDetailsIds`. 
