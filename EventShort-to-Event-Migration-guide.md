@@ -55,12 +55,29 @@ The *Event* and *EventShort* entities have different data structures and use dif
 - `VenueRoomDetailsIds` 
 
 #### Tags
-Note: The Tags which were located in `TechnologyFields` and `CustomTagging` all now shifted to `TagIds` (where only the Ids are saved) and also to `Tags` (where more detailed info on the Tag is available). The Tag itself contains more detailed Infos about the added Tags.
+Note: The EventShortTypes Endpoint is also deprecated so all Tags which were located in `TechnologyFields` and `CustomTagging` all now shifted to `TagIds` (where only the Ids are saved) and also to `Tags` (where more detailed info on the Tag is available). The Tag itself contains more detailed Infos about the added Tags.
   
 The complete Tag Information is available in the Tags Endpoint  
 `v1/Tag?types=customtagging` Custom Tags  
 `v1/Tag?types=technologyfields` Technology Fields  
 `v1/Tag?types=eventlocation` EventLocation  
+  
+The Event Endpoint can be filtered by TagIds:  
+By using the `tagfilter`  
+`v1/Event?tagfilter=digital`  
+By default when passing multiple tags, they are combined with a OR
+`v1/Event?tagfilter=digital,techtransfer` is equal to `v1/Event?tagfilter=or(digital,techtransfer)` 
+And AND is done this way `v1/Event?tagfilter=and(digital,techtransfer)`
+  
+By using the `rawfilter`
+`v1/Event?rawfilter=in(TagIds.[],'digital')`  
+OR  
+`v1/Event?rawfilter=in(Tags.[].Id,'digital')`  
+`v1/Event?rawfilter=in(Tags.[].Name,'Digital')`  
+AND/OR  
+`v1/Event?rawfilter=or(in(TagIds.[],'digital'),in(TagIds.[],'techtransfer'))`  
+`v1/Event?rawfilter=and(in(TagIds.[],'digital'),in(TagIds.[],'techtransfer'))`
+  
 
 #### <b>Venue</b>
 In the *EventShort* endpoint, specifically in *EventShort/GetbyRoomBooked*, rooms were stored in the fields `SpaceDesc` and `SpaceDescList`. In the *Event* endpoint, rooms were stored only in `EventData.VenueRoomDetailsIds`. 
