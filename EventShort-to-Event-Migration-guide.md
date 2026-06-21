@@ -63,13 +63,13 @@ The complete Tag Information is available in the Tags Endpoint
 `v1/Tag?types=eventlocation` EventLocation  
   
 The Event Endpoint can be filtered by TagIds:  
-By using the `tagfilter`  
+##### By using the `tagfilter`  
 `v1/Event?tagfilter=digital`  
 By default when passing multiple tags, they are combined with a OR
 `v1/Event?tagfilter=digital,techtransfer` is equal to `v1/Event?tagfilter=or(digital,techtransfer)` 
 And AND is done this way `v1/Event?tagfilter=and(digital,techtransfer)`
   
-By using the `rawfilter`
+##### By using the `rawfilter`
 `v1/Event?rawfilter=in(TagIds.[],'digital')`  
 OR  
 `v1/Event?rawfilter=in(Tags.[].Id,'digital')`  
