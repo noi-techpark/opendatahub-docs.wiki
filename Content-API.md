@@ -24,10 +24,13 @@ Information about specific Logic or Parameters used in the Content API can be fo
   Common structures (_Meta, LicenseInfo ...) all datasets offers
 
 * [[Common parameters, fields, language, searchfilter, removenullvalues, updatefrom]]  
-  How to use the custom filtering/sorting Open Data Hub Tourism api offers
+  How to use the custom filtering/sorting Open Data Hub Content api offers
 
 * [[Using rawfilter and rawsort on the Open Data Hub Content Api]]  
-  How to use the custom filtering/sorting Open Data Hub Tourism api offers
+  How to use the custom filtering/sorting Open Data Hub Content api offers
+
+* [[Using tagfilter on the Open Data Hub Content Api]]  
+  How to use the tagfilter Open Data Hub Content api offers
 
 * [[The seed parameter]]  
   How to use the seed parameter for random sorting
@@ -97,9 +100,6 @@ Information about specific Logic or Parameters used in the Content API can be fo
 ### ODHActivityPoi
 * [[ODHActivityPoi]] <br>
   Informations about how to use the ODHActivityPoi endpoint, how filters should be used etc..
-
-* [[Filter ODHActivityPoi by Tags]] <br>
-  Informations about how to use the new tagfilter for ODHActivityPois which offers more possibilities to filter..
 
 ### Migration Guides
 
