@@ -101,10 +101,10 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[ODHActivityPoi]] <br>
   Informations about how to use the ODHActivityPoi endpoint, how filters should be used etc..
 
-### Migration Guides
+### DataModel Changes
 
-* [[Endpoint Migration Guide]] <br>
-  Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
+* [[Generic Datamodel changes]] <br>
+  Generic Changes in the Datamodel, Deprecated fields
 
 * [[Events Datamodel changes]] <br>
   Changes in the Event Datamodel by using the new LTS Interface
@@ -117,6 +117,13 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[Suedtirol Wine Pois and WineAwards Datamodel changes]] <br>
   Changes in the Suedtirol Wine Pois and WineAwards Datamodel
+
+
+
+### Migration Guides
+
+* [[Endpoint Migration Guide]] <br>
+  Use ODHActivityPoi Endpoint instead of the legacy Activity, Poi, Gastronomy Endpoints
 
 * [[EventShort to Event Migration guide]] <br>
   The obsolete Endpoint EventShort will be integrated into the Event Endpoint, full migration guide here
