@@ -30,4 +30,4 @@ _Simple Hint: If Save/Delete functionality on the Legacy Instance is no more pre
 | Skiarea/Skiregion   |                  | fully migrated     |                          |X                          |
 | Wine Companies      |                  | fully migrated     |                          |X                          |
 | Availability Search | LTS api v2       | fully migrated     |                          |X                          |
-| Snow Report         | LTS api v2       |                    |X                         |                           |
+| Snow Report         | LTS api v2       | fully migrated     |                          |X                          |
