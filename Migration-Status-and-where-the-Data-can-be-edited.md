@@ -21,7 +21,7 @@ _Simple Hint: If Save/Delete functionality on the Legacy Instance is no more pre
 | Webcams             | LTS api v2       | fully migrated     |                          |X                          |
 | Measuringpoints     | LTS api v2       | fully migrated     |                          |X                          |
 | Venues              | LTS api v2       | fully migrated     |                          |X                          |
-| ODHTags             |                  | fully migrated     |                          |X                          |
+| ODHTags             | Deprecated       | fully migrated     |                          |X                          |
 | Tags                |                  | main instane only  |                          |X                          |
 | District            |                  | fully migrated     |                          |X                          |
 | Municipality        |                  | fully migrated     |                          |X                          |
