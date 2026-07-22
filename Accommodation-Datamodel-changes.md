@@ -14,8 +14,11 @@
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
 * `Representation` -> moved to Mapping Section (Mapping.lts.representationMode Values can be ("full","minimal","none")
 
-## Deprecated Fields that will change in the near future
+## Deprecated Fields that will be removed in the near future
 
+* `MainLanguage` --> Info no more available
+* `GastronomyId` --> This info is no more available from the new LTS interface
+* `IsGastronomy` --> This info is no more available from the new LTS interface
 * `Gpstype`,`Latitude`,`Longitude`,`Altitude`,`AltitudeUnitofMeasure` on Root level are deprecated use `GpsInfo`
 * `GpsPoints` deprecated use `GpsInfo`
 * `SmgTags` -> Obsolete refer to Tags
@@ -39,7 +42,6 @@
 ### Accommodations
 
 * `TrustYouScore` -> Corrected, example from 960.0 to 96.0
-* `MainLanguage` --> Info no more available
 * `TagIds`,`Tags`  --> Added also Tags for accommodationmealplans
 * `AccoDetail.LANG.Vat` --> This info is no more available from the new LTS interface
 * `AccoDetail.LANG.Lastname` --> This info is no more available from the new LTS interface, used name2 to populate this field
@@ -53,10 +55,8 @@
 * `AccoOverview.TripleRooms` --> This info is no more available from the new LTS interface
 * `AccoOverview.ApartmentBeds` --> This info is no more available from the new LTS interface
 * `AccoOverview.QuadrupleRooms` --> This info is no more available from the new LTS interface
-* `GastronomyId` --> This info is no more available from the new LTS interface
 * `ImageGallery.ImageDesc` --> shifted to `ImageGallery.ImageTitle`
 * `ImageGallery.ImageName` --> added LTS RID as ImageName
-* `IsGastronomy` --> This info is no more available from the new LTS interface
 * `AccoProperties` --> More infos added like HasDorm,HasPitches
 * `OperationSchedule` --> Info is populated from the new LTS interface
 * `RatePlan` --> Info is populated from the new LTS Interface
