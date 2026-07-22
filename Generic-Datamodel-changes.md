@@ -6,3 +6,7 @@
 * `ODHTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
 * `ODHActive` -> Obsolete refer to PublishedOn
+
+### Geo field
+
+* `GpsInfo` will be replaced with the field `Geo`
