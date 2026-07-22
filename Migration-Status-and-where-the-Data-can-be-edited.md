@@ -5,9 +5,8 @@ Last Update 10/10/25
 * Legacy Instance: `service.suedtirol.info` (api + Databrowser)  
 * Main Instance: `tourism.api.opendatahub.com` / `databrowser.opendatahub.com`  
   
-We are in a migration phase so it is not always clear where data can/should be modified.
+Migration phase completed all data is only editable on the Main Instance, legacy instance is deprecated and contains outdated data!
 
-_Simple Hint: If Save/Delete functionality on the Legacy Instance is no more present, that means the data has been fully migrated to the main instance and has to be modified there._
 
 ## Migration Status
 
