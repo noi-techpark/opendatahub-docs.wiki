@@ -46,13 +46,11 @@ The first uploaded image will be the main image displayed alongside the event. F
 By default, the images should be uploaded as jpg or png in landscape format, with a max size of 4MB and in the format of 1170x780px.
 
 #### Event details
-- Date Begin
-    - In format dd.mm.yyyy hh.mm
-- Date End
-    - In format dd.mm.yyyy hh.mm
+- Date Begin, Date End
+    - To keep inserting Data simple, Date Begin and Date End are calculated out of the min and max Value present in Event Date. Readonly field.
 - Event Venue
     - Select the venue where the event takes place.
-- [Event Dates](#event-dates-management)
+- [Event Dates](#event-dates-management) **(at least one Event Date has to be inserted!)**
     - From
         - In format dd.mm.yyyy
     - To
