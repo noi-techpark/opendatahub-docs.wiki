@@ -55,6 +55,9 @@ The *Event* and *EventShort* entities have different data structures and use dif
 - `EventDate`
 - `VenueRoomDetailsIds` 
 
+## Id
+The format of the Id has changed, it is now prefixed by `urn:event:{source}:{id}`  
+
 #### Tags
 Note: The EventShortTypes Endpoint is also deprecated so all Tags which were located in `TechnologyFields` and `CustomTagging` all now shifted to `TagIds` (where only the Ids are saved) and also to `Tags` (where more detailed info on the Tag is available). The Tag itself contains more detailed Infos about the added Tags.
   
