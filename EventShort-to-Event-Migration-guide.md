@@ -44,6 +44,7 @@ The *Event* and *EventShort* entities have different data structures and use dif
 | `EventWebAddress` | `contactinfo.en.Url` |
 | `SpaceDesc` | `EventData.VenueRoomDetailsIds` |
 | `CompanyName` | `OrganizerInfos.en.CompanyName` |
+| `VideoUrl` | `VideoItems.en.Url` |
 | `TechnologyFields` | `TagIds` |
 | `TechnologyFields` | `Tags` |
 | `CustomTagging` | `TagIds` |
