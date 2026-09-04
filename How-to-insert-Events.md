@@ -72,10 +72,12 @@ For events that require registration, the booking URL must be added under `Booki
 Information about the contact person.
 
 #### Organizer details
-Information about the organizing company.
+Information about the organizing company.<br>
+Make sure to add the _Organizer_ information while in the English section.
 
 #### Additional properties
 Space for special properties.
+- Age Restrictions (Age from/Age to): <br>Select _Eurac Noi data properties_, click on the link and insert the age restrictions in the _Typical Age Range From_ and _Typical Age Range To_ Fields
 
 #### Location
 For events NOT taking place at NOI or Eurac, the following fields are mandatory:
@@ -92,7 +94,6 @@ Tags can be added.
 
 #### License
 Details about the event license.
-
 
 ## Event Dates management
 To add a room, first navigate to the *Event Details* section. Then click the *Add new venue* bottom.<br>
