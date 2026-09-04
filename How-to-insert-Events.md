@@ -21,7 +21,7 @@ Then to add a record you can click the button on the top left, or to edit an alr
 After clicking on the add records button this page will open.<br>
 ![Main data view](https://raw.githubusercontent.com/LucaBarbolini/Noi-tech-park-databrowser-event-guide-images/main/Main-data-view.png)<br>
 
-Here there is the space to insert every information about the event. Some informations are mandatory.
+Here there is the space to insert every information about the event. Some information is mandatory.
 
 ### Mandatory fields
 
@@ -42,14 +42,15 @@ Here there is the space to insert every information about the event. Some inform
     - Description of the event.
 
 #### Images
-The first uploaded image will be the main image displayed alongside the event. For NOI events, an image is mandatory.
-By default, the images should be uploaded as jpg or png in landscape format, with a max size of 4MB and in the format of 1170x780px.
+The first uploaded image will be the main image displayed alongside the event. By default, the images should be uploaded as jpg or png in landscape format, with a max size of 4MB and in the format of 1170x780px.
+For NOI events, an image is mandatory.
 
 #### Event details
 - Date Begin, Date End
-    - To keep inserting Data simple, Date Begin and Date End are calculated out of the min and max Value present in Event Date. Readonly field.
+    - To keep inserting data simple, Date Begin and Date End are calculated out of the min and max value present in Event Date. Read-only field.
 - Event Venue
     - Select the venue where the event takes place.
+    - If the Venue is not a NOI Venue, select the Other venue, which allows to add custom room entries for off-site locations.
 - [Event Dates](#event-dates-management) **(at least one Event Date has to be inserted!)**
     - From
         - In format dd.mm.yyyy
