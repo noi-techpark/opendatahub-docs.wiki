@@ -152,7 +152,6 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 | `PoiProperty` | Obsolete |
 | `SyncSourceInterface` | Obsolete |
 | `SyncUpdateMode` | Obsolete |
-| `GpsPoints` | Obsolete, refer to `GpsInfo` |
 | `OutdooractiveID` | Moved to `Mapping` |
 | `OutdooractiveElevationID` | Moved to `Mapping` |
 | `Difficulty` | Present in `Ratings` |
@@ -161,10 +160,87 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 *(Generic root-level fields are also deprecated here — see Section 1.)*
 
+## 6. WebcamInfo — Deprecated Fields
 
-## 6. Planned Changes during 2027
+### 6.1 Deprecated Fields
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
-### 6.1 Geo Field
+| Field | Replacement / Note |
+|---|---|
+| `Webcamname` | moved to WebCamProperties |
+| `Webcamurl` | moved to WebCamProperties |
+| `Streamurl` | moved to WebCamProperties |
+| `Previewurl` | moved to WebCamProperties |
+| `ListPosition` | Obsolete |
+
+*(Generic root-level fields are also deprecated here — see Section 1.)*
+
+## 7. Tag — Deprecated Fields
+
+### 7.1 Deprecated Fields
+_(Kept for compatibility, will be removed until Begin of 2027)_
+
+| Field | Replacement / Note |
+|---|---|
+| `DisplayAsCategory` | obsolete |
+| `IDMCategoryMapping` | obsolete |
+| `MainEntity` | obsolete  |
+| `MappedTagIds` | obsolete |
+
+## 8. Weather — Deprecated Fields
+
+### 8.1 Deprecated Fields
+_(Kept for compatibility, will be removed until Begin of 2027)_
+
+| Field | Replacement / Note |
+|---|---|
+| `date` | new field Date |
+| `evolutiontitle` | new field EvolutionTitle |
+| `evolution` | new field Evolution |
+| `language` | new field Language |
+| `Stationdata.date` | new field Stationdata.Date |
+| `Stationdata.Maxtemp` | new field Stationdata.Maxtemp |
+| `Stationdata.Weathercode` | new field Stationdata.WeatherCode |
+| `Stationdata.Weatherdesc` | new field Stationdata.WeatherDesc |
+| `Stationdata.WeatherImgurl` | new field Stationdata.WeatherImgUrl |
+| `Mountain.date` | new field Mountain.Date |
+| `Mountain.Weatherdesc` | new field Mountain.WeatherDesc |
+| `Mountain.MountainImgurl` | new field Mountain.MountainImgUrl|
+| `Mountain.Northcode` | new field Mountain.NorthCode |
+| `Mountain.Northdesc` | new field Mountain.NorthDesc |
+| `Mountain.Northimgurl` | new field Mountain.NorthImgUrl |
+| `Mountain.Southcode` | new field Mountain.SouthCode |
+| `Mountain.Southdesc` | new field Mountain.SouthDesc |
+| `Mountain.Southimgurl` | new field Mountain.SouthImgUrl |
+| `Mountain.Windcode` | new field Mountain.WindCode |
+| `Mountain.Winddesc` | new field Mountain.WindDesc |
+| `Mountain.WindImgurl` | new field Mountain.WeatherImgUrl |
+| `Forecast.date` | new field Forecast.Date |
+| `Forecast.Weathercode` | new field Forecast.WeatherCode |
+| `Forecast.Weatherdesc` | new field Forecast.WeatherDesc |
+| `Forecast.WeatherImgurl` | new field Forecast.WeatherImgUrl |
+| `Conditions.date` | new field Conditions.Date |
+| `Conditions.Weathercode` | new field Conditions.WeatherCode |
+| `Conditions.Weatherdesc` | new field Conditions.WeatherDesc |
+| `Conditions.WeatherImgurl` | new field Conditions.WeatherImgUrl |
+| `Weathercode` | new field WeatherCode |
+| `Weatherdesc` | new field WeatherDesc |
+| `WeatherImgurl` | new field WeatherImgUrl |
+| `totalskiliftkm` | obsolete |
+| `openskiliftkm` | obsolete |
+| `totalskislopeskm` | obsolete |
+| `totaltrackskm` | obsolete |
+| `opentrackskm` | obsolete |
+| `opentslides` | new field openslides |
+| `totalslideskm` | obsolete |
+| `opentslideskm` | obsolete |
+
+
+*(Generic root-level fields are also deprecated here — see Section 1.)*
+
+## 9. Planned Changes during 2027
+
+### 9.1 Geo Field
 
 **Geo field:** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
 **`GpsInfo` and `Geo` will coexist until End of 2027.**
@@ -213,7 +289,7 @@ Some entities already expose the `Geo` field today (interface `IGeoAware`):
 | `Trip` |
 | `SpatialData` |
 
-### 6.2 Accommodation
+### 9.2 Accommodation
 
 Planned next deprecation of Endpoints and fields
 
@@ -231,7 +307,7 @@ Planned next deprecation of Endpoints and fields
 | `IndependentData` | move to `AdditionalProperties` |
 | `AccoHGVInfo`, `AccoLTSInfo` | move to `AdditionalProperties` |
 
-### 6.3 ODHActivityPoi
+### 9.3 ODHActivityPoi
 
 Root-level fields moving to `AdditionalProperties`
 The following stay in the root object temporarily (for compatibility) but will move into the appropriate `AdditionalProperties` object:
