@@ -13,7 +13,6 @@ Fields that are **generic** (apply to all/most entity types) are listed once in 
 | `v1/EventShort` | Migrated to `Event` |
 | `v1/ODHTag` | — |
 | `v1/AccommodationTypes` | — |
-| `v1/AccommodationFeatures` | — |
 | `v1/EventTopics` | — |
 | `v1/ODHActivityPoiTypes` | — |
 | `v1/VenueTypes` | — |
@@ -66,21 +65,14 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 | Field | Replacement / Note |
 |---|---|
 | `MainLanguage` | Info no longer available |
-| `GastronomyId` | Info no longer available from the new LTS interface |
-| `IsGastronomy` | Info no longer available from the new LTS interface |
+| `GastronomyId` | Info no longer available |
+| `IsGastronomy` | Info no longer available |
 | `TourismVereinId` | Found in `Mapping.lts.tourismOrganization.rid` |
 | `AccoType`, `AccoTypeId` | Use info published in `Tags` only |
 | `AccoCategory`, `AccoCategoryId` | Use info published in `Tags` only |
 | `AccoBoards`, `BoardIds` | Use info published in `Tags` only |
-| `AccoFeatures` | Use info published in `Tags` only (not yet published on Tags) |
-| `AccoBadges`, `BadgeIds` | To check if moved to `Tags` / `AdditionalProperties` |
-| `AccoThemes`, `ThemeIds` | To check if moved to `Tags` / `AdditionalProperties` |
-| `SpecialFeaturesIds` | To check if moved to `Tags` / `AdditionalProperties` |
-| `MarketingGroupIds` | To check if moved to `Tags` / `AdditionalProperties` |
-| `IndependentData` | To check if moved to `AdditionalProperties` |
-| `AccoHGVInfo`, `AccoLTSInfo` | To check if moved to `AdditionalProperties` |
 
-*(Generic root-level GPS fields, `SmgTags`, `ODHTags`, `SmgActive`, `ODHActive` also deprecated here — see Section 1.)*
+*(Generic root-level fields are also deprecated here — see Section 1.)*
 
 ---
 
@@ -96,8 +88,8 @@ _(No longer used at all)_
 | `PayMet` | Not used anymore |
 | `Type` | Not used anymore |
 | `GrpEvent` | Not used anymore |
-| `LTSTags` | Will be included in `Tags` (type *eventcategory*) |
-| `Hashtag` | Will be included in `Tags` (type *eventtag*) |
+| `LTSTags` | included in `Tags` (type *eventcategory*) |
+| `Hashtag` | included in `Tags` (type *eventtag*) |
 | `EventDate.GpsEast` | Not used anymore |
 | `EventDate.GpsNorth` | Not used anymore |
 | `EventDate.InscriptionTill` | Not used anymore |
@@ -116,18 +108,16 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 |---|---|
 | `EventDate.EventCalculatedDay` | Replaced by `EventCalculatedDays` |
 | `EventPrice` | Obsolete, use `EventVariants` |
-| `ODHTags` | Will be deprecated soon, switch to `Tags` |
-| `OdhActive` | Not used anymore, use `PublishedOn` |
-| `EventBooking` (`BookableTo`, `BookableFrom`, `AccommodationAssignment`) | No longer provided; booking URLs now in `EventUrls` (type *bookingUrl*) |
-| `ClassificationRID` | Will be included in `Tags` (type *eventclassification*) |
-| `Topics` / `TopicRids` | Will be included in `Tags` (type *eventcategory*) |
+| `EventBooking` (`BookableTo`, `BookableFrom`, `AccommodationAssignment`) | booking URLs now in `EventUrls` (type *bookingUrl*) |
+| `ClassificationRID` | refer to `Tags` (type *eventclassification*) |
+| `Topics` / `TopicRids` | refer to  `Tags` (type *eventcategory*) |
 | `Ticket` | Obsolete, use `EventProperty.TicketRequired` |
 | `SignOn` | Obsolete, use `EventProperty.RegistrationRequired` |
 | `OrgRID` | Obsolete, use `EventProperty.EventOrganizerId` |
 | `EventAdditionalInfos.Mplace` | Obsolete, use `Meetingpoint` |
 | `EventAdditionalInfos.Reg` | Obsolete, use `Registration` |
 
-*(Generic root-level GPS fields (`Gpstype`, `Latitude`, `Longitude`, `Altitude`, `AltitudeUnitofMeasure`) are also deprecated here — see Section 1.)*
+*(Generic root-level fields are also deprecated here — see Section 1.)*
 
 ---
 
@@ -169,10 +159,81 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 | `LTSTags` | Obsolete, refer to `Tags` |
 | `CopyrightChecked` | Obsolete |
 
-*(Generic `SmgTags` and `SmgActive` are also deprecated here — see Section 1.)*
+*(Generic root-level fields are also deprecated here — see Section 1.)*
 
-### 5.3 Root-level fields moving to `AdditionalProperties`
 
+## 6. Planned Changes during 2027
+
+### 6.1 Geo Field
+
+**Geo field:** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
+**`GpsInfo` and `Geo` will coexist until End of 2027.**
+
+```jsonc
+// GpsInfo (current – array)
+"GpsInfo": [
+  {
+    "Default": true,
+    "Gpstype": "position",
+    "Altitude": 987.0,
+    "Geometry": "POINT (11.36671 46.766858)",
+    "Latitude": 46.766858,
+    "Longitude": 11.36671,
+    "AltitudeUnitofMeasure": "m"
+  }
+],
+
+// Geo (future – dictionary, keyed by Gpstype)
+"Geo": {
+  "position": {
+    "Default": true,
+    "Gpstype": "position",
+    "Altitude": 987.0,
+    "Geometry": "POINT (11.36671 46.766858)",
+    "Latitude": 46.766858,
+    "Longitude": 11.36671,
+    "AltitudeUnitofMeasure": "m"
+  }
+},
+```
+
+Some entities already expose the `Geo` field today (interface `IGeoAware`):
+
+| Endpoint | 
+|---|
+| `District` |
+| `Municipality` |
+| `Region` |
+| `MetaRegion` |
+| `TourismAssociation` |
+| `SkiArea` |
+| `SkiRegion`  |
+| `Announcement` |
+| `UrbanGreen` |
+| `Trip` |
+| `SpatialData` |
+
+### 6.2 Accommodation
+
+Planned next deprecation of Endpoints and fields
+
+| Endpoint | Note |
+|---|---|
+| `v1/AccommodationFeatures` | — |
+
+| Field | Replacement / Note |
+|---|---|
+| `AccoFeatures` | move to `Tags` |
+| `AccoBadges`, `BadgeIds` | move to `Tags` / `AdditionalProperties` |
+| `AccoThemes`, `ThemeIds` | move to `Tags` / `AdditionalProperties` |
+| `SpecialFeaturesIds` |  move to `Tags` / `AdditionalProperties` |
+| `MarketingGroupIds` | move to `Tags` / `AdditionalProperties` |
+| `IndependentData` | move to `AdditionalProperties` |
+| `AccoHGVInfo`, `AccoLTSInfo` | move to `AdditionalProperties` |
+
+### 6.3 ODHActivityPoi
+
+Root-level fields moving to `AdditionalProperties`
 The following stay in the root object temporarily (for compatibility) but will move into the appropriate `AdditionalProperties` object:
 
 | Field |
@@ -243,58 +304,11 @@ The following stay in the root object temporarily (for compatibility) but will m
 | `WayNumber` | `AdditionalProperties.ActivityLtsDataProperties` |
 | `Number` | `AdditionalProperties.ActivityLtsDataProperties` |
 
+### 6.4 Events
+
+Fields moving to `AdditionalProperties`
+
 ---
-
-## 6. Planned Changes during 2027
-
-### 6.1 Geo Field
-
-**Geo field:** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
-**`GpsInfo` and `Geo` will coexist until End of 2027.**
-
-```jsonc
-// GpsInfo (current – array)
-"GpsInfo": [
-  {
-    "Default": true,
-    "Gpstype": "position",
-    "Altitude": 987.0,
-    "Geometry": "POINT (11.36671 46.766858)",
-    "Latitude": 46.766858,
-    "Longitude": 11.36671,
-    "AltitudeUnitofMeasure": "m"
-  }
-],
-
-// Geo (future – dictionary, keyed by Gpstype)
-"Geo": {
-  "position": {
-    "Default": true,
-    "Gpstype": "position",
-    "Altitude": 987.0,
-    "Geometry": "POINT (11.36671 46.766858)",
-    "Latitude": 46.766858,
-    "Longitude": 11.36671,
-    "AltitudeUnitofMeasure": "m"
-  }
-},
-```
-
-Some entities already expose the `Geo` field today (interface `IGeoAware`):
-
-| Endpoint | 
-|---|
-| `District` |
-| `Municipality` |
-| `Region` |
-| `MetaRegion` |
-| `TourismAssociation` |
-| `SkiArea` |
-| `SkiRegion`  |
-| `Announcement` |
-| `UrbanGreen` |
-| `Trip` |
-| `SpatialData` |
 
 ## Notes
 
