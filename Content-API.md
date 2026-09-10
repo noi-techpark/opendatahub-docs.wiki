@@ -76,15 +76,15 @@ Information about specific Logic or Parameters used in the Content API can be fo
 * [[How a bitmask filter works]]  
   How to deal with a bitmask filter
 
+## Deprecated Endpoints and fields
+
+* [[Deprecated Endpoints and fields]]  
+  Overview of all Deprecated Endpoints and Fields
+
 ## Dataset specific information 
 
 * [[Get all datasets]] <br>
   Get all available Tourism Datasets at the Open Data Hub Content API startingpoint  
-
-### Deprecated Endpoints and fields
-
-* [[Deprecated Endpoints and fields]]  
-  Overview of all Deprecated Endpoints and Fields
 
 ### Common Structures
 
