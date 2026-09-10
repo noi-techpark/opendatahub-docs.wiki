@@ -33,54 +33,6 @@ These fields recur across nearly all entity types (Accommodations, Events, ODHAc
 | `SmgActive` | Obsolete, refer to `PublishedOn` |
 | `ODHActive` | Obsolete, refer to `PublishedOn` |
 
-### 3.1 Geo Field
-
-**Geo field (staring from 2027):** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
-
-```jsonc
-// GpsInfo (current – array)
-"GpsInfo": [
-  {
-    "Default": true,
-    "Gpstype": "position",
-    "Altitude": 987.0,
-    "Geometry": "POINT (11.36671 46.766858)",
-    "Latitude": 46.766858,
-    "Longitude": 11.36671,
-    "AltitudeUnitofMeasure": "m"
-  }
-],
-
-// Geo (future – dictionary, keyed by Gpstype)
-"Geo": {
-  "position": {
-    "Default": true,
-    "Gpstype": "position",
-    "Altitude": 987.0,
-    "Geometry": "POINT (11.36671 46.766858)",
-    "Latitude": 46.766858,
-    "Longitude": 11.36671,
-    "AltitudeUnitofMeasure": "m"
-  }
-},
-```
-
-Some entities already expose the `Geo` field today (interface `IGeoAware`):
-
-| Endpoint | 
-|---|
-| `District` |
-| `Municipality` |
-| `Region` |
-| `MetaRegion` |
-| `TourismAssociation` |
-| `SkiArea` |
-| `SkiRegion`  |
-| `Announcement` |
-| `UrbanGreen` |
-| `Trip` |
-| `SpatialData` |
-
 > All four fields/groups above (`GpsInfo`-related, `SmgTags`, `ODHTags`, `SmgActive`/`ODHActive`) also appear individually on the Events, ODHActivityPoi, and Accommodation pages — they are **not repeated below** since they're already covered here.
 
 ---
@@ -291,6 +243,57 @@ The following stay in the root object temporarily (for compatibility) but will m
 | `Number` | `AdditionalProperties.ActivityLtsDataProperties` |
 
 ---
+
+## 6. Planned Changes during 2027
+
+### 6.1 Geo Field
+
+**Geo field:** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
+`GpsInfo` and `Geo` will coexist until End of 2027.
+
+```jsonc
+// GpsInfo (current – array)
+"GpsInfo": [
+  {
+    "Default": true,
+    "Gpstype": "position",
+    "Altitude": 987.0,
+    "Geometry": "POINT (11.36671 46.766858)",
+    "Latitude": 46.766858,
+    "Longitude": 11.36671,
+    "AltitudeUnitofMeasure": "m"
+  }
+],
+
+// Geo (future – dictionary, keyed by Gpstype)
+"Geo": {
+  "position": {
+    "Default": true,
+    "Gpstype": "position",
+    "Altitude": 987.0,
+    "Geometry": "POINT (11.36671 46.766858)",
+    "Latitude": 46.766858,
+    "Longitude": 11.36671,
+    "AltitudeUnitofMeasure": "m"
+  }
+},
+```
+
+Some entities already expose the `Geo` field today (interface `IGeoAware`):
+
+| Endpoint | 
+|---|
+| `District` |
+| `Municipality` |
+| `Region` |
+| `MetaRegion` |
+| `TourismAssociation` |
+| `SkiArea` |
+| `SkiRegion`  |
+| `Announcement` |
+| `UrbanGreen` |
+| `Trip` |
+| `SpatialData` |
 
 ## Notes
 
