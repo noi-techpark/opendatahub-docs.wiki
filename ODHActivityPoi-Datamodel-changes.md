@@ -1,4 +1,4 @@
-## Field to be Removed shortly
+## Field to be Removed
 * `CustomId` -> moved to Mapping
 * `SmgId` -> moved to Mapping
 * `Type` -> Obsolete refer to Tags
@@ -28,8 +28,6 @@
 * `CopyrightChecked` -> Obsolete
 * `SmgTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
-
-## Deprecated Properties
 
 The following properties from the root object will be removed and be in the appropriate AdditionalProperties object (see below)
 For compatibility reasons they stay in the root object for some months
