@@ -1,6 +1,6 @@
 ## Field to be Removed shortly
-* `CustomId` -> If needed it is moved to Mapping
-* `SmgId` -> If needed it is moved to Mapping
+* `CustomId` -> moved to Mapping
+* `SmgId` -> moved to Mapping
 * `Type` -> Obsolete refer to Tags
 * `SubType` -> Obsolete refer to Tags
 * `PoiType` -> Obsolete refer to Tags
@@ -8,28 +8,28 @@
 * `AdditionalPoiInfos.SubType` -> Obsolete
 * `AdditionalPoiInfos.PoiType` -> Obsolete
 * `Highlight` -> Obsolete
-* `OwnerRid` -> If needed it is moved to Mapping
-* `ChildPoiIds` -> If needed it is moved to Mapping
-* `MasterPoiIds` -> If needed it is moved to Mapping
+* `OwnerRid` -> moved to Mapping
+* `ChildPoiIds` -> moved to Mapping
+* `MasterPoiIds` -> moved to Mapping
 * `PoiServices` -> Obsolete
 * `ODHActivityPoiTypes` -> Obsolete
 * `LocationInfo.AreaInfo` -> Obsolete refer to the AreaId Array
 
-## Deprecated Fields that will be removed
+## Deprecated Fields
 
 * `PoiProperty` -> Obsolete
 * `SyncSourceInterface` -> Obsolete
 * `SyncUpdateMode` -> Obsolete
-* `GpsPoints` -> Obsolete rfer to GpsInfo
-* `OutdooractiveID` -> If needed it is moved to Mapping
-* `OutdooractiveElevationID` -> If needed it is moved to Mapping
-* `Difficulty` -> Found in Ratings 
+* `GpsPoints` -> Obsolete refer to GpsInfo
+* `OutdooractiveID` -> moved to Mapping
+* `OutdooractiveElevationID` -> moved to Mapping
+* `Difficulty` -> present in Ratings 
 * `LTSTags` -> Obsolete refer to Tags
 * `CopyrightChecked` -> Obsolete
 * `SmgTags` -> Obsolete refer to Tags
 * `SmgActive` -> Obsolete refer to PublishedOn
 
-## Properties changes
+## Deprecated Properties
 
 The following properties from the root object will be removed and be in the appropriate AdditionalProperties object (see below)
 For compatibility reasons they stay in the root object for some months
