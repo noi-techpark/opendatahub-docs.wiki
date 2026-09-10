@@ -9,4 +9,4 @@
 
 ### Geo field
 
-* `GpsInfo` will be replaced with the field `Geo`
+* `GpsInfo` will be replaced with the field `Geo` (will be done in 2027)
