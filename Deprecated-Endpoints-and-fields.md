@@ -23,6 +23,7 @@ Fields that are **generic** (apply to all/most entity types) are listed once in 
 ## 2. Generic Datamodel — Deprecated Fields
 
 These fields recur across nearly all entity types (Accommodations, Events, ODHActivityPoi, etc.) and are deprecated at the generic/root level:
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -60,7 +61,7 @@ _(No longer used at all)_
 | `Representation` | Moved to Mapping section: `Mapping.lts.representationMode` (values: `full`, `minimal`, `none`) |
 
 ### 3.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Open Data Hub Day 2027)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -109,7 +110,7 @@ _(No longer used at all)_
 | `NextBeginDate` | Unneeded — can be calculated from `EventDates` / `EventDatesBegin` |
 
 ### 4.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Open Data Hub Day 2027)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -154,7 +155,7 @@ _(No longer used at all)_
 | `LocationInfo.AreaInfo` | Obsolete, refer to the `AreaId` array |
 
 ### 5.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Open Data Hub Day 2027)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -249,7 +250,7 @@ The following stay in the root object temporarily (for compatibility) but will m
 ### 6.1 Geo Field
 
 **Geo field:** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
-`GpsInfo` and `Geo` will coexist until End of 2027.
+**`GpsInfo` and `Geo` will coexist until End of 2027.**
 
 ```jsonc
 // GpsInfo (current – array)
