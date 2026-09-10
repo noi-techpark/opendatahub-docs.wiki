@@ -6,7 +6,6 @@ It is considered as an additional information source to the main documentation o
 Information about specific Logic or Parameters used in the Content API can be found here:
 [[Tourism Logic & Parameter]]
 
-
 ## Usage information
 * [[How do I get an authorization token for API?]]  
   All Infos about getting more data from Open data Hub if i have valid credentials
@@ -81,6 +80,11 @@ Information about specific Logic or Parameters used in the Content API can be fo
 
 * [[Get all datasets]] <br>
   Get all available Tourism Datasets at the Open Data Hub Content API startingpoint  
+
+### Deprecated Endpoints and fields
+
+* [[Deprecated Endpoints and fields]]  
+  Overview of all Deprecated Endpoints and Fields
 
 ### Common Structures
 
