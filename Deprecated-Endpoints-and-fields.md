@@ -1,4 +1,4 @@
-# Open Data Hub – Deprecated / Removed Fields
+# Open Data Hub – Deprecated Fields
 
 
 This document consolidates the deprecated and removed field information. 
@@ -376,4 +376,4 @@ The following stay in the root object temporarily (for compatibility) but will m
 
 ## Notes
 
-- "Deprecated" fields remain available for a compatibility period; "Removed" fields are being phased out entirely or already gone.
+- "Deprecated" fields remain available for a compatibility period, after that they are being phased out entirely.
