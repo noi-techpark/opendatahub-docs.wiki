@@ -235,7 +235,6 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 | `totalslideskm` | obsolete |
 | `opentslideskm` | obsolete |
 
-
 *(Generic root-level fields are also deprecated here — see Section 1.)*
 
 ## 9. Planned Changes during 2027
@@ -380,9 +379,10 @@ The following stay in the root object temporarily (for compatibility) but will m
 | `WayNumber` | `AdditionalProperties.ActivityLtsDataProperties` |
 | `Number` | `AdditionalProperties.ActivityLtsDataProperties` |
 
-### 6.4 Events
+### 9.4 Events
 
 Fields moving to `AdditionalProperties`
+....
 
 ---
 
