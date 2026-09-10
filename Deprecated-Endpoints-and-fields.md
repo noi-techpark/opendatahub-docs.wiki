@@ -33,6 +33,8 @@ These fields recur across nearly all entity types (Accommodations, Events, ODHAc
 | `SmgActive` | Obsolete, refer to `PublishedOn` |
 | `ODHActive` | Obsolete, refer to `PublishedOn` |
 
+### 3.1 Geo Field
+
 **Geo field (staring from 2027):** `GpsInfo` will be replaced by a new `Geo` field. The main change is structural: `GpsInfo` is an **array**, `Geo` will be a **dictionary** keyed by `Gpstype` (e.g. `position`), so a specific gps point can be accessed directly instead of filtered out of a list.
 
 ```jsonc
