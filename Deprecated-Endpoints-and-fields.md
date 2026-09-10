@@ -37,10 +37,10 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 ---
 
-## 3. Accommodations — Deprecated / Removed Fields
+## 3. Accommodations — Deprecated Fields
 
-### 3.1 Removed Fields
 _(No longer used at all)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -58,12 +58,6 @@ _(No longer used at all)_
 | `TVMember` | Moved to `AccoProperties` |
 | `HgvId` | Accommodation ID on the HGV System; use `Mapping` instead |
 | `Representation` | Moved to Mapping section: `Mapping.lts.representationMode` (values: `full`, `minimal`, `none`) |
-
-### 3.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Begin of 2027)_
-
-| Field | Replacement / Note |
-|---|---|
 | `MainLanguage` | Info no longer available |
 | `GastronomyId` | Info no longer available |
 | `IsGastronomy` | Info no longer available |
@@ -76,10 +70,10 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 ---
 
-## 4. Events — Removed / Deprecated Fields
+## 4. Events — Deprecated Fields
 
-### 4.1 Removed Fields
 _(No longer used at all)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Note |
 |---|---|
@@ -100,15 +94,9 @@ _(No longer used at all)_
 | `EventDescAdditional` | Not used anymore |
 | `EventOperationScheduleOverview` | Not used anymore |
 | `NextBeginDate` | Unneeded — can be calculated from `EventDates` / `EventDatesBegin` |
-
-### 4.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Begin of 2027)_
-
-| Field | Replacement / Note |
-|---|---|
+| `EventDateCounter` | Unneeded — can be calculated from `EventDates` |
 | `EventDate.EventCalculatedDay` | Replaced by `EventCalculatedDays` |
 | `EventPrice` | Obsolete, use `EventVariants` |
-| `EventBooking` (`BookableTo`, `BookableFrom`, `AccommodationAssignment`) | booking URLs now in `EventUrls` (type *bookingUrl*) |
 | `ClassificationRID` | refer to `Tags` (type *eventclassification*) |
 | `Topics` / `TopicRids` | refer to  `Tags` (type *eventcategory*) |
 | `Ticket` | Obsolete, use `EventProperty.TicketRequired` |
@@ -121,10 +109,10 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 ---
 
-## 5. ODHActivityPoi (Activities, Pois, Gastronomies) — Removed / Deprecated Fields
+## 5. ODHActivityPoi (Activities, Pois, Gastronomies) — Deprecated Fields
 
-### 5.1 Removed Fields
 _(No longer used at all)_
+_(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
 |---|---|
@@ -143,12 +131,6 @@ _(No longer used at all)_
 | `PoiServices` | Obsolete |
 | `ODHActivityPoiTypes` | Obsolete |
 | `LocationInfo.AreaInfo` | Obsolete, refer to the `AreaId` array |
-
-### 5.2 Deprecated Fields
-_(Kept for compatibility, will be removed until Begin of 2027)_
-
-| Field | Replacement / Note |
-|---|---|
 | `PoiProperty` | Obsolete |
 | `SyncSourceInterface` | Obsolete |
 | `SyncUpdateMode` | Obsolete |
@@ -163,6 +145,8 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 ## 6. WebcamInfo — Deprecated Fields
 
 ### 6.1 Deprecated Fields
+
+_(No longer used at all)_
 _(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
@@ -177,7 +161,7 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 ## 7. Tag — Deprecated Fields
 
-### 7.1 Deprecated Fields
+_(No longer used at all)_
 _(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
@@ -189,7 +173,7 @@ _(Kept for compatibility, will be removed until Begin of 2027)_
 
 ## 8. Weather — Deprecated Fields
 
-### 8.1 Deprecated Fields
+_(No longer used at all)_
 _(Kept for compatibility, will be removed until Begin of 2027)_
 
 | Field | Replacement / Note |
@@ -381,8 +365,12 @@ The following stay in the root object temporarily (for compatibility) but will m
 
 ### 9.4 Events
 
-Fields moving to `AdditionalProperties`
-....
+| Field | New location |
+|---|---|
+| `EventBooking` (`BookableTo`, `BookableFrom`, `AccommodationAssignment`) | booking URLs now in `EventUrls` (type *bookingUrl*) |
+| `EventPublisher` | AdditionalProperties.EventLtsDataProperties |
+| `EventDatesEnd` | unneeded |
+| `EventDatesBegin` | unneeded |
 
 ---
 
