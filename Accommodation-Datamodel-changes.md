@@ -15,7 +15,7 @@
 * `HgvId` -> Accommodation ID on the HGV System, use Mapping instead
 * `Representation` -> moved to Mapping Section (Mapping.lts.representationMode Values can be ("full","minimal","none")
 
-## Deprecated Fields that will be removed in the near future
+## Deprecated Fields
 
 * `MainLanguage` --> Info no more available
 * `GastronomyId` --> This info is no more available from the new LTS interface
