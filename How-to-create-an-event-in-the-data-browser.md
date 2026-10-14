@@ -3,10 +3,12 @@ The first thing to do is to go on the data browser:
 - For NOI Bruneck & Nobis - Ecents: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
 
 This is the page for the NOI Events. To be able to edit events and add records you will have to login first.
-![SS_1_Login ](https://user-images.githubusercontent.com/101118017/223667128-db4e61f1-0828-4130-abc3-80460b87e12f.png)
+
+<img width="1379" height="862" alt="login(1)" src="https://github.com/user-attachments/assets/8825ba41-5d9b-46d7-8c66-ab8ef7315b92" />
 
 Then to add a record you can click the button on the top left, or to edit an already existing record you can click on the button with the pen.
-![SS_2_add_record_button](https://user-images.githubusercontent.com/101118017/223667646-f406ceb4-1871-4a43-b3c1-0115c961ad12.png)
+
+<img width="1379" height="221" alt="add record" src="https://github.com/user-attachments/assets/52a81930-9725-4397-b3e8-d0fc01fded16" />
 
 <!-- ![image](https://user-images.githubusercontent.com/101118017/205593258-9d809208-a930-416c-9324-632aef9a2de8.png)
 ![image](https://user-images.githubusercontent.com/101118017/205593295-35839a0e-d1a0-4df6-b2b7-82dba051af5a.png) -->
