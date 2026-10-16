@@ -60,7 +60,17 @@ The left menu of the form lists all sections.
 Please note that account permissions are limited based on the **Source** and the **Event Venue** you are authorised to use for your events. Check your access rights before creating an event.
 
 ## Creating a new venue
+Open the dataset dropdown at the top left, search for "venue" and select it
 
+![Venue](https://github.com/user-attachments/assets/75a23f94-6531-499b-b86d-4c9f51eac0d6)
+
+Click "Add a record"
+
+![Add a record - venue](https://github.com/user-attachments/assets/d93062e2-9fc3-47bc-b878-31acd4731092)
+
+A form similar to the event form opens. Fill in the following fields
+
+![Venue details](https://github.com/user-attachments/assets/4e4adc3a-114e-45a1-9640-ff1a23f93f35)
 
 ## Rooms and time management
 To add a room you should ensure you have selected a source in the main data section, then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
