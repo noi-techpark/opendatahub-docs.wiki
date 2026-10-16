@@ -19,7 +19,8 @@ You can also edit an existing record by clicking the _Actions_ button, then the 
 
 ## Creating or Editing a record
 After clicking on the add records button this page will open.
-![SS_3_add_record_main_data_view](https://user-images.githubusercontent.com/101118017/223690202-b5ea8a97-2587-460a-bbbf-62b3a86aa7ba.png)
+
+![add a record page](https://github.com/user-attachments/assets/983b5038-da2a-426d-8b02-0b448753a8fc)
 
 ## Sections Overview
 
