@@ -83,28 +83,32 @@ To add a room, ensure you have selected a source in the main data section.
 Select _Add new room_. Click on the edit button (the pen icon on the far right) to fill in the fields about room management
 ![room management details](https://github.com/user-attachments/assets/ec6bf3e0-c5dd-42b6-b869-492425de4a7e)
 
+- **Title**: name of the room
+- **Capacity**: number of people the room can accommodate, if known
+- **SquareMeters**: total floor area of the room in square meters (for example 85), if known
+- **Mapping**: leave empty
 
- then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
-![SS_4_Room_Mangement](https://user-images.githubusercontent.com/101118017/223693449-d92b7b73-8751-45d5-a523-6e2eb035be8c.png)
 
-After, to actually add information and rooms you will have to click on the button with the pen.
-![SS_5](https://user-images.githubusercontent.com/101118017/223693744-0deda6de-10a6-486e-9079-7fdf8d8fadfa.png)
-
-Finally, the view for adding the info for the room will open.
-![SS_6](https://user-images.githubusercontent.com/101118017/223694329-2c024047-f1d5-49b4-a891-a066b2cb018e.png)
-
-> Particular attention is paid when entering the time period of an event.
+Fill in the other details. Save the changes and return to the Events dataset and continue to insert details about the event.
 
 ### One day events
 
-Events that extend over a maximum of one day are entered with start and end dates and thus visualized on all channels. If the total time of an event, including set-up and dismantling work, differs from the official times of the event, e.g. starts an hour earlier and ends half an hour later, then a separate room must be booked for this with the corresponding time and a comment "x". Comment "x" means that the room is booked internally in the system, but is not displayed as booked on the channels.
+Events that extend over a maximum of one day are entered with start and end dates and are visualized on all channels.
+
+If the total time of an event, including set-up and dismantling, differs from the official times (for example it starts an hour earlier and ends half an hour later), add a separate entry with the full times and set **Active** to false. This books the room internally without showing the extra time on the channels.
 
 ### Multiple day events
 
-Events that extend over several days can be entered for several days, e.g. from 1.11.-3.11. from 9.00-16.00 hrs. In the details, however, a separate room must then be created for each day.<br>
-For example:<br>
-Day 1 - room booking 1.11. from 9.00-17.00; <br>
-Day 2 - room booking 2.11. from 9.00-17.00; <br>
-Day 3 - room booking 3.11. from 10.00-16.00. <br>
-This guarantees that participants will find the exact times for each day of the event. <br>
-The today.noi.bz.it channel displays events based on rooms, while the website and app display events based on events. If an event takes place over several days, only the date from to is displayed in the event tile on the website and app, while the detailed view lists the individual days including the respective start and end times (here, the times of the rooms are used for display, excluding those with comment "x", just as on today.noi.bz.it).
+Events that extend over several days can be entered for the whole period, for example 1.11. to 3.11. from 9:00 to 16:00. In the details, create a separate room booking for each day.
+
+For example:
+
+- Day 1: room booking 1.11. from 9:00 to 17:00
+- Day 2: room booking 2.11. from 9:00 to 17:00
+- Day 3: room booking 3.11. from 10:00 to 16:00
+
+This ensures participants find the exact times for each day.
+
+- The today.noi.bz.it channel displays events based on rooms.
+- The website and app display events based on events. For multi-day events, the event tile shows only the date range, while the detail view lists each day with its start and end times.
+- Entries with Active set to false are not used for the displayed times.
