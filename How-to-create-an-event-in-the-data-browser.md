@@ -1,8 +1,6 @@
 The first thing to do is to go on the data browser:
-- For NOI & Eurac - Events: [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort)
-- For NOI Bruneck & Nobis - Events: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
 
-This is the page for the NOI Events. To be able to edit events and add records, you will have to login first.
+To be able to edit events and add records, you will have to login first.
 
 ![Login to Data Browser](https://github.com/user-attachments/assets/2f5fd30d-dcce-47f8-b50c-8edc77d83009)
 
@@ -23,102 +21,47 @@ After clicking on the add records button this page will open.
 ![add a record page](https://github.com/user-attachments/assets/983b5038-da2a-426d-8b02-0b448753a8fc)
 
 ## Sections Overview
-
-- **Main Data**: Input essential information about your event.
-- **Event Details**: Add specific details including web and video URLs, dates, locations, and more.
-- **Images**: Requirements for image submission.
-- **Files**: Information on submitting additional files for your event.
-- **License**: Details on the licensing agreement.
-
-<details>
-<summary>Main Data</summary>
-
-In this section, you can insert:
-- Title
-- Description
-- Organizer
-- Active flags
-- Additional information through toggles
-
-</details>
-
-<details>
-<summary>Event Details</summary>
-
-Here, you can insert:
-- Web and video URLs
-- Dates
-- Location
-- Rooms
-- Filters
-
-</details>
-
-<details>
-<summary>Images</summary>
-
-- **Format**: jpg or png, landscape orientation
-- **Size**: Maximum of 4MB
-- **Dimensions**: 1170x780px
-
-</details>
-
-<details>
-<summary>Files</summary>
-
-Provide any additional files related to your event here.
-
-</details>
-
-<details>
-<summary>License</summary>
-
-Details about the licensing agreement for event submission.
-
-</details>
+The left menu of the form lists all sections. 
+- **Main data**: source, shortname, main image, active flag, publisher
+- **Text information**: title and description of the event
+- **Additional Information**: extra descriptive information about the event
+- **Images**: the first image uploaded becomes the main image. It must be a landscape JPG or PNG, exactly 1170 x 780 px and no larger than 4 MB.
+- **Event Details**: venue, rooms and event dates
+- **Event Properties**: booking URL for events with registrations
+- **Contact**: contact person for the event
+- **Organizer**: organizing company
+- **Additional properties**: space for special properties
+- **Location**: location information for the event
+- **GPS**: coordinates, mainly needed when you create a new venue
+- **Tags**: tags for the event
+- **Videos**: video for the event
+- **Files**: additional files related to the event
+- **License**: license details for the event
+- **Mapping**: a table of keys and key-value pairs. You can leave it empty
+- **Other**: contains various IDs, Area ID, deprecated and Event Topics
+- **Update History**: history of changes to the record
 
 ## Mandatory Fields
 
-To be eligible for listing, each event **must include**:
-- **Title**: A clear and concise title for your event.
-- **Short Description**: A brief overview of what the event is about.
-- **Image**: At least one image meeting the specified requirements.
-- **Source**: Organization of the person inserting a Event.
-- **EventLocation**: The Location where the Event will take place.
+- **Main data**
+  - **Source**: the source from which the data is obtained
+  - **Shortname**: the title of the event
+  - **Main Image**: at least one image meeting the requirements 
+  - **Active**: set to true
+  - **Published on**: the target platform where the event is displayed
+- **Text information**
+  - **Title**: title of the event (must be the same as the shortname)
+  - **Base Text**: description of the event
+- **Event Details**
+  - **Event Venue**: the venue where the event takes place. Select the venue where the event takes place. If the event is not available, create a venue in the Venue dataset as under “Creating a new venue”. Everything up to this point can be saved by clicking Save changes.
 
-Please note that account permissions are limited based on the **Source** and **EventLocation** you are authorized to use for your events. \
-Ensure to verify your access rights to these elements carefully before creating an event.
+![event details](https://github.com/user-attachments/assets/a8220b76-a2b1-429e-9424-ee81d1a65967)
 
+Please note that account permissions are limited based on the **Source** and the **Event Venue** you are authorised to use for your events. Check your access rights before creating an event.
 
-
-## The active flags
-There are three active flags in total:
-- **Active** stands for the visualization of the event on today.noi.bz.it.
-- **noi.bz.it Active** represents the visualization on the noi.bz.it website.
-- **NOI-Community App Active** stands for the visualization on the NOI-Community App.
-
-
-The flags are set manually when entering the events in the Main data section. 
-The event manager decides which event is played on the website. Usually it's for all of the Events that NOI Techpark is the organizer of, that take place here and are open to the public. Exceptionally, events from external hosts can also be visualized. In this case, the appropriate box must be selected. Which events on the app
-are played out, however, is decided by the Community Manager. The criteria is the opportunity for community members to take part in the event.
-
-### Additional fields
-**Web page** <br>
-If registration is required, then the corresponding link under "Web Page" must be used.<br>
-**Filters** <br>
-There are two filters: Technology Field and Tagging Field.
-- The corresponding **technology field** can be selected for Technology Field
-(Green, Food, Digital or Automotive/Automation). This filter function is based on the
-App taken over and displayed on the website. If the event falls in none of the
-mentioned technology fields, this field remains empty.
-- The **tagging field** specifies the type/series of an event. For the site, a
-Tagging Field must be selected, but does not have to. The selected term will appear as
-supercategory displayed. On the app, on the other hand, there must always be a difference between "Public" and "NOI Community" must be selected, because these two filter functions are taken directly and are highly relevant to the community.
-
-![image](https://user-images.githubusercontent.com/101118017/205593964-97b190ae-0d07-4017-9831-d7f9757fa2fc.png)
 
 ## Rooms and time management
-To add a room you should firstly navigate to the event detail section, and then click on the last button and the table with the rooms will show.
+To add a room you should ensure you have selected a source in the main data section, then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
 ![SS_4_Room_Mangement](https://user-images.githubusercontent.com/101118017/223693449-d92b7b73-8751-45d5-a523-6e2eb035be8c.png)
 
 After, to actually add information and rooms you will have to click on the button with the pen.
