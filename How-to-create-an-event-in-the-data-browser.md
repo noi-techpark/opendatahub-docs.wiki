@@ -53,11 +53,13 @@ The left menu of the form lists all sections.
   - **Title**: title of the event (must be the same as the shortname)
   - **Base Text**: description of the event
 - **Event Details**
-  - **Event Venue**: the venue where the event takes place. Select the venue where the event takes place. If the event is not available, create a venue in the Venue dataset as under “Creating a new venue”. Everything up to this point can be saved by clicking Save changes.
+  - **Event Venue**: the venue where the event takes place. Select the venue where the event takes place. If the event is not available, create a venue in the Venue dataset as shown below. Everything up to this point can be saved by clicking _Save changes_.
 
 ![event details](https://github.com/user-attachments/assets/a8220b76-a2b1-429e-9424-ee81d1a65967)
 
 Please note that account permissions are limited based on the **Source** and the **Event Venue** you are authorised to use for your events. Check your access rights before creating an event.
+
+## Creating a new venue
 
 
 ## Rooms and time management
