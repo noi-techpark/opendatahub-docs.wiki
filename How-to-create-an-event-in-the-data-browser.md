@@ -72,23 +72,19 @@ A form similar to the event form opens. Fill in the following fields.
 
 ![Venue details](https://github.com/user-attachments/assets/4e4adc3a-114e-45a1-9640-ff1a23f93f35)
 
-**Mandatory fields**
 
-- **Main data**
-   - **Shortname**: name of the venue where the event takes place
-   - **Active**: set to true
-   - **Source**: the source the venue is associated with 
-- **Text information**
-   - **Title**: same as the shortname
-   - **Base Text**: description of the venue
-- **GPS**
+## Room management
+This contains more information about which room the event happens in
 
-**Optional**
+To add a room, ensure you have selected a source in the main data section.
 
-- **Images**: select "Images" in the left menu to add an image of the venue, if you have one available.
+![room management](https://github.com/user-attachments/assets/93035db1-8b9f-4470-b222-a781cf3af8e5)
 
-## Rooms and time management
-To add a room you should ensure you have selected a source in the main data section, then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
+Select _Add new room_. Click on the edit button (the pen icon on the far right) to fill in the fields about room management
+![room management details](https://github.com/user-attachments/assets/ec6bf3e0-c5dd-42b6-b869-492425de4a7e)
+
+
+ then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
 ![SS_4_Room_Mangement](https://user-images.githubusercontent.com/101118017/223693449-d92b7b73-8751-45d5-a523-6e2eb035be8c.png)
 
 After, to actually add information and rooms you will have to click on the button with the pen.
