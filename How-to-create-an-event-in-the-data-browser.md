@@ -2,13 +2,17 @@ The first thing to do is to go on the data browser:
 - For NOI & Eurac - Events: [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort)
 - For NOI Bruneck & Nobis - Ecents: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
 
-This is the page for the NOI Events. To be able to edit events and add records you will have to login first.
+This is the page for the NOI Events. To be able to edit events and add records, you will have to login first.
 
-<img width="1379" height="862" alt="login(1)" src="https://github.com/user-attachments/assets/8825ba41-5d9b-46d7-8c66-ab8ef7315b92" />
+![Login to Data Browser](https://github.com/user-attachments/assets/2f5fd30d-dcce-47f8-b50c-8edc77d83009)
 
-Then to add a record you can click the button on the top left, or to edit an already existing record you can click on the button with the pen.
+To add a record, you can click the _Add a Record_ button on the top right. 
 
-<img width="1379" height="221" alt="add record" src="https://github.com/user-attachments/assets/52a81930-9725-4397-b3e8-d0fc01fded16" />
+![Add Record](https://github.com/user-attachments/assets/c8aaef24-93b1-4e68-91a0-55679f9022a6)
+
+You can also edit an existing record by clicking the _Actions_ button, then the _Edit_ button.
+
+![Edit Record](https://github.com/user-attachments/assets/1ad59418-5ca2-4f17-a370-57e9fca03708)
 
 <!-- ![image](https://user-images.githubusercontent.com/101118017/205593258-9d809208-a930-416c-9324-632aef9a2de8.png)
 ![image](https://user-images.githubusercontent.com/101118017/205593295-35839a0e-d1a0-4df6-b2b7-82dba051af5a.png) -->
