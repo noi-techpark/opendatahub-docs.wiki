@@ -1,6 +1,6 @@
 The first thing to do is to go on the data browser:
 - For NOI & Eurac - Events: [databrowser's NOIEvents page](https://databrowser.opendatahub.testingmachine.eu/dataset/table/tourism/v1/EventShort)
-- For NOI Bruneck & Nobis - Ecents: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
+- For NOI Bruneck & Nobis - Events: [databrowser's NOIBruneckEvents page](https://databrowser.opendatahub.com/dataset-overview/311147f7-d912-4c9b-8ba3-379c5ece8720)
 
 This is the page for the NOI Events. To be able to edit events and add records, you will have to login first.
 
