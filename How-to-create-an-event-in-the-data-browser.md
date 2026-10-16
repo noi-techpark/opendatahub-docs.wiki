@@ -68,9 +68,24 @@ Click "Add a record"
 
 ![Add a record - venue](https://github.com/user-attachments/assets/d93062e2-9fc3-47bc-b878-31acd4731092)
 
-A form similar to the event form opens. Fill in the following fields
+A form similar to the event form opens. Fill in the following fields.
 
 ![Venue details](https://github.com/user-attachments/assets/4e4adc3a-114e-45a1-9640-ff1a23f93f35)
+
+**Mandatory fields**
+
+- **Main data**
+   - **Shortname**: name of the venue where the event takes place
+   - **Active**: set to true
+   - **Source**: the source the venue is associated with 
+- **Text information**
+   - **Title**: same as the shortname
+   - **Base Text**: description of the venue
+- **GPS**
+
+**Optional**
+
+- **Images**: select "Images" in the left menu to add an image of the venue, if you have one available.
 
 ## Rooms and time management
 To add a room you should ensure you have selected a source in the main data section, then navigate to the event detail section, and then click on the last button and the table with the rooms will show.
