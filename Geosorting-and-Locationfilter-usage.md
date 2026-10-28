@@ -1,4 +1,4 @@
-# Filtering ODH by Location
+# Filtering Endpoints by Location
 
 ## Geosorting Functionality
 
