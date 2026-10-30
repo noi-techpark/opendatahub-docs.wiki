@@ -14,7 +14,7 @@ https://tourism.api.opendatahub.com/v1/Find
 - `filteronfields` --> (String) Comma separated, pass custom fields where the search should be done at example "ContactInfos.en.CompanyName".  
 - `limitto` --> (Number) By default search results are limited to 5 results per searched entity, can be increased here.  
 
-Known Generic ODH parameters:
+Known Generic parameters:
 
 - `fields` --> (String) odh fieldsfilter Display other fields in the search result
 - `rawfilter` --> (String) odh rawfilter
@@ -45,8 +45,10 @@ As search results: the Id, the Type, the Title field and a Link to the relative 
 example
 ```json
 {
-	"totalResults": 15,
-	"detailedResults": {
+	"TotalResults": 8,
+        "TotalPages": 1,
+        "CurrentPage": 1,
+	"DetailedResults": {
 		"accommodation": 1,
 		"odhactivitypoi": 5,
 		"event": 5,
@@ -59,19 +61,22 @@ example
 	"Items": [
 		{
 			"Id": "AF3EA703C8563631497597C0ADAF75B6",
-			"AccoDetail.en.Name": "Appartement Drei Zinnen/Three Peaks",
+			"Name": "Appartement Drei Zinnen/Three Peaks",
+                        "NameField": "AccoDetail.en.Name",
 			"_Meta.Type": "accommodation",
 			"Self": "https://tourism.api.opendatahub.bz.it/v1/Accommodation/AF3EA703C8563631497597C0ADAF75B6"
 		},
 		{
 			"Id": "smgpoi4da19b2b1328127fc062fb79f6f435a5",
-			"Detail.en.Title": "11 Toblach/Dobbiaco: Round View of the Three Peaks/Landro",
+			"Name": "11 Toblach/Dobbiaco: Round View of the Three Peaks/Landro",
+                        "NameField": "Detail.en.Title", 
 			"_Meta.Type": "odhactivitypoi",
 			"Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi4da19b2b1328127fc062fb79f6f435a5"
 		},
 		{
 			"Id": "smgpoi142dbfabb10ac7226c435ce85a38694e",
-			"Detail.en.Title": "2 peaks in one day – Windspitz and Mittager",
+			"Name": "2 peaks in one day – Windspitz and Mittager",
+                        "NameField": "Detail.en.Title", 
 			"_Meta.Type": "odhactivitypoi",
 			"Self": "https://tourism.api.opendatahub.bz.it/v1/ODHActivityPoi/smgpoi142dbfabb10ac7226c435ce85a38694e"
 		}
