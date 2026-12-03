@@ -26,7 +26,7 @@ Used for Machine2Machine communication.
 has to be passed  
 Of course you should have a valid client_id/client_secret from the Opendatahub Support.  
   
-### Username / Password (Oauth2 password flow)
+### Username / Password (Oauth2 password flow) *Deprecated*
   
 Used for User Access.  
 `grant_type=password`  
